@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25466e">
+<title>Data Analysis Portfolio: 34 Projects in Excel, SQL, Power BI and Python</title>
+<meta name="description" content="Real data turned into clear answers: 34 projects in Excel, SQL, Power BI and Python, 26 on real public datasets. Portfolio of Islam Sayed, aspiring data analyst.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Islam Sayed<span class="brand-dot">.</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span class="bars"></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#overview" class="nav-proj">Projects</a>
+      <a href="#projects">Delta Retail</a>
+      <a href="#real">Real data (3)</a>
+      <a href="#more">Practice (5)</a>
+      <a href="#findings">Findings</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Data analysis portfolio</p>
+    <h1>Real data, turned into clear answers.</h1>
+    <p class="lede">34 projects in Excel, SQL, Power BI and Python. 26 use real public datasets with documented cleaning. Each project documents its method and findings.</p>
+    <div class="cta-row"><a class="btn-cta" href="#overview">Explore the projects</a><a class="btn-cta btn-ghost" href="#contact">Get in touch</a></div>
+    <div class="stat-grid">
+      <div class="stat"><span class="stat-value">34</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-value">26</span><span class="stat-label">On real public data</span></div>
+      <div class="stat"><span class="stat-value">4</span><span class="stat-label">Tools: Excel, SQL, Power BI, Python</span></div>
+      <div class="stat"><span class="stat-value">23</span><span class="stat-label">New real-data projects</span></div>
+    </div>
+    <div class="hero-filter"><p>Filter projects by tool</p><div class="hf-row"><a class="hf" href="#overview" data-go="Excel">Excel <span>8</span></a><a class="hf" href="#overview" data-go="SQL">SQL <span>12</span></a><a class="hf" href="#overview" data-go="Power BI">Power BI <span>7</span></a><a class="hf" href="#overview" data-go="Python">Python <span>7</span></a><a class="hf hf-all" href="#overview" data-go="all">All 34</a></div></div>
+    <figure class="hero-chart">
+      <img src="assets/chart_monthly.png" alt="Line chart of Delta Retail monthly sales from January 2024 to November 2025, in millions of EGP">
+      <figcaption>Monthly sales in the project dataset &mdash; Delta Retail, synthetic data made for training</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="overview" class="wrap">
+  <h2>Project overview</h2>
+  <p class="section-intro">34 projects across four tools. Pick a tool to see only its projects. Cards marked <em>Real data</em> use public datasets, credited on each project page; cards marked <em>Synthetic</em> use practice data made for training.</p>
+  <div class="filter filter-sticky" role="tablist" aria-label="Filter projects by tool">
+    <button class="chip active" data-filter="all">All <span>34</span></button>
+    <button class="chip" data-filter="Excel">Excel <span>8</span></button><button class="chip" data-filter="SQL">SQL <span>12</span></button><button class="chip" data-filter="Power BI">Power BI <span>7</span></button><button class="chip" data-filter="Python">Python <span>7</span></button>
+    <button class="chip" data-filter="Real data">Real data only <span>26</span></button>
+  </div>
+  <div class="pgrid" id="pgrid">
+    <a class="pcard" href="projects/chicago-crime-excel.html" data-tool="Excel" data-kind="Real data"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Chicago Crime 2023: Excel Dashboard on 100,000 Incidents</span><span class="pc-tag">100,000 real incidents, formula-driven dashboard.</span><span class="pc-dom">Public safety</span></a><a class="pcard" href="projects/la-crime-excel.html" data-tool="Excel" data-kind="Real data"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Los Angeles Crime: Excel Dashboard on 100,000 Reports</span><span class="pc-tag">100,000 real LAPD reports, crime mix, areas and victim age.</span><span class="pc-dom">Public safety</span></a><a class="pcard" href="projects/nyc-collisions-excel.html" data-tool="Excel" data-kind="Real data"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC Motor Vehicle Collisions: Excel Dashboard</span><span class="pc-tag">100,000 real collision reports, injury and timing analysis.</span><span class="pc-dom">Transport safety</span></a><a class="pcard" href="projects/nyc-restaurant-inspections-excel.html" data-tool="Excel" data-kind="Real data"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC Restaurant Inspections: Scores, Grades and Cuisines</span><span class="pc-tag">52,732 real inspections, score and grade analysis.</span><span class="pc-dom">Public health</span></a><a class="pcard" href="projects/world-energy-excel.html" data-tool="Excel" data-kind="Real data"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">World Electricity Mix: Renewables vs Fossil, Excel Dashboard</span><span class="pc-tag">3,872 country-year records, 2000 to 2025.</span><span class="pc-dom">Energy</span></a><a class="pcard" href="projects/covid-global-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">COVID-19 Worldwide 2020-2023: Waves, Regions and Wealth Dashboard</span><span class="pc-tag">11,305 country-month records, 8 DAX measures, 2 pages. Report in progress.</span><span class="pc-dom">Public health</span></a><a class="pcard" href="projects/citibike-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Citi Bike Jersey City October 2024: Demand and Stations Dashboard</span><span class="pc-tag">118,147 real trips summarised by hour and station, 8 DAX measures. Report in progress.</span><span class="pc-dom">Transport</span></a><a class="pcard" href="projects/imdb-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">IMDb Movies 1950-2024: Ratings, Genres and Decades Dashboard</span><span class="pc-tag">17,906 movies with a genre bridge table, 8 DAX measures. Report in progress.</span><span class="pc-dom">Entertainment</span></a><a class="pcard" href="projects/nyc-taxi-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC Yellow Taxi January 2024: Demand and Revenue Dashboard</span><span class="pc-tag">2,869,614 real trips summarised into a star schema, 8 DAX measures, 2 pages. Page 1 built in Power BI.</span><span class="pc-dom">Transport</span></a><a class="pcard" href="projects/worldbank-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">World Development Indicators: Egypt vs the World Dashboard</span><span class="pc-tag">5,208 country-year records of five World Bank indicators, 8 DAX measures. Report in progress.</span><span class="pc-dom">Economics</span></a><a class="pcard" href="projects/energy-mix-pbi.html" data-tool="Power BI" data-kind="Real data"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">World Electricity Mix: Renewables Transition Dashboard</span><span class="pc-tag">3,872 country-year records, 8 generation-weighted DAX measures. Report in progress.</span><span class="pc-dom">Energy</span></a><a class="pcard" href="projects/air-quality-italy.html" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Air Quality in an Italian City: Cleaning Sensor Data and Finding Patterns</span><span class="pc-tag">9,357 real hourly sensor readings with a hidden missing-value marker.</span><span class="pc-dom">Environment</span></a><a class="pcard" href="projects/california-housing.html" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">California Housing Prices: Predicting Median House Value</span><span class="pc-tag">19,598 real census block groups, linear regression vs random forest.</span><span class="pc-dom">Real estate</span></a><a class="pcard" href="projects/adult-income.html" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Census Income: Who Earns Over $50K</span><span class="pc-tag">30,139 real census records, logistic regression vs gradient boosting.</span><span class="pc-dom">Demographics</span></a><a class="pcard" href="projects/wine-quality.html" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Wine Quality: What Makes a Wine Rated 7 or Higher</span><span class="pc-tag">5,302 real lab-tested wines, correlation and classification.</span><span class="pc-dom">Food and beverage</span></a><a class="pcard" href="projects/owid-covid.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">COVID-19 Worldwide: Waves, Regions and Wealth</span><span class="pc-tag">344,473 country-day records, 8 SQL queries with joins and windows.</span><span class="pc-dom">Public health</span></a><a class="pcard" href="projects/chicago-permits.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Chicago Building Permits: Speed and Demand</span><span class="pc-tag">99,651 real permit applications, processing-time percentiles.</span><span class="pc-dom">Urban planning</span></a><a class="pcard" href="projects/chicago-food.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Chicago Food Inspections: What Makes a Place Fail</span><span class="pc-tag">83,895 real inspections, risk and repeat-failure queries.</span><span class="pc-dom">Public health</span></a><a class="pcard" href="projects/citibike-jc.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Citi Bike Jersey City: Who Rides and When</span><span class="pc-tag">117,945 real bike trips, 9 SQL queries with window functions.</span><span class="pc-dom">Transport</span></a><a class="pcard" href="projects/imdb-movies.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">IMDb Movies: Ratings, Genres and Runtime</span><span class="pc-tag">44,980 real movies joined to 104,521 genre rows, 9 queries.</span><span class="pc-dom">Entertainment</span></a><a class="pcard" href="projects/nyc-film-permits.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC Film Permits: Where and When the City Becomes a Set</span><span class="pc-tag">19,846 real film permits, trend and seasonality queries.</span><span class="pc-dom">Media</span></a><a class="pcard" href="projects/nyc-payroll.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC Payroll: Overtime and Pay Concentration</span><span class="pc-tag">96,859 payroll records from a 100,000-row FY2023 extract: overtime and pay concentration.</span><span class="pc-dom">Public sector</span></a><a class="pcard" href="projects/seattle-crime.html" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Seattle Police Offenses: Where and When</span><span class="pc-tag">49,930 real offence records, window-function queries.</span><span class="pc-dom">Public safety</span></a><a class="pcard" href="#delta-excel" data-tool="Excel" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Delta Retail: Sales Analysis Workbook</span><span class="pc-tag">Formula-driven workbook with a KPI dashboard.</span><span class="pc-dom">Retail</span></a><a class="pcard" href="#delta-sql" data-tool="SQL" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Delta Retail: 20-Query SQL Project</span><span class="pc-tag">CTEs, window functions, RFM segmentation.</span><span class="pc-dom">Retail</span></a><a class="pcard" href="#delta-pbi" data-tool="Power BI" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-powerbi">Power BI</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Delta Retail: Sales Performance Report</span><span class="pc-tag">Star schema, 11 DAX measures, 3 pages (PBIP).</span><span class="pc-dom">Retail</span></a><a class="pcard" href="#p9" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Online Retail: Cleaning 541,909 Transactions</span><span class="pc-tag">Real UCI transactions, documented cleaning.</span><span class="pc-dom">Retail</span></a><a class="pcard" href="#p10" data-tool="Python" data-kind="Real data"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">Bank Telemarketing: What Makes a Client Say Yes</span><span class="pc-tag">Real UCI campaign data and statistics.</span><span class="pc-dom">Marketing</span></a><a class="pcard" href="#p11" data-tool="SQL" data-kind="Real data"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-real">Real data</span></span><span class="pc-title">NYC 311: A Month of Service Requests</span><span class="pc-tag">Real NYC Open Data in SQLite.</span><span class="pc-dom">Public sector</span></a><a class="pcard" href="#p4" data-tool="SQL" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Employee Attrition Analysis</span><span class="pc-tag">Eight SQL queries on an HR dataset.</span><span class="pc-dom">HR</span></a><a class="pcard" href="#p5" data-tool="Excel" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Marketing Funnel and ROI Workbook</span><span class="pc-tag">SUMIFS workbook for channel ROAS.</span><span class="pc-dom">Marketing</span></a><a class="pcard" href="#p6" data-tool="Python" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-python">Python</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Telecom Customer Churn</span><span class="pc-tag">pandas analysis of churn segments.</span><span class="pc-dom">Telecom</span></a><a class="pcard" href="#p7" data-tool="SQL" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-sql">SQL</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Delivery Performance Analysis</span><span class="pc-tag">On-time rates by carrier, hub and day.</span><span class="pc-dom">Logistics</span></a><a class="pcard" href="#p8" data-tool="Excel" data-kind="Synthetic"><span class="pc-top"><span class="tbadge t-excel">Excel</span><span class="kbadge k-syn">Synthetic</span></span><span class="pc-title">Budget vs Actual Variance Report</span><span class="pc-tag">Variance formulas and charts.</span><span class="pc-dom">Finance</span></a>
+  </div>
+  <p class="empty" id="pempty" hidden>No projects match this filter.</p>
+</section>
+
+<section id="projects" class="wrap">
+  <h2>Case study: Delta Retail</h2>
+  <p class="section-intro">
+    One fictional Egyptian retailer, &ldquo;Delta Retail&rdquo; (898 orders, 1,712 order lines,
+    300 customers, 41 products, Jan 2024 &ndash; Nov 2025, amounts in EGP), analyzed three ways.
+    Every project ships with the same data, so the results match across tools.
+  </p>
+
+  <article class="card" id="delta-excel">
+    <div class="card-head">
+      <div>
+        <div class="card-tag">Project 1 &middot; Excel</div>
+        <h3>Sales Analysis Workbook</h3>
+      </div>
+      <a class="btn" href="downloads/Delta_Retail_Sales_Analysis.xlsx" download>Download .xlsx</a>
+    </div>
+    <p>A complete sales analysis workbook: raw data, formula-driven analysis tables and a
+    KPI dashboard, built to answer the questions a sales manager would actually ask &mdash;
+    including where discounting destroys margin.</p>
+    <ul>
+      <li>Five business questions answered, from monthly trend to discount-vs-margin trade-off.</li>
+      <li>Live SUMIFS / COUNTIFS analysis tables that recalculate from the raw data sheets.</li>
+      <li>Dashboard with five KPI cards and five charts: trend, channel mix, category, top products, discount bands.</li>
+      <li>Clean data model: one row per order line in an Excel Table, plus an order-level table.</li>
+    </ul>
+    <figure class="preview">
+      <img src="assets/excel_dashboard.png" alt="The workbook's dashboard sheet: five KPI cards, a monthly sales trend line chart, sales by category, sales by channel donut, top 10 products and profit margin by discount band">
+      <figcaption>The dashboard sheet, exported from the actual workbook</figcaption>
+    </figure>
+  </article>
+
+  <article class="card" id="delta-sql">
+    <div class="card-head">
+      <div>
+        <div class="card-tag">Project 2 &middot; SQL</div>
+        <h3>20-Query Analysis Project</h3>
+      </div>
+      <a class="btn" href="downloads/Delta_Retail_SQL_Project.zip" download>Download .zip</a>
+    </div>
+    <p>A four-table SQLite database with twenty commented queries that progress from
+    fundamentals to advanced analytics, each answering a stated business question.
+    Every query runs as-is in DB Browser for SQLite and ships with a ready
+    <code>delta_retail.db</code>.</p>
+    <ul>
+      <li>CTEs, LAG, ROW_NUMBER, RANK, NTILE and running totals.</li>
+      <li>Month-over-month growth, year-over-year by month, Pareto (80/20), RFM customer segmentation, seasonality per category.</li>
+      <li>Commented and numbered, from SELECT basics to window functions.</li>
+    </ul>
+    <div class="code-block">
+      <div class="code-title">Query 11 of 20 &mdash; monthly trend with month-over-month growth</div>
+<pre>WITH monthly AS (
+    SELECT strftime('%Y-%m', o.order_date) AS month,
+           ROUND(SUM(i.sales), 0)          AS sales
+    FROM order_items i
+    JOIN orders o ON o.order_id = i.order_id
+    GROUP BY month
+)
+SELECT month, sales,
+       ROUND((sales - LAG(sales) OVER (ORDER BY month))
+             / LAG(sales) OVER (ORDER BY month) * 100, 1)
+             AS mom_growth_pct
+FROM monthly
+ORDER BY month;</pre>
+    </div>
+  </article>
+
+  <article class="card" id="delta-pbi">
+    <div class="card-head">
+      <div>
+        <div class="card-tag">Project 3 &middot; Power BI</div>
+        <h3>Sales Performance Report</h3>
+      </div>
+      <a class="btn" href="downloads/Delta_Retail_PowerBI.zip" download>Download .zip</a>
+    </div>
+    <p>A three-page interactive report with its own star-schema semantic model, written in
+    Microsoft&rsquo;s open PBIP project format, so every table, relationship, measure and
+    visual is readable, editable source.</p>
+    <ul>
+      <li>Semantic model in TMDL plus a three-page report in PBIR, readable and editable as source.</li>
+      <li>Star schema: Sales fact with Orders, Customers, Products and a calculated Date table.</li>
+      <li>Eleven DAX measures: Total Sales, Profit Margin %, Avg Order Value, Sales LY, YoY %, YTD and more.</li>
+      <li>Twenty visuals across Overview, Products and Regions &amp; Customers pages, with slicers and detail tables.</li>
+      <li>Every report file validates against Microsoft&rsquo;s published PBIR JSON schemas.</li>
+    </ul>
+    <div class="callout info">
+      <strong>Status.</strong> The project opens with the free Power&nbsp;BI Desktop: open
+      <code>Delta_Retail.pbip</code>, point the <code>DataPath</code> parameter at the bundled
+      data folder, and refresh. The files pass Microsoft&rsquo;s published schema validation;
+      the first full render and first execution of the DAX and Power Query code happen in
+      Power&nbsp;BI Desktop and are still pending.
+    </div>
+    <div class="pbi-grid">
+      <figure><img src="assets/pbi_page1.png" alt="Layout of report page 1, Overview: four KPI cards, a line chart, a donut, a column chart and a bar chart"></figure>
+      <figure><img src="assets/pbi_page2.png" alt="Layout of report page 2, Products"></figure>
+      <figure><img src="assets/pbi_page3.png" alt="Layout of report page 3, Regions and Customers"></figure>
+    </div>
+    <p class="fine">Report page layouts drawn from the project&rsquo;s own PBIR source, not screenshots; the first full render happens in Power&nbsp;BI Desktop.</p>
+  </article>
+</section>
+
+<section id="real" class="wrap">
+  <h2>Real-data projects</h2>
+  <p class="section-intro">Three larger projects on real, public datasets. Each one starts with the raw file, documents every cleaning decision with row counts, and credits the source and its licence. None of this data is synthetic. The sources, numbers and limits are stated on the cards.</p>
+
+  <article class="card" id="p9">
+    <div class="card-head">
+      <div><div class="card-tag">Project 9 &middot; Real data &middot; Python + SQL-style cleaning</div><h3>Online Retail: Cleaning 541,909 Real Transactions</h3></div>
+      <div><a class="btn" href="downloads/Online_Retail_Real_Data_Project.zip" download>Download .zip</a></div>
+    </div>
+    <p>Eight columns, 13 months of real invoices from a UK-based online gift retailer, with the problems real data has: cancellations, fee lines, zero prices, duplicates and missing customer IDs. I cleaned it step by step, then answered: when does revenue peak, who generates it, and do customers come back?</p>
+    <p class="source"><strong>Source:</strong> Chen, D. (2015). <em>Online Retail</em> [Dataset]. UCI Machine Learning Repository, <a href="https://archive.ics.uci.edu/dataset/352/online+retail">archive.ics.uci.edu/dataset/352/online+retail</a>. Licence: CC BY 4.0 as listed by UCI. The raw file is not redistributed here; the download holds my script and results.</p>
+    <table class="clean"><thead><tr><th>Cleaning step</th><th>Rows</th></tr></thead><tbody><tr><td>Raw rows</td><td>541,909</td></tr><tr><td>Exact duplicate rows removed</td><td>5,268</td></tr><tr><td>Cancellation invoices (start with C) set aside for returns analysis</td><td>9,251</td></tr><tr><td>Non-product lines removed (postage, fees, manual, samples, gift vouchers, bank charges)</td><td>2,406</td></tr><tr><td>Zero/negative quantity or price lines removed (stock adjustments, write-offs)</td><td>2,480</td></tr><tr><td>Clean sales lines kept</td><td>522,504</td></tr><tr><td>...of which have no CustomerID (kept for revenue, excluded from customer analysis)</td><td>131,354</td></tr></tbody></table>
+    <div class="reco-box"><h3>Cleaning decisions and why</h3><ol class="reco"><li>Exact duplicate rows were removed (5,268). They could be double-keyed lines, though a customer can legitimately buy the same item twice on one invoice; I judged double entry more likely, and it is a small share (1%).</li><li>Cancellation invoices (InvoiceNo starting with C) were set aside, not netted into sales, so sales and returns can be measured separately. Cancelled product lines are worth &pound;476k, 4.6% of sales revenue.</li><li>Lines whose stock code is not a product (postage, manual adjustments, bank charges, Amazon fees, samples, gift vouchers) were removed, because they are not merchandise sales.</li><li>Zero and negative quantity or price lines were removed: they are stock adjustments and write-offs, not sales.</li><li>Lines with no CustomerID (14.7% of revenue) stay in revenue, country and product totals but are excluded from customer analysis (RFM, retention). Dropping them everywhere would understate revenue; guessing an ID would be inventing data.</li><li>December 2011 contains only 9 days, so it is greyed out on the revenue chart and excluded from the cohort table.</li></ol></div>
+    <figure class="preview"><img src="assets/rt_monthly.png" alt="Bar chart of monthly revenue from December 2010 to December 2011, peaking in November 2011"><figcaption>Monthly revenue after cleaning</figcaption></figure><figure class="preview"><img src="assets/rt_segments.png" alt="Bar chart of revenue by RFM segment, Champions largest"><figcaption>RFM segments (recency, frequency, monetary, scored in quintiles)</figcaption></figure><figure class="preview"><img src="assets/rt_cohort.png" alt="Heatmap of customer retention by first-purchase cohort"><figcaption>Retention by first-purchase month</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>After cleaning, <strong>522,504</strong> of 541,909 lines remain: 19,773 invoices, 4,334 identified customers, 38 countries, &pound;10.25M revenue.</li><li>Revenue peaks in <strong>November 2011 (&pound;1.45M)</strong>, about 2.2x the January&ndash;August 2011 monthly average (&pound;659k). The ramp starts in September, which fits pre-Christmas buying; the data alone cannot prove the reason.</li><li>Revenue is concentrated: the top 20% of customers bring <strong>74.6%</strong> of identified-customer revenue and the top 1% bring 32.0%. The 1,120 &ldquo;Champions&rdquo; (25.8% of customers) bring 66.1%.</li><li>34.7% of customers bought only once. On average 20.4% of a cohort buys again the next month. Of the 884 customers who first bought in Dec 2010, 50% bought again in Nov 2011, the holiday peak.</li><li>The UK is 85.1% of revenue. Top export markets: Netherlands (&pound;284k), EIRE (&pound;271k), Germany (&pound;205k).</li></ol></div>
+    <p class="fine">Limits: one retailer, 13 months, and the buyers are mostly wholesalers, so the retention and concentration numbers should not be assumed for consumer shops. RFM segment rules are my own simple quintile rules, not a standard.</p>
+  </article>
+
+  <article class="card" id="p10">
+    <div class="card-head">
+      <div><div class="card-tag">Project 10 &middot; Real data &middot; Python + statistics</div><h3>Bank Telemarketing: What Makes a Client Say Yes</h3></div>
+      <div><a class="btn" href="downloads/Bank_Marketing_Real_Data_Project.zip" download>Download .zip</a></div>
+    </div>
+    <p>41,176 real phone calls from a Portuguese bank selling term deposits (May 2008 to November 2010), with client details, call history and economic indicators. I looked for what separates the 11.3% who subscribed, then tested a simple model on calls it had not seen.</p>
+    <p class="source"><strong>Source:</strong> Moro, S., Rita, P., &amp; Cortez, P. (2014). <em>Bank Marketing</em> [Dataset]. UCI Machine Learning Repository, <a href="https://archive.ics.uci.edu/dataset/222/bank+marketing">archive.ics.uci.edu/dataset/222/bank+marketing</a> (file bank-additional-full.csv). Licence: CC BY 4.0 as listed by UCI. The cleaned data is included in the download with this credit.</p>
+    <table class="clean"><thead><tr><th>Cleaning step</th><th>Rows</th></tr></thead><tbody><tr><td>Raw rows</td><td>41,188</td></tr><tr><td>Exact duplicate rows removed</td><td>12</td></tr><tr><td>Rows with at least one "unknown" category (kept as its own category, not dropped)</td><td>10,698</td></tr><tr><td>pdays=999 means "not previously contacted": converted to a flag, not treated as 999 days</td><td>39,661</td></tr><tr><td>Rows kept</td><td>41,176</td></tr></tbody></table>
+    <div class="reco-box"><h3>Cleaning decisions and why</h3><ol class="reco"><li>12 exact duplicate rows were removed.</li><li>&ldquo;unknown&rdquo; values (job, education, default, housing, loan) were kept as their own category instead of dropping rows. Dropping them would lose 26% of the data, and for default, &ldquo;unknown&rdquo; is itself informative.</li><li>pdays = 999 means &ldquo;not contacted before&rdquo;. Left as a number it would look like 999 days; I turned it into a flag.</li><li>The call <strong>duration</strong> column was excluded from the drivers and the model. It is only known after the call ends, and it is almost a proxy for the answer: the shortest-call fifth subscribed 0.5% of the time, the longest fifth 33%. Using it would give a flattering but useless model.</li><li>The model was trained on the first 70% of calls (in file order, which the dataset authors state is chronological) and tested on the last 30%, so it is judged on the future, not on a random mix.</li></ol></div>
+    <figure class="preview"><img src="assets/bk_month.png" alt="Bar chart of subscription rate by month"><figcaption>Subscription rate by month, with call counts</figcaption></figure><figure class="preview"><img src="assets/bk_job.png" alt="Bar chart of subscription rate by job"><figcaption>Subscription rate by job</figcaption></figure><figure class="preview"><img src="assets/bk_deciles.png" alt="Bar chart of subscription rate by model score decile"><figcaption>Model check on later calls</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Overall <strong>11.3%</strong> subscribed (4,639 of 41,176). The target is imbalanced, so accuracy alone would be misleading.</li><li>Past success predicts the most: clients who said yes in an earlier campaign subscribed <strong>65.1%</strong> of the time (1,373 clients) vs 8.8% for never-contacted clients (35,551).</li><li>Cellular calls converted at 14.7% vs 5.2% for landlines. Students (31.4%) and retired clients (25.3%) subscribe far more than blue-collar workers (6.9%).</li><li>Persistence has diminishing returns: 13.0% on the first call, 7.5% on the fifth, 3.6% on calls 10+ (1,094 calls at that level).</li><li>The economy matters: when the 3-month Euribor rate was under 1%, <strong>45.7%</strong> subscribed (3,907 calls) vs 4.8% above 4% (27,668 calls). March, September, October and December look great (46%) but hold only 2,015 calls in total, so I would not read them as the &ldquo;best months&rdquo;: the bank likely called fewer, warmer clients then.</li><li>The simple logistic model scores an AUC of <strong>0.68</strong> on later calls: better than chance (0.50) but modest. Its top-scored tenth converted at 45.5% vs a 24.5% base rate in that period (1.85x), and the top 30% of scores captured 45% of subscribers. The deciles are not perfectly ordered and the base rate shifted over time, so this shows a usable signal, not a deployable model.</li></ol></div>
+    <p class="fine">Limits: observational data from one bank, 2008&ndash;2010, in a financial crisis. The patterns describe who said yes in these calls; they do not prove what would happen if the bank changed its approach.</p>
+  </article>
+
+  <article class="card" id="p11">
+    <div class="card-head">
+      <div><div class="card-tag">Project 11 &middot; Real data &middot; SQL (SQLite)</div><h3>NYC 311: A Month of City Service Requests</h3></div>
+      <div><a class="btn" href="downloads/NYC_311_Real_Data_Project.zip" download>Download .zip</a></div>
+    </div>
+    <p>Every 311 service request created in New York City in March 2024 (266,667 rows), loaded into SQLite and analysed with nine SQL queries, including window functions for medians (SQLite has no MEDIAN). Questions: who handles the volume, how long does closing take, and when do people call?</p>
+    <p class="source"><strong>Source:</strong> City of New York, <em>311 Service Requests from 2010 to Present</em>, NYC Open Data (dataset erm2-nwe9), <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9">data.cityofnewyork.us</a>, pulled through the public API for 1&ndash;31 March 2024. NYC Open Data policy requires datasets to be available without a licence requirement or usage restrictions (<a href="https://cityofnewyork.github.io/opendatatsm/publicpolicies.html">NYC Open Data Technical Standards Manual</a>). The raw file is not redistributed; the download holds the SQL and the exact API query to re-pull it.</p>
+    <table class="clean"><thead><tr><th>Cleaning step</th><th>Rows</th></tr></thead><tbody><tr><td>Raw rows (all 311 requests created 1-31 March 2024, pulled from the NYC Open Data API)</td><td>266,667</td></tr><tr><td>Duplicate unique_key values</td><td>0</td></tr><tr><td>Created dates outside March 2024</td><td>0</td></tr><tr><td>Closed before created (impossible; excluded from response-time stats, kept in volume counts)</td><td>100</td></tr><tr><td>No closed date yet (still open; excluded from response-time stats)</td><td>3,717</td></tr><tr><td>Borough "Unspecified" (kept, excluded from borough comparisons)</td><td>216</td></tr><tr><td>Missing ZIP code (kept; ZIP not used)</td><td>3,577</td></tr><tr><td>Channel "UNKNOWN" (kept as its own value)</td><td>24,457</td></tr><tr><td>Requests used for response-time analysis</td><td>262,850</td></tr></tbody></table>
+    <div class="reco-box"><h3>Cleaning decisions and why</h3><ol class="reco"><li>Rows where the closed date is before the created date (100) are impossible, so they were excluded from response-time figures but kept in volume counts.</li><li>Requests with no closed date (3,717) are still open. Leaving them out of response times biases the medians downward, since the slowest cases are the ones still open. I report medians, not averages, because a few tickets stay open for years and would distort a mean.</li><li>Borough &ldquo;Unspecified&rdquo; (216 rows) is kept in totals but left out of borough comparisons. Missing ZIP codes were ignored because ZIP is not used.</li><li>Channel &ldquo;UNKNOWN&rdquo; appears on 24,457 requests (9%), mostly DOB and DOT. I kept it as its own category and did not guess a channel.</li><li>Agencies and complaint types with few closed requests were left out of the median tables (minimum 2,000 and 1,000), so a handful of tickets cannot make a chart.</li></ol></div>
+    <figure class="preview"><img src="assets/ny_agency.png" alt="Bar chart of 311 requests by agency"><figcaption>Requests by agency</figcaption></figure><figure class="preview"><img src="assets/ny_median.png" alt="Bar chart of median hours to close by agency, log scale"><figcaption>Median time to close, by agency</figcaption></figure><figure class="preview"><img src="assets/ny_hour.png" alt="Bar chart of requests by hour of day"><figcaption>Requests by hour of day</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li><strong>NYPD</strong> handles 42.8% of requests (114,153) and HPD another 23.7%. The top complaint types are Illegal Parking (43,167), Noise - Residential (24,896) and Heat/Hot Water (24,805).</li><li>Closing times differ enormously: NYPD median <strong>0.9 hours</strong> (99.7% within a day) vs HPD 77.4 hours (37.6% open longer than 7 days), DOB 302 hours and TLC 2,042 hours (about 85 days). &ldquo;Closed&rdquo; most likely means different things at different agencies (a police response vs a finished inspection), so these are not like-for-like service levels.</li><li>Slowest complaint types by median close time: New Tree Request (415 days), For Hire Vehicle Complaint (93 days) and Building/Use (53 days).</li><li>Requests peak from 9 to 11 am (about 16k per hour) and fall to 3.2k at 4 am, with a bump at midnight (9.0k).</li><li>Noise complaints run about <strong>1.6x higher per day on weekends</strong> than weekdays (2,232 vs 1,362 per day across all five boroughs, in a month with 10 weekend days and 21 weekdays).</li></ol></div>
+    <p class="fine">Limits: one month (March 2024), so no seasonality; counts are requests, not unique problems, and I did not adjust for borough population.</p>
+  </article>
+
+</section>
+
+<section id="more" class="wrap">
+  <h2>More projects</h2>
+  <p class="section-intro">Five more practice projects, each on its own fictional business and dataset: HR, marketing, telecom, logistics and finance. Datasets are synthetic and created for training; the patterns in them were built in, so the findings show the method, not real-world facts.</p>
+
+  <article class="card" id="p4">
+    <div class="card-head">
+      <div><div class="card-tag">Project 4 &middot; SQL + HR analytics</div><h3>Employee Attrition Analysis</h3></div>
+      <div><a class="btn" href="downloads/HR_Attrition_SQL_Project.zip" download>Download .zip</a> </div>
+    </div>
+    <p>Why do people leave? A SQLite database of 1,200 employees and eight queries that find the drivers of a 15.8% attrition rate.</p>
+    <ul><li>Joins, GROUP BY, CASE bands, CTEs and a window function (pay vs level average).</li><li>Segments by overtime, satisfaction, department and tenure.</li><li>Ships with the database, the CSV and a commented queries.sql.</li></ul>
+    <figure class="preview"><img src="assets/hr_attrition.png" alt="Three bar charts: attrition by overtime, by satisfaction score and by department"><figcaption>Charts produced by the project's own analysis</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Overtime is the biggest signal: <strong>27.8%</strong> attrition with overtime vs <strong>9.3%</strong> without.</li><li>Satisfaction of 1&ndash;2 means about <strong>33%</strong> attrition, against 7% at 4&ndash;5.</li><li>The highest-risk group (overtime and satisfaction of 2 or less, 134 people) loses <strong>45.5%</strong>.</li><li>First-year employees leave at 26.6% vs 8.9% after six years, so onboarding matters.</li><li>Customer Support has the highest attrition (20.8%); HR the lowest (10.9%).</li></ol></div>
+  </article>
+  <article class="card" id="p5">
+    <div class="card-head">
+      <div><div class="card-tag">Project 5 &middot; Excel + marketing</div><h3>Marketing Funnel &amp; ROI Workbook</h3></div>
+      <div><a class="btn" href="downloads/Marketing_Funnel_Analysis.xlsx" download>Download .xlsx</a> </div>
+    </div>
+    <p>Twelve months across five channels, from impressions to revenue. Every metric (CTR, cost per lead, CAC, ROAS) is a live Excel formula over the raw data sheet.</p>
+    <ul><li>SUMIFS-driven channel table with conditional formatting on weak ROAS.</li><li>Monthly trend sheet with chart.</li><li>Funnel conversion rates from click to lead to customer.</li></ul>
+    <figure class="preview"><img src="assets/mk_channels.png" alt="Bar charts of return on ad spend and cost per acquired customer by channel"><figcaption>Charts produced by the project's own analysis</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Overall spend of 2.61M EGP returned 11.1M EGP, a blended ROAS of <strong>4.2x</strong>.</li><li><strong>Influencers</strong> returns only 0.5x and costs 1,332 EGP per customer. It is the first budget to review.</li><li><strong>Google Search</strong> returns 9.3x and is the best channel that can absorb more spend. Email shows 31x, but it is small (4% of spend) and reaches existing contacts, so it will not scale the same way.</li><li>Facebook and Instagram Ads sit near break-even at 1.4x and 0.8x.</li><li>Across the funnel, 8.2% of clicks become leads and 15.1% of leads become customers.</li></ol></div>
+  </article>
+  <article class="card" id="p6">
+    <div class="card-head">
+      <div><div class="card-tag">Project 6 &middot; Python + customer analytics</div><h3>Telecom Customer Churn Analysis</h3></div>
+      <div><a class="btn" href="downloads/Telecom_Churn_Analysis.zip" download>Download .zip</a> </div>
+    </div>
+    <p>Who is about to cancel? A pandas analysis of 5,000 subscribers that segments churn and sizes the revenue at risk.</p>
+    <ul><li>pandas groupby, binning with pd.cut, and a defined high-risk segment.</li><li>One short, readable script that reprints every number on this page.</li><li>CSV and script included.</li></ul>
+    <figure class="preview"><img src="assets/tc_churn.png" alt="Bar charts of churn by contract type, tenure band and support calls"><figcaption>Charts produced by the project's own analysis</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Overall churn is <strong>37.4%</strong>. Month-to-month contracts churn at 59.9% vs 5.2% on two-year contracts.</li><li>Customers in their first six months churn at 65.5%; after two years, 14.4%.</li><li>Support calls are a warning sign: 19% churn with none, <strong>79%</strong> with four or more.</li><li>High-risk segment (month-to-month, 12 months or less): 1,621 customers churning at <strong>66%</strong>.</li><li>Churned customers represent 8.0M EGP of annual billing.</li></ol></div>
+  </article>
+  <article class="card" id="p7">
+    <div class="card-head">
+      <div><div class="card-tag">Project 7 &middot; SQL + operations</div><h3>Delivery Performance Analysis</h3></div>
+      <div><a class="btn" href="downloads/Delivery_Operations_SQL_Project.zip" download>Download .zip</a> </div>
+    </div>
+    <p>Where do shipments run late? 8,000 deliveries across five hubs and three carriers, analyzed with eight SQLite queries.</p>
+    <ul><li>Carrier scorecard, hub comparison, ship-day effect.</li><li>Hub-and-carrier combinations with a minimum-volume filter.</li><li>RANK() window function to rank carriers inside each hub.</li></ul>
+    <figure class="preview"><img src="assets/dl_ops.png" alt="Bar charts of on-time rate by carrier, hub and ship day"><figcaption>Charts produced by the project's own analysis</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Overall on-time rate is <strong>83.2%</strong>; a late shipment is about 2 days late on average.</li><li>Nile Express is the weakest carrier at 75.2% on time; SafeShip is best at 89.2% but costs more per shipment (49.1 vs 44.8 EGP).</li><li>Assiut is the weakest hub at 72.9%.</li><li>Friday and Saturday shipments are 76% on time vs 86% on other days.</li><li>Worst combination: Assiut + Nile Express at 63.3%. Best: Cairo + SafeShip at 91.4%.</li></ol></div>
+  </article>
+  <article class="card" id="p8">
+    <div class="card-head">
+      <div><div class="card-tag">Project 8 &middot; Excel + finance</div><h3>Budget vs Actual Variance Report</h3></div>
+      <div><a class="btn" href="downloads/Budget_vs_Actual_Analysis.xlsx" download>Download .xlsx</a> </div>
+    </div>
+    <p>Where is spending drifting from plan? Six departments over twelve months, with variance formulas, status flags and a summary chart.</p>
+    <ul><li>Variance and variance % formulas on every row; cells above +10% highlighted.</li><li>Department summary with an IF-based status column.</li><li>Native Excel bar chart of budget vs actual.</li></ul>
+    <figure class="preview"><img src="assets/fb_variance.png" alt="Bar chart of full-year variance by department and a line chart of monthly budget vs actual"><figcaption>Charts produced by the project's own analysis</figcaption></figure>
+    <div class="reco-box"><h3>Key findings</h3><ol class="reco"><li>Total spend was 3.42M EGP against a 3.28M budget: <strong>+4.0%</strong> (+133K EGP).</li><li><strong>R&D</strong> is the biggest overrun at +15.1% (+72K EGP).</li><li>Marketing overran by 8.4%, and its last quarter ran <strong>25%</strong> over budget, so the problem is getting worse.</li><li>5 of 6 departments overspent; HR finished 5.1% under budget.</li></ol></div>
+  </article>
+</section>
+
+<section id="findings" class="wrap">
+  <h2>What the numbers say</h2>
+  <p class="section-intro">Every figure below is calculated from the shared dataset &mdash;
+  the same numbers appear in the Excel Analysis sheet and the SQL queries.</p>
+
+  <div class="finding-grid">
+    <div class="finding">
+      <h4>Electronics is the volume engine, not the profit engine</h4>
+      <p>Electronics brings in <strong>53.7% of sales (13.2M EGP)</strong> but the thinnest
+      margin (22.9%). Furniture is 19.9% of sales at a <strong>31.6% margin</strong>: shifting
+      mix toward Furniture and Home Appliances raises blended margin without needing more revenue.</p>
+    </div>
+    <div class="finding">
+      <h4>Discounting is the clearest profit lever</h4>
+      <p><strong>51.8% of sales carry a discount</strong>, and margin falls steadily from
+      29.8% on full-price lines to <strong>14.6% on lines discounted 20%</strong>. Deep
+      discounts buy little volume for the margin they give up.</p>
+    </div>
+    <div class="finding">
+      <h4>Demand is seasonal</h4>
+      <p>November is the peak month (Nov 2024 sales of 1.74M EGP, <strong>+80% on
+      October</strong>), with a secondary June peak and August troughs. Stock and staffing
+      need to be ready ahead of both.</p>
+    </div>
+    <div class="finding">
+      <h4>Revenue is geographically concentrated</h4>
+      <p>Cairo, Alexandria and Giza hold <strong>61.8% of sales</strong>. The other ten
+      governorates share the rest at similar margins &mdash; either untapped upside or a
+      concentration risk to manage.</p>
+    </div>
+    <div class="finding">
+      <h4>Channels barely differ in economics</h4>
+      <p>Online (42.8% of sales), Retail (38.5%) and Wholesale (18.7%) all earn about
+      <strong>25.6&ndash;25.8% margin</strong> at similar average order values, so channel
+      investment can follow volume rather than margin.</p>
+    </div>
+    <div class="finding">
+      <h4>Growth is nearly flat</h4>
+      <p>Jan&ndash;Oct 2025 sales of 10.40M EGP are only <strong>1.6% above</strong> the same
+      period in 2024. The customer base is broad (the top 10 customers are 12.2% of sales),
+      so growth has to come from mix and pricing, not a few big accounts.</p>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <figure><img src="assets/chart_category.png" alt="Bar chart of sales by category: Electronics 13.2M at 22.9% margin, Home Appliances 6.5M at 26.8%, Furniture 4.9M at 31.6%"></figure>
+    <figure><img src="assets/chart_discount.png" alt="Bar chart showing profit margin falling from 29.8% at no discount to 14.6% at 20% discount"></figure>
+    <figure><img src="assets/chart_channel.png" alt="Donut chart of sales by channel: Online 43%, Retail Store 39%, Wholesale 19%"></figure>
+    <figure><img src="assets/chart_gov.png" alt="Horizontal bar chart of top governorates by sales, led by Cairo at 7.4M EGP"></figure>
+  </div>
+
+  <div class="reco-box">
+    <h3>What the business should do</h3>
+    <ol class="reco">
+      <li>Cap routine discounts at 10%; treat every 15&ndash;20% deal as an exception that needs a reason.</li>
+      <li>Feature Furniture and Home Appliances bundles in the November and June peaks, where demand is proven.</li>
+      <li>Build November inventory and campaign plans starting in September.</li>
+      <li>Test targeted expansion in two mid-size governorates rather than spreading thin across ten.</li>
+    </ol>
+  </div>
+
+  <div class="callout info">
+    <strong>Dataset limitations.</strong> These figures come from a synthetic training
+    dataset: the business is fictional and its seasonal and discount patterns were
+    programmed in. The findings are internally consistent and demonstrate the analysis
+    method end to end, but they are illustrative, not evidence about any real company.
+    November 2025 is a partial month (data through 15 Nov).
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <h2>Skills demonstrated</h2>
+  <ul class="skills">
+    <li><strong>Excel</strong><span>Data modeling &middot; SUMIFS &middot; KPI design &middot; dashboard layout</span></li>
+    <li><strong>SQL</strong><span>Joins &middot; aggregation &middot; subqueries &middot; CTEs &middot; window functions &middot; RFM segmentation</span></li>
+    <li><strong>Power BI</strong><span>Power Query (M) &middot; star-schema modeling &middot; DAX measures &middot; report design &middot; PBIP source format</span></li>
+    <li><strong>Python</strong><span>pandas &middot; groupby &middot; segmentation &middot; matplotlib charts</span></li>
+    <li><strong>Analysis</strong><span>Attrition drivers &middot; funnel ROI &middot; churn segments &middot; delivery SLAs &middot; budget variance &middot; seasonality &middot; discount economics &middot; channel mix &middot; customer value &middot; Pareto concentration</span></li>
+  </ul>
+</section>
+
+<section id="about" class="wrap">
+  <h2>About</h2>
+  <p class="section-intro">Hi, I am Islam Sayed, a Management Information Systems student building toward data analyst and business intelligence roles. This portfolio is where I practise the full workflow: cleaning data, modelling it, and presenting the answer.</p>
+  <div class="callout warn">
+    <strong>About the data.</strong> Cards marked Synthetic (the Delta Retail case study and five practice projects) use datasets created for training, so their findings show the method, not real-world facts. Every project marked Real data uses a public dataset credited on its page. These are practice and portfolio projects, not client work.
+  </div>
+  <div class="callout info" id="contact">
+    <strong>Contact.</strong> Available for junior data analysis work: Excel cleaning, dashboards, SQL and reports.
+    Email me at <a href="mailto:aslamabd422@gmail.com">aslamabd422@gmail.com</a>.
+  </div>
+</section>
+
+<footer><div class="wrap"><p>34 portfolio projects &middot; 26 on real public datasets, credited on each project page &middot; the rest use synthetic practice data</p></div></footer>
+
+<button class="to-top" aria-label="Back to top">&#8593;</button>
+<script src="script.js"></script>
+<script src="filter.js"></script>
+</body>
+</html>

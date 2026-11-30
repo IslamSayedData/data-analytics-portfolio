@@ -1,0 +1,35 @@
+// DAX measures for World Electricity Mix: Renewables Transition Dashboard
+// Create a table called _Measures (Enter Data, one blank column) and add each measure to it.
+
+-- Electricity generated
+Total Generation TWh =
+SUM ( fact_energy[electricity_generation] )
+
+-- Generation-weighted renewables share
+Renewables Share % =
+DIVIDE ( SUMX ( fact_energy, fact_energy[electricity_generation] * fact_energy[renewables_share_elec] ), [Total Generation TWh] ) / 100
+
+-- Generation-weighted fossil share
+Fossil Share % =
+DIVIDE ( SUMX ( fact_energy, fact_energy[electricity_generation] * fact_energy[fossil_share_elec] ), [Total Generation TWh] ) / 100
+
+-- Generation-weighted solar share
+Solar Share % =
+DIVIDE ( SUMX ( fact_energy, fact_energy[electricity_generation] * fact_energy[solar_share_elec] ), [Total Generation TWh] ) / 100
+
+-- Generation-weighted wind share
+Wind Share % =
+DIVIDE ( SUMX ( fact_energy, fact_energy[electricity_generation] * fact_energy[wind_share_elec] ), [Total Generation TWh] ) / 100
+
+-- Renewable electricity in TWh
+Renewables TWh =
+[Total Generation TWh] * [Renewables Share %]
+
+-- Percentage-point change vs previous year
+Renewables Change (pp YoY) =
+VAR prev = CALCULATE ( [Renewables Share %], FILTER ( ALL ( dim_year ), dim_year[year] = MAX ( dim_year[year] ) - 1 ) )
+RETURN [Renewables Share %] - prev
+
+-- Average gCO2 per kWh for the selection
+Carbon Intensity =
+AVERAGE ( fact_energy[carbon_intensity_elec] )

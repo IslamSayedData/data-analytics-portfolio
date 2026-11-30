@@ -1,0 +1,33 @@
+table Date
+	lineageTag: b94c9307-99b4-44f0-8bcc-0c49d0c9f1b0
+
+	column Date
+		dataType: dateTime
+		lineageTag: 7b56db51-a5ed-478f-9e13-588366b07cf8
+		isKey
+		summarizeBy: none
+		formatString: Short Date
+
+	column Year = YEAR('Date'[Date])
+		dataType: int64
+		lineageTag: 798f8342-2809-4fca-86f9-2cb59d7832aa
+		summarizeBy: none
+
+	column YearMonth = FORMAT('Date'[Date], "YYYY-MM")
+		dataType: string
+		lineageTag: 16e5367b-8585-49d4-b134-f3602a1bc672
+		summarizeBy: none
+
+	column Month = FORMAT('Date'[Date], "MMM")
+		dataType: string
+		lineageTag: 5e0de3ab-9cc5-45af-9f2a-fe7c45d42b2a
+		summarizeBy: none
+
+	column MonthNumber = MONTH('Date'[Date])
+		dataType: int64
+		lineageTag: db34a665-d08c-4e6d-a60a-08843eebf84d
+		summarizeBy: none
+
+	partition Date = calculated
+		mode: import
+		source = CALENDARAUTO()

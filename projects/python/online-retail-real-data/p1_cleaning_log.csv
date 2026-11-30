@@ -1,0 +1,8 @@
+step,rows
+Raw rows,541909
+Exact duplicate rows removed,5268
+Cancellation invoices (start with C) set aside for returns analysis,9251
+"Non-product lines removed (postage, fees, manual, samples, gift vouchers, bank charges)",2406
+"Zero/negative quantity or price lines removed (stock adjustments, write-offs)",2480
+Clean sales lines kept,522504
+"...of which have no CustomerID (kept for revenue, excluded from customer analysis)",131354

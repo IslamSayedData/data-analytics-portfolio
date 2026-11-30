@@ -1,0 +1,35 @@
+// DAX measures for COVID-19 Worldwide 2020-2023: Waves, Regions and Wealth Dashboard
+// Create a table called _Measures (Enter Data, one blank column) and add each measure to it.
+
+-- Reported cases
+Total Cases =
+SUM ( fact_covid[new_cases] )
+
+-- Reported deaths
+Total Deaths =
+SUM ( fact_covid[new_deaths] )
+
+-- Deaths divided by reported cases (depends on testing)
+Crude Fatality % =
+DIVIDE ( [Total Deaths], [Total Cases] )
+
+-- Population-adjusted deaths
+Deaths per Million =
+DIVIDE ( [Total Deaths], SUM ( dim_country[population] ) ) * 1000000
+
+-- Month-over-month change
+Cases MoM % =
+VAR prev = CALCULATE ( [Total Cases], DATEADD ( dim_date[month], -1, MONTH ) )
+RETURN DIVIDE ( [Total Cases] - prev, prev )
+
+-- Highest monthly case count in the selection
+Peak Month Cases =
+MAXX ( VALUES ( dim_date[month] ), [Total Cases] )
+
+-- Highest fully vaccinated share in the selection
+Max Vaccinated % =
+MAX ( fact_covid[vax_pct] )
+
+-- Rolling three-month average
+Cases 3M Avg =
+AVERAGEX ( DATESINPERIOD ( dim_date[month], MAX ( dim_date[month] ), -3, MONTH ), [Total Cases] )

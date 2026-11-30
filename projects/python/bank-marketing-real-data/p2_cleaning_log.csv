@@ -1,0 +1,6 @@
+step,rows
+Raw rows,41188
+Exact duplicate rows removed,12
+"Rows with at least one ""unknown"" category (kept as its own category, not dropped)",10698
+"pdays=999 means ""not previously contacted"": converted to a flag, not treated as 999 days",39661
+Rows kept,41176

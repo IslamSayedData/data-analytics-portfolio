@@ -1,0 +1,5001 @@
+customer_id,contract,tenure_months,internet_service,monthly_charges_egp,support_calls_6m,churned
+C10000,Month-to-month,14,DSL,312,0,0
+C10001,Month-to-month,10,Fiber,379,0,1
+C10002,2 year,17,Fiber,574,2,0
+C10003,Month-to-month,7,DSL,326,0,1
+C10004,2 year,28,Fiber,434,1,0
+C10005,Month-to-month,24,None,115,0,0
+C10006,Month-to-month,3,Fiber,491,0,1
+C10007,2 year,63,None,125,0,0
+C10008,Month-to-month,9,DSL,263,3,1
+C10009,Month-to-month,18,Fiber,538,1,0
+C10010,Month-to-month,4,Fiber,461,1,0
+C10011,Month-to-month,7,Fiber,483,0,1
+C10012,2 year,42,None,124,1,0
+C10013,1 year,10,DSL,279,4,0
+C10014,2 year,72,DSL,293,1,0
+C10015,Month-to-month,13,Fiber,435,1,1
+C10016,Month-to-month,1,DSL,295,1,1
+C10017,Month-to-month,7,Fiber,432,3,1
+C10018,2 year,25,Fiber,511,1,0
+C10019,Month-to-month,4,DSL,377,1,1
+C10020,Month-to-month,4,DSL,286,3,1
+C10021,1 year,38,None,127,0,0
+C10022,Month-to-month,2,DSL,246,3,0
+C10023,Month-to-month,20,Fiber,468,1,1
+C10024,Month-to-month,12,Fiber,420,3,1
+C10025,Month-to-month,5,Fiber,346,0,0
+C10026,Month-to-month,5,DSL,314,2,1
+C10027,1 year,18,Fiber,429,0,0
+C10028,Month-to-month,11,Fiber,445,0,0
+C10029,1 year,27,Fiber,446,0,0
+C10030,1 year,16,Fiber,452,0,0
+C10031,1 year,16,Fiber,456,1,0
+C10032,1 year,44,Fiber,378,0,0
+C10033,Month-to-month,8,None,116,0,0
+C10034,1 year,53,Fiber,368,0,0
+C10035,2 year,15,DSL,281,1,0
+C10036,2 year,26,DSL,317,0,0
+C10037,1 year,15,Fiber,471,1,1
+C10038,2 year,19,None,116,2,0
+C10039,2 year,70,DSL,263,2,0
+C10040,1 year,29,DSL,374,2,0
+C10041,Month-to-month,15,Fiber,443,2,0
+C10042,1 year,12,Fiber,523,0,0
+C10043,Month-to-month,7,DSL,284,3,1
+C10044,1 year,17,DSL,301,1,0
+C10045,Month-to-month,23,DSL,286,1,1
+C10046,Month-to-month,7,DSL,303,3,1
+C10047,Month-to-month,20,Fiber,476,0,0
+C10048,Month-to-month,11,Fiber,383,1,0
+C10049,Month-to-month,3,DSL,262,0,0
+C10050,Month-to-month,37,Fiber,458,1,0
+C10051,Month-to-month,10,DSL,355,2,1
+C10052,Month-to-month,32,Fiber,441,1,1
+C10053,Month-to-month,19,Fiber,475,2,1
+C10054,Month-to-month,6,DSL,322,1,1
+C10055,Month-to-month,9,Fiber,372,3,1
+C10056,2 year,72,DSL,243,0,0
+C10057,1 year,24,Fiber,531,0,0
+C10058,2 year,25,Fiber,500,2,0
+C10059,1 year,49,None,93,0,0
+C10060,Month-to-month,27,DSL,312,4,1
+C10061,Month-to-month,22,DSL,307,1,0
+C10062,Month-to-month,5,Fiber,361,1,1
+C10063,2 year,72,DSL,229,1,0
+C10064,2 year,37,DSL,221,0,0
+C10065,Month-to-month,5,Fiber,470,0,1
+C10066,Month-to-month,30,None,132,1,0
+C10067,1 year,64,DSL,276,1,0
+C10068,1 year,46,Fiber,457,1,0
+C10069,Month-to-month,2,Fiber,451,3,1
+C10070,Month-to-month,4,DSL,299,1,1
+C10071,Month-to-month,23,Fiber,538,1,1
+C10072,Month-to-month,6,DSL,295,1,0
+C10073,Month-to-month,13,DSL,303,2,0
+C10074,Month-to-month,8,None,105,1,0
+C10075,Month-to-month,20,Fiber,346,4,1
+C10076,2 year,29,Fiber,485,0,0
+C10077,2 year,27,DSL,316,1,0
+C10078,Month-to-month,9,None,134,1,0
+C10079,Month-to-month,2,None,134,4,1
+C10080,Month-to-month,7,Fiber,403,1,1
+C10081,Month-to-month,8,Fiber,376,3,1
+C10082,Month-to-month,12,DSL,389,1,0
+C10083,Month-to-month,9,DSL,272,0,1
+C10084,1 year,49,DSL,328,1,1
+C10085,1 year,39,Fiber,512,0,0
+C10086,2 year,72,Fiber,478,2,0
+C10087,1 year,7,Fiber,532,1,0
+C10088,Month-to-month,19,Fiber,421,0,1
+C10089,2 year,9,DSL,248,2,0
+C10090,1 year,17,None,119,1,0
+C10091,Month-to-month,11,Fiber,493,2,1
+C10092,Month-to-month,29,DSL,285,0,1
+C10093,2 year,3,None,96,0,0
+C10094,Month-to-month,19,DSL,261,1,0
+C10095,1 year,57,None,119,4,0
+C10096,Month-to-month,16,Fiber,367,2,1
+C10097,Month-to-month,10,Fiber,514,2,1
+C10098,Month-to-month,3,Fiber,469,5,1
+C10099,Month-to-month,17,DSL,321,1,1
+C10100,1 year,20,Fiber,417,1,1
+C10101,1 year,51,None,122,0,0
+C10102,Month-to-month,21,None,117,1,0
+C10103,Month-to-month,27,Fiber,436,2,1
+C10104,Month-to-month,7,Fiber,452,1,1
+C10105,2 year,48,None,112,1,0
+C10106,2 year,42,Fiber,434,0,0
+C10107,Month-to-month,10,DSL,283,2,1
+C10108,Month-to-month,16,Fiber,477,3,1
+C10109,2 year,39,Fiber,438,2,0
+C10110,1 year,12,None,135,2,0
+C10111,Month-to-month,31,DSL,319,2,1
+C10112,Month-to-month,4,None,109,1,1
+C10113,Month-to-month,17,DSL,322,1,0
+C10114,Month-to-month,32,DSL,298,0,0
+C10115,2 year,14,DSL,343,0,0
+C10116,Month-to-month,11,Fiber,416,3,1
+C10117,1 year,36,DSL,278,0,0
+C10118,1 year,30,Fiber,476,1,1
+C10119,Month-to-month,6,DSL,388,0,0
+C10120,Month-to-month,35,Fiber,365,1,0
+C10121,Month-to-month,9,DSL,299,0,1
+C10122,1 year,41,Fiber,430,0,0
+C10123,2 year,40,Fiber,552,1,0
+C10124,2 year,35,DSL,332,0,0
+C10125,2 year,30,Fiber,405,1,0
+C10126,1 year,28,DSL,271,0,0
+C10127,Month-to-month,28,DSL,305,2,0
+C10128,Month-to-month,3,Fiber,420,3,1
+C10129,2 year,10,Fiber,486,2,0
+C10130,Month-to-month,4,DSL,243,0,1
+C10131,Month-to-month,9,Fiber,376,2,1
+C10132,2 year,17,Fiber,403,3,1
+C10133,Month-to-month,6,None,138,2,0
+C10134,Month-to-month,18,DSL,273,0,0
+C10135,Month-to-month,6,None,126,1,1
+C10136,1 year,16,DSL,223,1,0
+C10137,1 year,25,DSL,298,1,0
+C10138,Month-to-month,27,DSL,356,1,0
+C10139,Month-to-month,14,None,127,3,1
+C10140,1 year,33,DSL,297,1,0
+C10141,Month-to-month,2,DSL,268,2,1
+C10142,Month-to-month,10,Fiber,428,1,1
+C10143,Month-to-month,10,Fiber,430,2,1
+C10144,2 year,27,DSL,326,0,0
+C10145,2 year,72,DSL,320,0,0
+C10146,Month-to-month,8,Fiber,539,1,1
+C10147,Month-to-month,12,Fiber,431,1,1
+C10148,Month-to-month,16,Fiber,428,1,0
+C10149,Month-to-month,2,Fiber,424,1,0
+C10150,1 year,36,DSL,315,1,0
+C10151,1 year,72,Fiber,420,1,0
+C10152,1 year,72,DSL,324,3,0
+C10153,1 year,52,Fiber,519,0,0
+C10154,2 year,61,Fiber,509,1,0
+C10155,Month-to-month,21,Fiber,500,1,1
+C10156,Month-to-month,9,Fiber,464,2,1
+C10157,Month-to-month,17,Fiber,398,2,1
+C10158,Month-to-month,11,DSL,260,0,0
+C10159,1 year,13,DSL,259,0,0
+C10160,1 year,55,DSL,278,0,0
+C10161,1 year,34,DSL,354,0,1
+C10162,2 year,24,None,89,1,0
+C10163,1 year,46,DSL,275,0,0
+C10164,Month-to-month,29,DSL,239,3,0
+C10165,Month-to-month,30,DSL,254,0,0
+C10166,Month-to-month,2,Fiber,541,2,1
+C10167,Month-to-month,23,Fiber,408,2,1
+C10168,Month-to-month,5,Fiber,408,0,0
+C10169,2 year,50,DSL,321,0,0
+C10170,Month-to-month,9,Fiber,520,2,1
+C10171,2 year,53,None,110,1,0
+C10172,1 year,34,Fiber,428,1,0
+C10173,Month-to-month,10,DSL,290,0,1
+C10174,1 year,22,None,143,1,0
+C10175,2 year,25,None,114,0,0
+C10176,1 year,12,None,110,2,0
+C10177,Month-to-month,13,DSL,255,1,1
+C10178,1 year,20,Fiber,344,2,1
+C10179,Month-to-month,14,Fiber,417,2,1
+C10180,Month-to-month,3,Fiber,455,0,1
+C10181,Month-to-month,5,DSL,255,3,0
+C10182,Month-to-month,5,DSL,268,2,1
+C10183,Month-to-month,15,Fiber,433,1,1
+C10184,Month-to-month,1,DSL,307,0,0
+C10185,Month-to-month,5,DSL,255,2,1
+C10186,2 year,43,DSL,276,2,0
+C10187,Month-to-month,9,Fiber,457,2,1
+C10188,Month-to-month,23,None,112,2,1
+C10189,Month-to-month,16,Fiber,397,0,0
+C10190,Month-to-month,11,Fiber,526,3,1
+C10191,Month-to-month,2,None,107,1,0
+C10192,Month-to-month,4,Fiber,441,1,0
+C10193,Month-to-month,15,Fiber,476,2,1
+C10194,1 year,14,DSL,306,3,0
+C10195,Month-to-month,7,None,131,1,1
+C10196,1 year,26,Fiber,509,0,0
+C10197,1 year,61,None,118,0,0
+C10198,1 year,13,DSL,246,2,0
+C10199,Month-to-month,22,None,115,2,1
+C10200,Month-to-month,17,None,117,1,0
+C10201,1 year,21,DSL,243,0,0
+C10202,1 year,17,Fiber,413,2,0
+C10203,Month-to-month,20,None,89,1,0
+C10204,1 year,33,Fiber,404,1,1
+C10205,2 year,52,DSL,304,2,0
+C10206,2 year,15,DSL,271,0,1
+C10207,Month-to-month,8,DSL,293,0,0
+C10208,Month-to-month,3,DSL,313,2,1
+C10209,1 year,30,Fiber,496,2,0
+C10210,2 year,20,DSL,354,0,0
+C10211,Month-to-month,3,None,120,4,1
+C10212,Month-to-month,17,DSL,333,2,1
+C10213,Month-to-month,24,Fiber,461,7,1
+C10214,2 year,31,Fiber,499,2,0
+C10215,1 year,58,DSL,280,0,0
+C10216,Month-to-month,4,Fiber,468,2,1
+C10217,Month-to-month,12,Fiber,427,1,1
+C10218,1 year,21,DSL,261,0,0
+C10219,Month-to-month,23,None,132,1,0
+C10220,Month-to-month,8,None,120,4,1
+C10221,1 year,32,Fiber,457,1,1
+C10222,2 year,47,DSL,289,3,1
+C10223,Month-to-month,37,Fiber,459,1,0
+C10224,Month-to-month,44,DSL,272,1,0
+C10225,Month-to-month,5,DSL,362,3,1
+C10226,2 year,12,Fiber,452,0,0
+C10227,Month-to-month,1,None,111,1,1
+C10228,Month-to-month,24,Fiber,457,1,1
+C10229,Month-to-month,6,DSL,271,3,1
+C10230,Month-to-month,10,Fiber,421,2,1
+C10231,2 year,45,DSL,340,1,0
+C10232,Month-to-month,6,None,103,1,0
+C10233,Month-to-month,1,Fiber,498,1,0
+C10234,2 year,21,Fiber,521,0,0
+C10235,1 year,53,Fiber,427,0,0
+C10236,1 year,14,DSL,283,2,0
+C10237,1 year,38,DSL,263,0,0
+C10238,Month-to-month,11,DSL,306,8,1
+C10239,Month-to-month,8,DSL,333,3,1
+C10240,Month-to-month,5,Fiber,523,1,1
+C10241,2 year,27,DSL,279,1,0
+C10242,2 year,72,Fiber,460,1,0
+C10243,2 year,10,Fiber,428,1,0
+C10244,Month-to-month,20,DSL,279,0,0
+C10245,Month-to-month,20,Fiber,483,1,0
+C10246,Month-to-month,12,Fiber,444,4,1
+C10247,2 year,62,None,109,0,0
+C10248,Month-to-month,2,Fiber,441,1,1
+C10249,1 year,17,Fiber,355,0,0
+C10250,Month-to-month,15,None,114,1,0
+C10251,Month-to-month,12,None,118,2,0
+C10252,Month-to-month,8,Fiber,461,3,1
+C10253,Month-to-month,6,None,133,2,1
+C10254,Month-to-month,43,None,140,0,0
+C10255,Month-to-month,12,Fiber,499,1,1
+C10256,1 year,30,DSL,308,0,0
+C10257,2 year,62,Fiber,524,1,0
+C10258,1 year,66,Fiber,395,1,0
+C10259,2 year,72,None,122,0,0
+C10260,Month-to-month,25,DSL,297,2,0
+C10261,Month-to-month,22,None,122,0,0
+C10262,2 year,68,None,98,0,0
+C10263,Month-to-month,32,Fiber,496,3,0
+C10264,1 year,17,Fiber,409,0,0
+C10265,Month-to-month,19,Fiber,475,4,1
+C10266,Month-to-month,4,Fiber,464,0,1
+C10267,Month-to-month,23,None,115,1,0
+C10268,Month-to-month,13,None,133,3,0
+C10269,Month-to-month,8,Fiber,471,2,1
+C10270,1 year,19,Fiber,512,0,0
+C10271,1 year,72,Fiber,301,0,0
+C10272,Month-to-month,10,None,111,1,0
+C10273,Month-to-month,11,Fiber,430,1,1
+C10274,1 year,42,DSL,298,2,0
+C10275,Month-to-month,10,None,145,1,0
+C10276,1 year,43,None,129,2,0
+C10277,Month-to-month,34,Fiber,489,0,0
+C10278,Month-to-month,54,None,96,2,0
+C10279,2 year,23,Fiber,446,0,0
+C10280,Month-to-month,16,Fiber,523,3,1
+C10281,Month-to-month,20,DSL,312,0,0
+C10282,Month-to-month,6,None,120,0,0
+C10283,Month-to-month,10,DSL,257,0,1
+C10284,1 year,62,DSL,334,1,0
+C10285,2 year,52,None,106,0,0
+C10286,Month-to-month,22,Fiber,450,0,1
+C10287,Month-to-month,14,DSL,264,0,1
+C10288,1 year,41,None,98,2,0
+C10289,Month-to-month,1,Fiber,514,1,0
+C10290,1 year,72,Fiber,519,0,0
+C10291,2 year,40,Fiber,479,1,0
+C10292,Month-to-month,4,Fiber,518,2,1
+C10293,Month-to-month,10,DSL,265,0,1
+C10294,Month-to-month,12,Fiber,472,1,1
+C10295,Month-to-month,5,Fiber,498,1,1
+C10296,1 year,18,None,99,1,0
+C10297,1 year,28,Fiber,450,0,0
+C10298,1 year,10,Fiber,472,2,1
+C10299,Month-to-month,30,None,111,3,0
+C10300,Month-to-month,1,Fiber,405,0,1
+C10301,Month-to-month,5,Fiber,509,2,1
+C10302,Month-to-month,27,Fiber,326,3,1
+C10303,Month-to-month,8,Fiber,441,2,1
+C10304,Month-to-month,27,DSL,304,0,0
+C10305,Month-to-month,1,DSL,261,2,0
+C10306,Month-to-month,12,DSL,271,3,1
+C10307,Month-to-month,2,DSL,245,1,0
+C10308,Month-to-month,15,DSL,257,1,0
+C10309,2 year,43,Fiber,508,0,0
+C10310,Month-to-month,28,Fiber,523,1,1
+C10311,Month-to-month,6,DSL,263,0,1
+C10312,1 year,71,None,107,0,0
+C10313,Month-to-month,21,DSL,300,1,1
+C10314,Month-to-month,18,None,131,0,0
+C10315,1 year,52,Fiber,563,1,0
+C10316,Month-to-month,1,DSL,283,3,1
+C10317,Month-to-month,4,None,163,1,0
+C10318,Month-to-month,7,DSL,291,2,1
+C10319,Month-to-month,22,None,107,2,0
+C10320,Month-to-month,6,DSL,297,2,1
+C10321,2 year,28,DSL,286,1,0
+C10322,1 year,9,None,132,0,1
+C10323,Month-to-month,11,DSL,262,2,0
+C10324,2 year,21,DSL,229,0,0
+C10325,Month-to-month,23,Fiber,332,3,1
+C10326,Month-to-month,10,None,108,0,1
+C10327,Month-to-month,1,DSL,241,0,0
+C10328,1 year,17,Fiber,460,0,1
+C10329,1 year,72,DSL,320,1,0
+C10330,2 year,20,DSL,348,0,0
+C10331,2 year,20,DSL,283,0,0
+C10332,2 year,38,DSL,272,2,0
+C10333,Month-to-month,37,DSL,298,2,0
+C10334,Month-to-month,1,DSL,278,2,0
+C10335,2 year,23,Fiber,402,1,0
+C10336,2 year,40,Fiber,371,0,0
+C10337,Month-to-month,2,DSL,300,1,1
+C10338,1 year,72,DSL,233,0,1
+C10339,Month-to-month,13,DSL,321,2,1
+C10340,1 year,23,DSL,276,0,0
+C10341,Month-to-month,10,Fiber,468,4,1
+C10342,1 year,18,None,117,1,0
+C10343,Month-to-month,6,DSL,262,3,0
+C10344,Month-to-month,1,DSL,362,1,1
+C10345,Month-to-month,4,Fiber,397,3,1
+C10346,Month-to-month,2,DSL,329,0,0
+C10347,Month-to-month,11,Fiber,373,2,1
+C10348,2 year,25,DSL,276,1,0
+C10349,2 year,21,DSL,245,1,1
+C10350,1 year,32,DSL,261,0,0
+C10351,Month-to-month,26,Fiber,453,2,1
+C10352,1 year,17,DSL,279,0,0
+C10353,1 year,11,DSL,324,1,0
+C10354,Month-to-month,7,Fiber,464,2,1
+C10355,2 year,7,Fiber,441,3,0
+C10356,2 year,40,DSL,332,0,0
+C10357,Month-to-month,12,Fiber,505,0,1
+C10358,1 year,53,Fiber,467,2,0
+C10359,Month-to-month,29,DSL,300,2,0
+C10360,2 year,21,Fiber,465,0,0
+C10361,2 year,19,DSL,314,2,0
+C10362,Month-to-month,32,None,147,1,0
+C10363,1 year,47,Fiber,420,1,0
+C10364,2 year,36,DSL,311,0,0
+C10365,Month-to-month,19,DSL,298,2,0
+C10366,Month-to-month,27,Fiber,467,4,1
+C10367,Month-to-month,19,Fiber,546,1,0
+C10368,Month-to-month,1,DSL,329,3,1
+C10369,Month-to-month,16,None,125,3,1
+C10370,2 year,19,Fiber,415,0,0
+C10371,Month-to-month,21,None,137,2,1
+C10372,Month-to-month,24,DSL,287,1,0
+C10373,2 year,24,None,122,2,0
+C10374,Month-to-month,23,Fiber,512,1,1
+C10375,Month-to-month,30,DSL,293,0,0
+C10376,Month-to-month,7,Fiber,449,4,0
+C10377,Month-to-month,11,None,122,1,0
+C10378,Month-to-month,1,DSL,289,0,1
+C10379,Month-to-month,3,DSL,340,0,1
+C10380,Month-to-month,2,None,139,1,1
+C10381,2 year,14,Fiber,365,1,0
+C10382,Month-to-month,45,DSL,294,2,0
+C10383,1 year,40,None,108,1,0
+C10384,2 year,26,DSL,311,0,0
+C10385,1 year,29,Fiber,478,3,0
+C10386,Month-to-month,4,None,119,1,1
+C10387,Month-to-month,2,None,130,1,0
+C10388,2 year,43,None,98,1,0
+C10389,2 year,21,Fiber,317,0,0
+C10390,Month-to-month,1,Fiber,553,1,1
+C10391,1 year,41,Fiber,408,1,1
+C10392,2 year,64,None,152,0,0
+C10393,2 year,23,Fiber,597,0,0
+C10394,1 year,14,Fiber,442,2,0
+C10395,1 year,72,None,102,0,0
+C10396,1 year,48,DSL,355,1,0
+C10397,Month-to-month,9,None,124,1,0
+C10398,Month-to-month,6,None,112,3,1
+C10399,1 year,62,Fiber,515,2,0
+C10400,2 year,48,Fiber,438,0,0
+C10401,1 year,47,DSL,333,0,0
+C10402,Month-to-month,10,DSL,312,0,0
+C10403,1 year,30,DSL,313,2,0
+C10404,Month-to-month,9,DSL,340,1,0
+C10405,1 year,54,Fiber,409,0,0
+C10406,2 year,72,None,122,1,0
+C10407,1 year,32,Fiber,554,1,1
+C10408,Month-to-month,7,Fiber,490,2,1
+C10409,Month-to-month,12,Fiber,430,0,1
+C10410,Month-to-month,4,None,106,0,0
+C10411,Month-to-month,8,None,136,5,0
+C10412,2 year,35,None,139,1,0
+C10413,Month-to-month,3,DSL,287,1,0
+C10414,2 year,51,None,117,0,0
+C10415,Month-to-month,20,DSL,310,1,0
+C10416,Month-to-month,1,DSL,296,4,1
+C10417,2 year,55,Fiber,391,0,0
+C10418,Month-to-month,3,Fiber,438,0,0
+C10419,Month-to-month,33,DSL,327,1,0
+C10420,Month-to-month,3,DSL,269,2,0
+C10421,Month-to-month,13,Fiber,479,0,1
+C10422,Month-to-month,3,DSL,332,1,1
+C10423,2 year,37,DSL,324,1,0
+C10424,Month-to-month,6,Fiber,492,2,1
+C10425,Month-to-month,3,Fiber,462,1,0
+C10426,1 year,63,None,121,0,0
+C10427,Month-to-month,8,Fiber,408,2,1
+C10428,Month-to-month,6,Fiber,391,1,1
+C10429,Month-to-month,14,Fiber,323,1,1
+C10430,Month-to-month,16,None,115,1,1
+C10431,Month-to-month,8,DSL,294,1,1
+C10432,Month-to-month,15,DSL,321,2,0
+C10433,1 year,67,DSL,312,0,0
+C10434,Month-to-month,37,DSL,341,0,0
+C10435,1 year,24,None,121,1,0
+C10436,1 year,41,Fiber,582,0,0
+C10437,Month-to-month,9,DSL,305,3,0
+C10438,Month-to-month,3,Fiber,521,1,0
+C10439,1 year,45,None,115,0,0
+C10440,Month-to-month,16,None,108,0,0
+C10441,1 year,61,Fiber,428,0,0
+C10442,Month-to-month,10,DSL,364,1,0
+C10443,Month-to-month,12,DSL,337,1,1
+C10444,Month-to-month,4,None,134,3,1
+C10445,1 year,38,Fiber,410,0,0
+C10446,1 year,41,Fiber,455,2,0
+C10447,2 year,38,Fiber,386,1,0
+C10448,1 year,22,Fiber,444,0,0
+C10449,2 year,17,Fiber,473,0,0
+C10450,1 year,21,Fiber,427,1,0
+C10451,2 year,13,Fiber,489,0,0
+C10452,Month-to-month,4,DSL,337,3,0
+C10453,2 year,9,DSL,275,0,0
+C10454,Month-to-month,11,Fiber,363,0,1
+C10455,Month-to-month,13,Fiber,334,1,1
+C10456,2 year,29,Fiber,442,0,0
+C10457,Month-to-month,7,Fiber,428,2,1
+C10458,Month-to-month,8,DSL,237,1,0
+C10459,Month-to-month,4,DSL,324,0,0
+C10460,1 year,7,DSL,338,1,1
+C10461,Month-to-month,23,Fiber,530,0,0
+C10462,Month-to-month,24,DSL,371,2,0
+C10463,Month-to-month,16,Fiber,527,2,1
+C10464,Month-to-month,19,DSL,295,2,1
+C10465,2 year,60,Fiber,422,1,0
+C10466,Month-to-month,27,Fiber,446,2,1
+C10467,2 year,30,Fiber,486,0,0
+C10468,1 year,32,DSL,270,0,0
+C10469,1 year,22,DSL,299,1,0
+C10470,Month-to-month,11,DSL,303,1,0
+C10471,Month-to-month,9,None,129,1,0
+C10472,Month-to-month,16,None,110,0,1
+C10473,Month-to-month,10,None,120,2,1
+C10474,1 year,8,DSL,299,0,0
+C10475,Month-to-month,7,None,117,1,0
+C10476,Month-to-month,4,Fiber,516,4,1
+C10477,Month-to-month,4,DSL,307,0,1
+C10478,2 year,43,DSL,325,0,0
+C10479,2 year,72,None,111,0,0
+C10480,Month-to-month,16,DSL,260,1,0
+C10481,Month-to-month,1,Fiber,358,0,1
+C10482,1 year,24,Fiber,467,0,0
+C10483,2 year,55,DSL,259,1,0
+C10484,1 year,10,DSL,251,1,0
+C10485,Month-to-month,11,Fiber,503,0,1
+C10486,1 year,19,Fiber,503,0,1
+C10487,1 year,30,Fiber,416,1,1
+C10488,Month-to-month,10,Fiber,448,1,1
+C10489,1 year,45,None,120,1,0
+C10490,Month-to-month,2,DSL,306,1,0
+C10491,Month-to-month,5,Fiber,467,4,1
+C10492,2 year,24,None,123,1,0
+C10493,1 year,2,Fiber,449,2,1
+C10494,1 year,34,Fiber,517,1,1
+C10495,Month-to-month,33,DSL,299,2,1
+C10496,2 year,72,DSL,310,1,0
+C10497,2 year,13,None,128,0,0
+C10498,2 year,31,Fiber,556,0,0
+C10499,Month-to-month,20,DSL,257,6,1
+C10500,2 year,39,DSL,298,1,0
+C10501,1 year,25,Fiber,479,0,0
+C10502,Month-to-month,6,DSL,305,3,1
+C10503,Month-to-month,21,None,101,1,1
+C10504,Month-to-month,45,DSL,375,1,1
+C10505,1 year,33,DSL,319,0,0
+C10506,Month-to-month,25,Fiber,387,2,1
+C10507,Month-to-month,10,Fiber,479,0,1
+C10508,Month-to-month,8,None,118,1,0
+C10509,Month-to-month,22,DSL,253,1,0
+C10510,Month-to-month,19,DSL,271,2,0
+C10511,Month-to-month,25,DSL,351,2,1
+C10512,Month-to-month,9,None,127,2,1
+C10513,2 year,72,None,146,0,0
+C10514,Month-to-month,14,Fiber,429,2,1
+C10515,Month-to-month,8,None,139,2,1
+C10516,Month-to-month,23,Fiber,507,1,0
+C10517,Month-to-month,25,Fiber,376,4,1
+C10518,Month-to-month,6,None,141,1,1
+C10519,1 year,7,Fiber,449,3,1
+C10520,Month-to-month,23,DSL,294,4,1
+C10521,Month-to-month,6,DSL,283,2,0
+C10522,2 year,45,Fiber,449,0,0
+C10523,2 year,31,Fiber,449,1,0
+C10524,1 year,24,None,118,1,0
+C10525,1 year,64,Fiber,449,1,0
+C10526,1 year,12,DSL,307,0,0
+C10527,Month-to-month,26,DSL,308,0,1
+C10528,Month-to-month,6,None,134,2,0
+C10529,Month-to-month,15,Fiber,378,2,1
+C10530,2 year,41,None,114,3,0
+C10531,Month-to-month,2,None,145,1,0
+C10532,Month-to-month,11,DSL,280,4,1
+C10533,Month-to-month,18,DSL,252,1,1
+C10534,Month-to-month,10,Fiber,390,0,0
+C10535,Month-to-month,7,DSL,378,1,1
+C10536,Month-to-month,34,DSL,258,1,0
+C10537,2 year,53,DSL,289,1,0
+C10538,1 year,57,Fiber,391,1,0
+C10539,Month-to-month,11,DSL,268,0,0
+C10540,1 year,16,DSL,259,0,0
+C10541,Month-to-month,8,None,122,1,1
+C10542,Month-to-month,4,DSL,307,4,1
+C10543,2 year,26,None,138,1,0
+C10544,Month-to-month,9,Fiber,467,1,0
+C10545,2 year,25,Fiber,410,2,1
+C10546,Month-to-month,15,Fiber,435,1,1
+C10547,Month-to-month,1,Fiber,558,3,1
+C10548,Month-to-month,4,Fiber,434,1,0
+C10549,Month-to-month,1,DSL,312,1,1
+C10550,Month-to-month,5,DSL,356,1,0
+C10551,1 year,8,None,123,0,0
+C10552,Month-to-month,23,Fiber,373,1,0
+C10553,Month-to-month,7,DSL,317,2,0
+C10554,Month-to-month,27,Fiber,505,1,0
+C10555,Month-to-month,6,DSL,319,3,1
+C10556,Month-to-month,9,None,116,0,0
+C10557,Month-to-month,4,DSL,295,3,0
+C10558,2 year,32,DSL,276,1,0
+C10559,2 year,44,DSL,269,2,0
+C10560,1 year,38,None,98,1,0
+C10561,2 year,25,None,130,0,0
+C10562,1 year,72,Fiber,508,0,0
+C10563,1 year,18,DSL,310,0,0
+C10564,1 year,31,None,101,1,0
+C10565,Month-to-month,38,None,128,2,0
+C10566,2 year,49,DSL,312,1,0
+C10567,2 year,22,Fiber,370,1,0
+C10568,Month-to-month,50,Fiber,590,3,0
+C10569,2 year,10,DSL,334,0,0
+C10570,Month-to-month,33,DSL,274,1,1
+C10571,Month-to-month,15,Fiber,451,3,1
+C10572,Month-to-month,24,DSL,295,2,0
+C10573,Month-to-month,22,Fiber,430,3,0
+C10574,Month-to-month,13,Fiber,455,3,1
+C10575,Month-to-month,35,DSL,299,0,0
+C10576,Month-to-month,17,Fiber,391,4,1
+C10577,1 year,48,Fiber,444,2,1
+C10578,1 year,66,DSL,335,2,1
+C10579,1 year,14,Fiber,430,1,0
+C10580,Month-to-month,9,None,140,0,0
+C10581,2 year,38,DSL,315,0,0
+C10582,1 year,33,Fiber,483,2,1
+C10583,2 year,13,None,125,1,0
+C10584,1 year,23,DSL,256,0,0
+C10585,Month-to-month,3,Fiber,420,1,1
+C10586,2 year,31,Fiber,463,0,0
+C10587,Month-to-month,7,None,131,2,1
+C10588,2 year,21,None,114,0,0
+C10589,Month-to-month,6,None,130,3,1
+C10590,Month-to-month,19,DSL,334,1,0
+C10591,Month-to-month,19,Fiber,418,1,0
+C10592,Month-to-month,34,Fiber,425,2,0
+C10593,2 year,28,Fiber,420,3,0
+C10594,Month-to-month,22,Fiber,402,2,0
+C10595,Month-to-month,14,None,109,1,1
+C10596,2 year,43,Fiber,464,0,0
+C10597,Month-to-month,10,None,130,2,1
+C10598,2 year,37,DSL,332,2,0
+C10599,Month-to-month,20,Fiber,473,4,0
+C10600,Month-to-month,26,Fiber,600,0,1
+C10601,2 year,19,Fiber,496,3,0
+C10602,Month-to-month,2,Fiber,491,1,1
+C10603,1 year,30,DSL,326,0,0
+C10604,Month-to-month,3,DSL,288,1,0
+C10605,Month-to-month,31,DSL,282,1,1
+C10606,Month-to-month,24,DSL,312,4,1
+C10607,Month-to-month,7,Fiber,371,2,1
+C10608,Month-to-month,20,Fiber,375,4,1
+C10609,Month-to-month,14,DSL,335,2,1
+C10610,1 year,40,Fiber,509,0,0
+C10611,1 year,72,DSL,255,1,0
+C10612,Month-to-month,9,Fiber,346,1,1
+C10613,Month-to-month,6,DSL,312,2,1
+C10614,Month-to-month,2,DSL,340,1,0
+C10615,Month-to-month,7,None,117,0,1
+C10616,2 year,19,Fiber,520,0,0
+C10617,1 year,26,DSL,298,0,0
+C10618,Month-to-month,10,None,126,1,1
+C10619,1 year,46,Fiber,375,1,0
+C10620,1 year,40,Fiber,436,0,0
+C10621,2 year,6,None,141,0,0
+C10622,1 year,57,Fiber,426,0,0
+C10623,2 year,29,Fiber,368,1,0
+C10624,Month-to-month,1,DSL,284,3,1
+C10625,Month-to-month,10,DSL,308,0,0
+C10626,1 year,50,Fiber,497,0,0
+C10627,Month-to-month,3,DSL,277,3,0
+C10628,1 year,33,None,140,0,0
+C10629,Month-to-month,21,Fiber,535,1,1
+C10630,Month-to-month,32,None,109,0,0
+C10631,Month-to-month,9,Fiber,509,1,1
+C10632,1 year,49,Fiber,406,2,0
+C10633,2 year,26,Fiber,522,0,0
+C10634,Month-to-month,11,Fiber,533,1,1
+C10635,2 year,40,Fiber,304,3,0
+C10636,Month-to-month,8,DSL,296,0,0
+C10637,Month-to-month,4,None,125,2,0
+C10638,Month-to-month,13,Fiber,496,1,0
+C10639,1 year,48,DSL,304,1,0
+C10640,Month-to-month,11,Fiber,475,4,1
+C10641,Month-to-month,7,Fiber,468,1,0
+C10642,1 year,52,Fiber,462,0,0
+C10643,1 year,41,None,123,3,0
+C10644,Month-to-month,15,Fiber,512,3,0
+C10645,Month-to-month,9,None,139,2,0
+C10646,Month-to-month,22,Fiber,404,4,1
+C10647,Month-to-month,49,Fiber,522,0,1
+C10648,Month-to-month,10,None,114,4,1
+C10649,2 year,33,Fiber,483,0,0
+C10650,Month-to-month,6,None,118,0,0
+C10651,Month-to-month,1,Fiber,523,2,1
+C10652,1 year,4,None,119,0,0
+C10653,1 year,69,None,139,1,0
+C10654,1 year,72,DSL,276,2,0
+C10655,Month-to-month,18,None,130,2,1
+C10656,2 year,13,Fiber,436,1,1
+C10657,Month-to-month,2,None,110,1,1
+C10658,1 year,24,None,123,1,0
+C10659,Month-to-month,6,DSL,345,2,1
+C10660,1 year,49,DSL,228,0,0
+C10661,1 year,31,None,124,2,0
+C10662,Month-to-month,1,Fiber,464,2,1
+C10663,Month-to-month,4,Fiber,475,1,1
+C10664,1 year,72,Fiber,521,2,0
+C10665,Month-to-month,17,Fiber,446,0,1
+C10666,2 year,44,DSL,336,1,0
+C10667,2 year,41,None,139,0,0
+C10668,2 year,31,Fiber,422,3,0
+C10669,Month-to-month,29,Fiber,486,2,0
+C10670,Month-to-month,8,Fiber,421,0,1
+C10671,Month-to-month,6,Fiber,537,1,1
+C10672,2 year,34,Fiber,421,2,0
+C10673,1 year,20,None,109,2,0
+C10674,Month-to-month,26,DSL,344,0,0
+C10675,Month-to-month,19,None,107,0,0
+C10676,Month-to-month,9,DSL,349,0,1
+C10677,Month-to-month,13,DSL,310,2,1
+C10678,1 year,49,Fiber,542,3,0
+C10679,1 year,43,Fiber,431,0,1
+C10680,Month-to-month,3,Fiber,471,1,1
+C10681,2 year,25,DSL,300,1,0
+C10682,1 year,36,DSL,277,1,0
+C10683,Month-to-month,25,Fiber,352,2,1
+C10684,Month-to-month,8,DSL,314,0,0
+C10685,Month-to-month,22,Fiber,370,2,0
+C10686,Month-to-month,14,DSL,323,3,1
+C10687,1 year,33,None,111,1,0
+C10688,2 year,8,None,123,1,0
+C10689,1 year,18,DSL,328,1,0
+C10690,1 year,44,Fiber,476,1,0
+C10691,Month-to-month,5,Fiber,553,0,1
+C10692,Month-to-month,11,None,131,1,0
+C10693,Month-to-month,8,DSL,237,2,1
+C10694,Month-to-month,24,DSL,258,2,1
+C10695,Month-to-month,16,Fiber,449,4,0
+C10696,1 year,25,DSL,236,0,0
+C10697,Month-to-month,12,DSL,273,2,1
+C10698,1 year,23,DSL,280,3,1
+C10699,1 year,20,DSL,362,1,0
+C10700,Month-to-month,4,None,102,1,1
+C10701,Month-to-month,17,Fiber,420,0,0
+C10702,Month-to-month,6,Fiber,421,0,1
+C10703,Month-to-month,42,DSL,282,2,0
+C10704,2 year,33,None,114,0,0
+C10705,1 year,7,DSL,251,1,0
+C10706,2 year,34,DSL,246,1,0
+C10707,1 year,25,Fiber,424,2,0
+C10708,Month-to-month,15,DSL,321,0,1
+C10709,2 year,66,None,115,0,0
+C10710,Month-to-month,11,DSL,359,2,1
+C10711,Month-to-month,5,Fiber,397,1,1
+C10712,1 year,18,DSL,327,0,0
+C10713,Month-to-month,21,Fiber,470,0,1
+C10714,Month-to-month,2,DSL,329,3,1
+C10715,Month-to-month,29,Fiber,475,1,0
+C10716,Month-to-month,24,DSL,278,0,1
+C10717,1 year,65,None,138,0,0
+C10718,Month-to-month,9,Fiber,389,1,1
+C10719,1 year,63,DSL,284,1,0
+C10720,Month-to-month,3,Fiber,449,2,0
+C10721,1 year,37,None,118,0,0
+C10722,1 year,24,Fiber,410,0,0
+C10723,Month-to-month,23,Fiber,496,3,0
+C10724,1 year,19,Fiber,357,1,1
+C10725,Month-to-month,5,None,122,2,0
+C10726,Month-to-month,13,DSL,354,1,0
+C10727,Month-to-month,12,None,121,0,0
+C10728,Month-to-month,17,None,120,0,0
+C10729,Month-to-month,22,None,132,1,0
+C10730,Month-to-month,4,DSL,333,2,1
+C10731,Month-to-month,4,Fiber,508,0,0
+C10732,Month-to-month,5,None,111,1,1
+C10733,2 year,41,DSL,368,0,0
+C10734,Month-to-month,6,None,134,3,1
+C10735,Month-to-month,15,DSL,247,2,0
+C10736,Month-to-month,3,DSL,317,2,1
+C10737,1 year,16,Fiber,533,1,1
+C10738,Month-to-month,8,DSL,238,0,0
+C10739,1 year,47,DSL,312,2,0
+C10740,2 year,35,None,105,0,0
+C10741,2 year,24,None,123,0,0
+C10742,1 year,25,DSL,342,0,0
+C10743,Month-to-month,20,DSL,252,1,0
+C10744,Month-to-month,6,Fiber,509,0,1
+C10745,Month-to-month,5,None,102,3,0
+C10746,Month-to-month,8,Fiber,513,1,1
+C10747,1 year,21,DSL,282,0,0
+C10748,Month-to-month,9,None,120,1,0
+C10749,Month-to-month,22,DSL,274,2,0
+C10750,2 year,63,DSL,296,1,0
+C10751,Month-to-month,3,DSL,235,2,1
+C10752,Month-to-month,2,Fiber,380,0,0
+C10753,1 year,39,DSL,267,0,0
+C10754,Month-to-month,9,None,114,2,1
+C10755,Month-to-month,21,None,122,1,0
+C10756,1 year,50,Fiber,471,0,0
+C10757,2 year,32,None,131,2,0
+C10758,2 year,26,Fiber,336,0,0
+C10759,1 year,13,None,122,1,0
+C10760,Month-to-month,7,Fiber,449,0,0
+C10761,Month-to-month,18,Fiber,427,1,1
+C10762,2 year,4,Fiber,414,1,0
+C10763,Month-to-month,7,None,136,1,1
+C10764,Month-to-month,13,None,124,3,0
+C10765,Month-to-month,24,None,114,3,0
+C10766,Month-to-month,14,Fiber,414,1,1
+C10767,Month-to-month,11,Fiber,435,1,1
+C10768,1 year,46,Fiber,520,0,0
+C10769,Month-to-month,7,DSL,361,2,0
+C10770,1 year,35,DSL,300,0,0
+C10771,Month-to-month,14,Fiber,412,0,1
+C10772,1 year,67,Fiber,419,0,0
+C10773,1 year,31,None,101,4,0
+C10774,1 year,29,DSL,358,1,0
+C10775,Month-to-month,20,Fiber,477,3,1
+C10776,1 year,71,DSL,265,0,0
+C10777,Month-to-month,2,DSL,254,0,1
+C10778,2 year,39,DSL,270,0,0
+C10779,1 year,18,DSL,292,2,0
+C10780,Month-to-month,5,DSL,282,2,1
+C10781,Month-to-month,15,Fiber,489,2,1
+C10782,Month-to-month,13,Fiber,488,2,1
+C10783,Month-to-month,25,None,111,2,0
+C10784,Month-to-month,7,None,127,0,1
+C10785,Month-to-month,28,Fiber,442,1,0
+C10786,2 year,14,None,139,2,0
+C10787,2 year,25,DSL,337,0,0
+C10788,1 year,50,Fiber,454,2,1
+C10789,Month-to-month,7,Fiber,387,0,0
+C10790,Month-to-month,1,Fiber,435,0,1
+C10791,2 year,48,None,132,0,0
+C10792,Month-to-month,5,DSL,343,0,0
+C10793,2 year,30,None,126,1,0
+C10794,Month-to-month,5,Fiber,424,2,1
+C10795,2 year,24,DSL,318,0,0
+C10796,1 year,28,DSL,361,1,0
+C10797,1 year,15,DSL,326,0,0
+C10798,Month-to-month,1,Fiber,433,0,1
+C10799,2 year,12,DSL,313,1,0
+C10800,1 year,32,None,122,2,0
+C10801,1 year,11,DSL,332,1,0
+C10802,Month-to-month,15,Fiber,429,2,1
+C10803,1 year,39,DSL,278,0,0
+C10804,Month-to-month,9,Fiber,456,1,1
+C10805,Month-to-month,8,DSL,240,4,1
+C10806,1 year,28,Fiber,433,0,0
+C10807,2 year,45,Fiber,485,0,0
+C10808,1 year,57,Fiber,400,0,0
+C10809,Month-to-month,8,None,161,1,1
+C10810,1 year,45,None,120,1,0
+C10811,2 year,23,Fiber,529,0,0
+C10812,1 year,18,Fiber,456,1,1
+C10813,Month-to-month,18,None,93,3,1
+C10814,Month-to-month,11,DSL,228,2,0
+C10815,Month-to-month,5,DSL,325,1,0
+C10816,Month-to-month,72,None,123,0,0
+C10817,Month-to-month,58,Fiber,389,2,1
+C10818,Month-to-month,8,Fiber,378,0,0
+C10819,1 year,40,DSL,263,1,0
+C10820,1 year,36,DSL,314,1,1
+C10821,Month-to-month,30,None,89,1,0
+C10822,Month-to-month,2,Fiber,436,2,1
+C10823,Month-to-month,5,DSL,310,2,1
+C10824,1 year,52,DSL,357,0,0
+C10825,1 year,42,DSL,337,1,0
+C10826,Month-to-month,8,DSL,243,2,1
+C10827,Month-to-month,16,DSL,314,4,1
+C10828,Month-to-month,8,DSL,314,2,0
+C10829,1 year,72,Fiber,498,0,0
+C10830,1 year,34,None,116,1,0
+C10831,1 year,17,None,118,1,0
+C10832,Month-to-month,28,DSL,297,4,1
+C10833,Month-to-month,5,None,124,2,0
+C10834,Month-to-month,14,Fiber,503,0,1
+C10835,2 year,40,Fiber,436,2,0
+C10836,1 year,63,DSL,350,2,0
+C10837,Month-to-month,5,DSL,299,0,0
+C10838,1 year,67,None,117,1,1
+C10839,Month-to-month,3,None,120,2,0
+C10840,Month-to-month,18,Fiber,413,0,0
+C10841,1 year,21,Fiber,465,0,0
+C10842,1 year,9,Fiber,342,0,0
+C10843,Month-to-month,7,DSL,284,3,1
+C10844,Month-to-month,7,None,134,1,1
+C10845,2 year,26,Fiber,466,1,0
+C10846,2 year,70,DSL,298,0,0
+C10847,2 year,42,Fiber,408,2,0
+C10848,1 year,11,Fiber,481,0,0
+C10849,1 year,44,DSL,344,1,0
+C10850,Month-to-month,17,None,111,0,1
+C10851,2 year,60,DSL,264,1,0
+C10852,1 year,27,None,116,1,0
+C10853,1 year,39,DSL,341,0,0
+C10854,Month-to-month,16,Fiber,369,1,1
+C10855,Month-to-month,10,Fiber,532,3,1
+C10856,1 year,21,DSL,280,1,0
+C10857,Month-to-month,1,Fiber,471,6,1
+C10858,1 year,46,Fiber,490,2,0
+C10859,Month-to-month,10,None,137,0,0
+C10860,2 year,33,Fiber,366,0,0
+C10861,2 year,44,DSL,345,1,0
+C10862,Month-to-month,6,Fiber,507,2,1
+C10863,Month-to-month,19,None,123,2,0
+C10864,1 year,55,Fiber,421,2,0
+C10865,1 year,38,Fiber,363,0,0
+C10866,2 year,45,Fiber,455,2,0
+C10867,Month-to-month,9,DSL,326,0,1
+C10868,Month-to-month,8,Fiber,495,1,0
+C10869,1 year,49,DSL,309,0,0
+C10870,Month-to-month,14,Fiber,451,1,1
+C10871,Month-to-month,10,Fiber,449,0,0
+C10872,Month-to-month,2,Fiber,424,0,1
+C10873,Month-to-month,11,Fiber,477,1,1
+C10874,1 year,2,Fiber,443,0,0
+C10875,Month-to-month,12,None,114,1,1
+C10876,Month-to-month,7,Fiber,485,1,0
+C10877,Month-to-month,22,Fiber,465,5,1
+C10878,Month-to-month,8,None,89,3,0
+C10879,Month-to-month,4,None,111,1,0
+C10880,Month-to-month,41,Fiber,467,4,1
+C10881,Month-to-month,21,None,131,0,0
+C10882,1 year,56,DSL,259,1,0
+C10883,Month-to-month,7,Fiber,491,2,0
+C10884,1 year,55,Fiber,508,0,0
+C10885,Month-to-month,25,DSL,280,1,1
+C10886,Month-to-month,27,DSL,277,2,1
+C10887,2 year,38,DSL,312,1,1
+C10888,Month-to-month,5,DSL,306,1,0
+C10889,Month-to-month,3,Fiber,518,5,1
+C10890,Month-to-month,15,Fiber,391,3,1
+C10891,Month-to-month,15,Fiber,460,3,1
+C10892,1 year,7,Fiber,356,2,0
+C10893,Month-to-month,5,DSL,343,1,1
+C10894,1 year,26,DSL,294,1,0
+C10895,2 year,37,None,131,0,0
+C10896,1 year,52,None,116,1,0
+C10897,Month-to-month,5,DSL,277,1,1
+C10898,1 year,18,Fiber,390,1,1
+C10899,2 year,27,None,119,1,0
+C10900,1 year,26,DSL,285,1,0
+C10901,Month-to-month,15,Fiber,434,0,0
+C10902,2 year,11,None,139,2,0
+C10903,Month-to-month,6,Fiber,398,1,1
+C10904,Month-to-month,3,Fiber,326,0,1
+C10905,Month-to-month,1,Fiber,487,1,1
+C10906,2 year,15,DSL,311,4,1
+C10907,Month-to-month,39,None,116,2,1
+C10908,1 year,13,Fiber,429,0,0
+C10909,1 year,52,Fiber,506,2,0
+C10910,Month-to-month,13,Fiber,526,1,1
+C10911,Month-to-month,25,DSL,281,0,1
+C10912,Month-to-month,25,None,120,2,0
+C10913,1 year,43,Fiber,464,1,1
+C10914,Month-to-month,1,None,121,1,1
+C10915,1 year,33,DSL,321,1,0
+C10916,2 year,31,None,130,1,0
+C10917,1 year,45,None,119,3,0
+C10918,1 year,33,Fiber,404,1,0
+C10919,1 year,30,None,108,2,0
+C10920,1 year,20,None,116,0,0
+C10921,Month-to-month,8,Fiber,532,2,1
+C10922,Month-to-month,2,DSL,289,1,1
+C10923,1 year,30,DSL,238,0,0
+C10924,1 year,46,DSL,296,0,0
+C10925,Month-to-month,22,DSL,352,2,1
+C10926,Month-to-month,50,DSL,280,0,0
+C10927,1 year,21,None,137,0,0
+C10928,Month-to-month,20,None,112,1,1
+C10929,Month-to-month,21,Fiber,462,1,0
+C10930,1 year,41,Fiber,307,3,0
+C10931,2 year,27,Fiber,445,0,0
+C10932,1 year,14,None,127,1,0
+C10933,Month-to-month,8,DSL,311,2,1
+C10934,Month-to-month,2,Fiber,372,0,0
+C10935,Month-to-month,26,DSL,337,1,0
+C10936,1 year,55,DSL,301,0,0
+C10937,1 year,41,DSL,292,0,0
+C10938,1 year,58,DSL,239,0,0
+C10939,Month-to-month,7,None,108,2,1
+C10940,Month-to-month,7,Fiber,493,3,1
+C10941,2 year,18,DSL,344,1,0
+C10942,1 year,31,None,134,0,0
+C10943,Month-to-month,10,Fiber,430,2,1
+C10944,Month-to-month,5,DSL,312,0,0
+C10945,1 year,13,DSL,260,1,0
+C10946,1 year,9,Fiber,443,2,0
+C10947,2 year,18,Fiber,471,2,1
+C10948,2 year,37,Fiber,541,1,0
+C10949,Month-to-month,10,None,108,4,1
+C10950,1 year,28,Fiber,503,0,0
+C10951,1 year,17,DSL,287,0,0
+C10952,1 year,33,None,87,2,0
+C10953,Month-to-month,11,Fiber,481,0,0
+C10954,Month-to-month,5,None,132,2,1
+C10955,Month-to-month,6,Fiber,439,2,1
+C10956,Month-to-month,10,Fiber,507,1,1
+C10957,1 year,37,DSL,336,1,0
+C10958,Month-to-month,5,DSL,271,1,1
+C10959,1 year,25,Fiber,469,0,0
+C10960,Month-to-month,28,DSL,267,1,0
+C10961,2 year,72,None,140,2,0
+C10962,1 year,49,Fiber,456,0,0
+C10963,2 year,58,DSL,255,0,0
+C10964,Month-to-month,21,DSL,267,4,0
+C10965,Month-to-month,13,DSL,335,1,1
+C10966,1 year,13,DSL,247,1,0
+C10967,1 year,49,Fiber,329,1,0
+C10968,2 year,12,Fiber,367,0,0
+C10969,Month-to-month,7,None,106,1,0
+C10970,2 year,55,None,116,1,0
+C10971,Month-to-month,3,None,142,0,0
+C10972,1 year,70,None,130,1,0
+C10973,Month-to-month,2,DSL,307,1,1
+C10974,Month-to-month,33,DSL,276,2,0
+C10975,1 year,8,Fiber,448,0,0
+C10976,1 year,20,Fiber,458,0,0
+C10977,Month-to-month,14,None,108,1,1
+C10978,1 year,16,DSL,280,1,0
+C10979,Month-to-month,14,Fiber,431,0,0
+C10980,Month-to-month,6,Fiber,449,0,1
+C10981,2 year,45,DSL,254,0,0
+C10982,Month-to-month,25,None,132,3,0
+C10983,Month-to-month,25,None,104,2,0
+C10984,1 year,65,Fiber,494,2,0
+C10985,Month-to-month,14,DSL,289,2,0
+C10986,2 year,48,Fiber,427,1,0
+C10987,Month-to-month,11,DSL,315,3,0
+C10988,2 year,72,None,127,1,0
+C10989,1 year,18,None,137,0,0
+C10990,1 year,14,DSL,270,2,0
+C10991,Month-to-month,11,None,129,0,1
+C10992,Month-to-month,17,Fiber,492,2,1
+C10993,Month-to-month,10,None,117,2,0
+C10994,Month-to-month,5,Fiber,428,6,1
+C10995,1 year,14,None,126,4,1
+C10996,Month-to-month,11,Fiber,436,2,1
+C10997,Month-to-month,11,Fiber,436,3,0
+C10998,1 year,48,Fiber,487,0,0
+C10999,2 year,27,DSL,351,1,0
+C11000,Month-to-month,14,DSL,354,0,0
+C11001,Month-to-month,12,DSL,419,1,0
+C11002,1 year,27,DSL,339,1,0
+C11003,Month-to-month,9,DSL,287,0,1
+C11004,Month-to-month,12,DSL,300,0,0
+C11005,Month-to-month,7,DSL,306,3,1
+C11006,Month-to-month,23,Fiber,463,1,1
+C11007,Month-to-month,6,Fiber,430,0,1
+C11008,Month-to-month,30,None,135,1,0
+C11009,2 year,65,Fiber,443,2,0
+C11010,Month-to-month,9,DSL,213,1,1
+C11011,1 year,32,Fiber,470,0,0
+C11012,2 year,60,Fiber,453,0,0
+C11013,Month-to-month,15,DSL,265,1,1
+C11014,2 year,67,DSL,292,2,0
+C11015,Month-to-month,32,Fiber,440,2,1
+C11016,2 year,20,DSL,247,1,0
+C11017,Month-to-month,7,DSL,281,1,1
+C11018,Month-to-month,2,Fiber,449,1,1
+C11019,2 year,55,None,113,3,0
+C11020,1 year,47,DSL,334,2,0
+C11021,Month-to-month,2,DSL,236,2,1
+C11022,2 year,23,None,126,0,0
+C11023,Month-to-month,12,None,117,2,1
+C11024,Month-to-month,18,Fiber,496,3,1
+C11025,1 year,32,Fiber,459,2,0
+C11026,Month-to-month,12,DSL,318,2,0
+C11027,Month-to-month,2,DSL,370,0,1
+C11028,Month-to-month,4,Fiber,382,1,1
+C11029,1 year,14,DSL,242,1,0
+C11030,1 year,36,None,107,1,0
+C11031,1 year,41,None,108,1,0
+C11032,Month-to-month,12,Fiber,428,3,1
+C11033,2 year,41,Fiber,477,0,0
+C11034,Month-to-month,2,Fiber,510,4,1
+C11035,1 year,8,None,110,0,0
+C11036,2 year,39,DSL,334,1,0
+C11037,1 year,19,Fiber,388,4,1
+C11038,Month-to-month,8,Fiber,478,0,0
+C11039,Month-to-month,14,DSL,342,0,0
+C11040,Month-to-month,3,None,99,2,1
+C11041,Month-to-month,16,Fiber,416,0,1
+C11042,Month-to-month,28,Fiber,481,2,1
+C11043,Month-to-month,16,Fiber,371,0,0
+C11044,2 year,29,None,122,4,0
+C11045,1 year,18,Fiber,474,2,0
+C11046,Month-to-month,2,DSL,321,2,1
+C11047,1 year,17,None,127,2,0
+C11048,Month-to-month,4,DSL,306,3,0
+C11049,Month-to-month,5,None,150,1,0
+C11050,2 year,41,Fiber,415,3,1
+C11051,Month-to-month,39,Fiber,462,0,0
+C11052,Month-to-month,7,None,138,1,0
+C11053,Month-to-month,34,DSL,306,1,0
+C11054,Month-to-month,16,Fiber,473,2,1
+C11055,1 year,41,Fiber,486,0,0
+C11056,Month-to-month,9,Fiber,465,2,1
+C11057,2 year,43,Fiber,511,0,0
+C11058,1 year,20,Fiber,417,0,0
+C11059,Month-to-month,28,DSL,222,1,0
+C11060,Month-to-month,31,DSL,275,1,1
+C11061,Month-to-month,8,Fiber,481,2,1
+C11062,Month-to-month,8,None,119,2,1
+C11063,2 year,15,None,135,1,0
+C11064,Month-to-month,7,None,143,5,1
+C11065,Month-to-month,16,DSL,259,2,0
+C11066,Month-to-month,1,Fiber,458,0,1
+C11067,2 year,26,DSL,339,2,0
+C11068,Month-to-month,6,DSL,304,0,0
+C11069,1 year,32,Fiber,405,1,0
+C11070,Month-to-month,15,DSL,288,4,1
+C11071,Month-to-month,22,Fiber,444,0,1
+C11072,1 year,31,DSL,290,1,0
+C11073,2 year,18,Fiber,479,1,0
+C11074,1 year,37,DSL,274,1,0
+C11075,Month-to-month,28,DSL,336,1,1
+C11076,2 year,36,Fiber,513,1,0
+C11077,Month-to-month,24,DSL,277,2,0
+C11078,2 year,51,DSL,300,1,0
+C11079,2 year,32,Fiber,577,1,0
+C11080,Month-to-month,9,DSL,326,2,1
+C11081,Month-to-month,37,Fiber,468,0,1
+C11082,Month-to-month,17,Fiber,486,1,1
+C11083,1 year,40,None,127,1,0
+C11084,Month-to-month,12,Fiber,427,3,1
+C11085,Month-to-month,20,Fiber,494,2,1
+C11086,1 year,17,Fiber,460,0,0
+C11087,2 year,15,Fiber,475,2,0
+C11088,Month-to-month,25,Fiber,387,0,1
+C11089,1 year,15,None,126,0,0
+C11090,2 year,35,Fiber,480,0,0
+C11091,Month-to-month,15,DSL,261,2,1
+C11092,1 year,31,None,112,1,0
+C11093,Month-to-month,12,DSL,306,0,0
+C11094,2 year,38,DSL,276,2,0
+C11095,1 year,48,Fiber,511,3,0
+C11096,2 year,28,DSL,279,0,0
+C11097,Month-to-month,14,Fiber,379,1,1
+C11098,Month-to-month,8,None,128,1,0
+C11099,Month-to-month,4,DSL,269,3,0
+C11100,1 year,56,Fiber,476,0,0
+C11101,1 year,25,DSL,314,1,0
+C11102,1 year,34,Fiber,408,1,0
+C11103,1 year,16,DSL,323,0,0
+C11104,1 year,47,Fiber,427,2,1
+C11105,Month-to-month,2,DSL,313,0,0
+C11106,Month-to-month,1,Fiber,527,1,1
+C11107,2 year,58,DSL,304,0,0
+C11108,1 year,33,DSL,268,1,0
+C11109,Month-to-month,8,Fiber,541,0,0
+C11110,2 year,41,Fiber,537,0,0
+C11111,Month-to-month,13,None,110,0,0
+C11112,2 year,21,Fiber,427,0,0
+C11113,Month-to-month,15,None,135,0,0
+C11114,Month-to-month,20,Fiber,399,2,1
+C11115,1 year,47,DSL,237,0,0
+C11116,Month-to-month,6,Fiber,418,1,1
+C11117,1 year,24,DSL,294,0,0
+C11118,1 year,34,DSL,386,1,0
+C11119,1 year,11,DSL,262,0,0
+C11120,Month-to-month,8,DSL,311,1,0
+C11121,Month-to-month,1,DSL,294,1,0
+C11122,1 year,30,DSL,346,1,1
+C11123,1 year,59,DSL,338,0,0
+C11124,Month-to-month,22,Fiber,388,3,1
+C11125,1 year,72,Fiber,531,0,0
+C11126,Month-to-month,21,Fiber,461,2,0
+C11127,Month-to-month,34,Fiber,447,3,1
+C11128,Month-to-month,15,None,96,2,1
+C11129,Month-to-month,52,Fiber,447,2,0
+C11130,2 year,15,Fiber,427,0,0
+C11131,1 year,31,DSL,259,0,0
+C11132,2 year,50,DSL,305,0,0
+C11133,1 year,51,None,112,0,0
+C11134,Month-to-month,19,DSL,267,4,1
+C11135,Month-to-month,1,DSL,292,1,0
+C11136,Month-to-month,26,Fiber,479,2,1
+C11137,Month-to-month,3,DSL,307,0,1
+C11138,Month-to-month,18,Fiber,394,2,0
+C11139,2 year,42,Fiber,446,0,0
+C11140,1 year,14,Fiber,419,1,0
+C11141,1 year,18,DSL,297,1,1
+C11142,1 year,43,Fiber,391,0,0
+C11143,2 year,32,Fiber,330,0,0
+C11144,Month-to-month,37,Fiber,428,1,0
+C11145,1 year,20,DSL,276,1,0
+C11146,Month-to-month,41,DSL,278,1,1
+C11147,Month-to-month,18,None,119,0,1
+C11148,2 year,43,DSL,313,1,0
+C11149,2 year,3,DSL,312,1,0
+C11150,Month-to-month,6,Fiber,465,2,0
+C11151,1 year,53,DSL,340,2,0
+C11152,Month-to-month,30,DSL,334,1,0
+C11153,Month-to-month,7,DSL,298,3,1
+C11154,2 year,39,None,118,0,0
+C11155,1 year,69,DSL,379,0,0
+C11156,Month-to-month,9,None,149,0,0
+C11157,1 year,16,Fiber,359,1,0
+C11158,Month-to-month,7,Fiber,487,2,0
+C11159,Month-to-month,1,DSL,232,2,1
+C11160,1 year,53,Fiber,515,1,0
+C11161,2 year,52,DSL,327,0,0
+C11162,Month-to-month,10,None,115,2,0
+C11163,Month-to-month,16,Fiber,431,2,1
+C11164,2 year,33,Fiber,478,0,0
+C11165,Month-to-month,13,Fiber,410,3,1
+C11166,1 year,45,Fiber,451,1,0
+C11167,Month-to-month,11,DSL,284,2,0
+C11168,Month-to-month,8,Fiber,372,1,1
+C11169,1 year,72,DSL,347,0,0
+C11170,Month-to-month,9,None,130,5,1
+C11171,Month-to-month,30,None,116,0,0
+C11172,Month-to-month,19,Fiber,478,1,1
+C11173,Month-to-month,6,Fiber,607,1,0
+C11174,1 year,12,DSL,277,2,0
+C11175,1 year,17,DSL,282,0,0
+C11176,Month-to-month,19,Fiber,493,0,1
+C11177,Month-to-month,37,Fiber,374,2,0
+C11178,2 year,16,Fiber,381,0,0
+C11179,Month-to-month,8,DSL,327,1,1
+C11180,Month-to-month,8,Fiber,491,2,1
+C11181,Month-to-month,5,None,128,2,0
+C11182,Month-to-month,1,DSL,318,4,1
+C11183,Month-to-month,18,DSL,260,1,1
+C11184,1 year,61,Fiber,508,1,0
+C11185,2 year,24,DSL,222,0,0
+C11186,2 year,31,DSL,295,0,0
+C11187,1 year,64,None,141,1,0
+C11188,Month-to-month,6,DSL,319,0,0
+C11189,Month-to-month,18,Fiber,485,1,1
+C11190,Month-to-month,23,None,136,4,1
+C11191,Month-to-month,11,Fiber,374,1,0
+C11192,1 year,16,Fiber,465,0,0
+C11193,Month-to-month,2,DSL,310,2,1
+C11194,Month-to-month,3,DSL,266,1,1
+C11195,Month-to-month,6,Fiber,493,0,1
+C11196,Month-to-month,25,Fiber,513,2,1
+C11197,Month-to-month,9,DSL,354,1,0
+C11198,2 year,51,Fiber,503,1,0
+C11199,Month-to-month,7,None,87,0,0
+C11200,1 year,29,DSL,363,0,0
+C11201,Month-to-month,7,DSL,247,2,1
+C11202,2 year,6,Fiber,488,0,0
+C11203,Month-to-month,22,DSL,311,1,0
+C11204,Month-to-month,18,Fiber,513,2,0
+C11205,1 year,23,None,122,1,0
+C11206,Month-to-month,12,DSL,316,0,0
+C11207,Month-to-month,23,Fiber,395,1,0
+C11208,Month-to-month,18,DSL,281,2,0
+C11209,Month-to-month,24,Fiber,513,2,1
+C11210,Month-to-month,29,DSL,248,1,0
+C11211,Month-to-month,18,Fiber,401,0,1
+C11212,Month-to-month,27,Fiber,542,2,1
+C11213,1 year,33,None,111,2,0
+C11214,Month-to-month,11,None,123,1,0
+C11215,Month-to-month,8,DSL,278,5,1
+C11216,Month-to-month,14,Fiber,411,3,0
+C11217,Month-to-month,24,None,132,3,1
+C11218,Month-to-month,3,Fiber,429,1,0
+C11219,Month-to-month,5,Fiber,452,3,1
+C11220,2 year,13,None,131,3,0
+C11221,Month-to-month,20,None,106,1,0
+C11222,Month-to-month,24,DSL,335,3,1
+C11223,1 year,29,Fiber,486,0,0
+C11224,Month-to-month,20,DSL,360,2,0
+C11225,Month-to-month,9,DSL,277,1,1
+C11226,Month-to-month,6,Fiber,534,2,1
+C11227,1 year,24,DSL,275,2,0
+C11228,1 year,3,None,101,0,0
+C11229,Month-to-month,12,None,119,0,0
+C11230,Month-to-month,14,None,107,1,0
+C11231,Month-to-month,25,DSL,342,2,0
+C11232,1 year,10,Fiber,495,3,1
+C11233,Month-to-month,21,Fiber,406,0,0
+C11234,2 year,48,Fiber,427,1,0
+C11235,2 year,72,Fiber,386,1,0
+C11236,1 year,59,Fiber,508,1,0
+C11237,2 year,17,DSL,231,0,0
+C11238,Month-to-month,8,DSL,315,2,0
+C11239,Month-to-month,1,DSL,306,1,1
+C11240,2 year,31,Fiber,493,2,1
+C11241,1 year,32,None,123,1,0
+C11242,Month-to-month,9,DSL,304,1,0
+C11243,1 year,29,None,133,0,0
+C11244,Month-to-month,18,Fiber,451,2,1
+C11245,2 year,13,DSL,274,2,0
+C11246,2 year,37,Fiber,500,3,0
+C11247,1 year,29,None,106,2,1
+C11248,2 year,22,Fiber,592,1,0
+C11249,1 year,17,DSL,270,0,0
+C11250,1 year,37,DSL,310,2,0
+C11251,Month-to-month,20,None,125,1,0
+C11252,Month-to-month,4,Fiber,388,1,1
+C11253,1 year,26,None,107,0,0
+C11254,Month-to-month,5,Fiber,432,1,0
+C11255,1 year,23,Fiber,410,0,0
+C11256,1 year,32,DSL,296,0,1
+C11257,Month-to-month,16,Fiber,369,1,0
+C11258,Month-to-month,19,DSL,277,0,0
+C11259,Month-to-month,2,Fiber,404,3,1
+C11260,Month-to-month,14,Fiber,394,3,1
+C11261,Month-to-month,23,Fiber,443,1,0
+C11262,Month-to-month,30,Fiber,463,1,1
+C11263,Month-to-month,12,None,141,2,1
+C11264,Month-to-month,30,DSL,317,4,0
+C11265,Month-to-month,16,Fiber,433,0,0
+C11266,2 year,31,DSL,257,1,0
+C11267,Month-to-month,1,DSL,321,2,0
+C11268,Month-to-month,9,Fiber,383,0,1
+C11269,1 year,12,DSL,273,1,0
+C11270,1 year,72,Fiber,481,0,0
+C11271,2 year,14,Fiber,415,0,0
+C11272,Month-to-month,17,DSL,376,1,1
+C11273,2 year,21,Fiber,414,1,0
+C11274,Month-to-month,8,Fiber,493,2,1
+C11275,2 year,40,None,110,0,0
+C11276,Month-to-month,4,DSL,295,2,1
+C11277,Month-to-month,14,Fiber,482,4,0
+C11278,2 year,65,Fiber,495,0,0
+C11279,Month-to-month,5,None,115,3,0
+C11280,Month-to-month,6,Fiber,555,0,0
+C11281,Month-to-month,11,Fiber,533,1,1
+C11282,Month-to-month,4,DSL,243,2,0
+C11283,Month-to-month,1,DSL,287,0,1
+C11284,2 year,57,None,109,1,0
+C11285,2 year,23,Fiber,445,0,0
+C11286,Month-to-month,18,DSL,293,2,1
+C11287,Month-to-month,10,Fiber,447,3,1
+C11288,Month-to-month,2,DSL,315,1,0
+C11289,2 year,63,Fiber,408,0,0
+C11290,Month-to-month,3,DSL,306,2,0
+C11291,2 year,42,Fiber,400,0,0
+C11292,Month-to-month,9,Fiber,463,3,1
+C11293,1 year,26,Fiber,449,0,0
+C11294,2 year,20,None,124,0,0
+C11295,Month-to-month,1,DSL,265,2,1
+C11296,Month-to-month,8,None,109,2,1
+C11297,1 year,36,DSL,346,0,0
+C11298,Month-to-month,1,DSL,248,3,1
+C11299,Month-to-month,7,DSL,309,2,0
+C11300,2 year,34,None,110,1,0
+C11301,1 year,22,DSL,280,1,0
+C11302,Month-to-month,27,Fiber,483,0,1
+C11303,Month-to-month,8,DSL,302,1,0
+C11304,2 year,40,DSL,327,0,0
+C11305,Month-to-month,2,DSL,253,0,0
+C11306,2 year,52,None,130,0,0
+C11307,1 year,72,Fiber,451,0,0
+C11308,Month-to-month,27,None,125,2,1
+C11309,2 year,33,DSL,238,0,0
+C11310,Month-to-month,33,DSL,324,1,0
+C11311,Month-to-month,11,DSL,287,3,0
+C11312,Month-to-month,16,Fiber,480,1,0
+C11313,1 year,37,DSL,300,0,0
+C11314,Month-to-month,7,Fiber,464,2,1
+C11315,Month-to-month,2,None,140,3,1
+C11316,1 year,65,None,131,0,0
+C11317,Month-to-month,6,DSL,256,1,0
+C11318,Month-to-month,4,Fiber,451,1,1
+C11319,Month-to-month,27,DSL,357,0,0
+C11320,Month-to-month,28,None,110,1,0
+C11321,Month-to-month,9,Fiber,490,4,1
+C11322,1 year,57,DSL,272,1,0
+C11323,Month-to-month,1,None,117,0,0
+C11324,1 year,16,None,127,0,0
+C11325,Month-to-month,17,DSL,313,1,1
+C11326,2 year,24,DSL,281,1,0
+C11327,Month-to-month,40,None,119,1,0
+C11328,1 year,15,Fiber,378,2,0
+C11329,Month-to-month,8,None,92,3,0
+C11330,Month-to-month,16,DSL,291,3,0
+C11331,2 year,14,DSL,281,0,0
+C11332,Month-to-month,14,Fiber,509,3,1
+C11333,Month-to-month,3,None,74,1,1
+C11334,Month-to-month,16,Fiber,490,0,1
+C11335,Month-to-month,32,Fiber,507,3,1
+C11336,Month-to-month,1,Fiber,460,4,0
+C11337,1 year,28,Fiber,404,0,0
+C11338,Month-to-month,14,DSL,326,2,1
+C11339,Month-to-month,7,DSL,232,0,0
+C11340,2 year,10,Fiber,384,1,0
+C11341,Month-to-month,20,None,110,3,1
+C11342,Month-to-month,25,DSL,239,1,0
+C11343,Month-to-month,8,Fiber,429,4,1
+C11344,Month-to-month,5,Fiber,432,1,0
+C11345,Month-to-month,9,Fiber,413,3,1
+C11346,1 year,23,Fiber,459,0,0
+C11347,2 year,72,DSL,318,0,0
+C11348,Month-to-month,42,Fiber,491,5,1
+C11349,2 year,17,DSL,333,1,0
+C11350,2 year,12,None,122,1,0
+C11351,2 year,49,Fiber,400,1,0
+C11352,Month-to-month,30,Fiber,431,2,1
+C11353,Month-to-month,9,DSL,324,1,1
+C11354,Month-to-month,8,None,143,2,0
+C11355,Month-to-month,6,DSL,287,1,0
+C11356,1 year,29,None,143,0,0
+C11357,Month-to-month,9,Fiber,344,1,1
+C11358,Month-to-month,7,DSL,283,2,1
+C11359,Month-to-month,12,DSL,220,4,1
+C11360,1 year,72,Fiber,440,1,0
+C11361,2 year,8,Fiber,426,1,0
+C11362,Month-to-month,5,Fiber,479,0,1
+C11363,1 year,71,Fiber,469,0,0
+C11364,Month-to-month,14,DSL,309,5,0
+C11365,Month-to-month,3,Fiber,393,0,0
+C11366,Month-to-month,29,Fiber,431,1,0
+C11367,Month-to-month,8,None,118,1,1
+C11368,Month-to-month,21,Fiber,461,2,1
+C11369,Month-to-month,21,None,127,1,0
+C11370,Month-to-month,33,Fiber,446,1,1
+C11371,1 year,13,Fiber,420,2,1
+C11372,1 year,46,DSL,337,0,0
+C11373,Month-to-month,6,None,117,0,0
+C11374,2 year,38,DSL,286,3,0
+C11375,Month-to-month,32,DSL,292,0,0
+C11376,1 year,22,Fiber,425,1,0
+C11377,1 year,10,DSL,329,2,0
+C11378,1 year,41,Fiber,446,0,0
+C11379,Month-to-month,4,Fiber,472,0,0
+C11380,1 year,15,DSL,290,1,0
+C11381,Month-to-month,6,DSL,338,2,1
+C11382,1 year,12,Fiber,608,2,1
+C11383,Month-to-month,12,DSL,321,1,1
+C11384,Month-to-month,26,DSL,272,2,0
+C11385,Month-to-month,11,Fiber,505,1,1
+C11386,1 year,39,DSL,276,1,0
+C11387,Month-to-month,20,Fiber,436,2,0
+C11388,1 year,38,Fiber,404,2,0
+C11389,1 year,41,Fiber,497,1,0
+C11390,Month-to-month,22,Fiber,402,1,0
+C11391,1 year,12,Fiber,406,2,0
+C11392,Month-to-month,7,Fiber,468,1,1
+C11393,Month-to-month,3,DSL,254,2,1
+C11394,Month-to-month,4,DSL,288,1,1
+C11395,Month-to-month,3,DSL,270,0,1
+C11396,Month-to-month,6,None,123,0,1
+C11397,2 year,26,Fiber,452,1,0
+C11398,2 year,24,None,152,0,0
+C11399,Month-to-month,9,None,128,1,0
+C11400,2 year,45,DSL,346,0,0
+C11401,2 year,36,Fiber,430,0,1
+C11402,2 year,63,Fiber,565,2,0
+C11403,Month-to-month,15,DSL,354,1,1
+C11404,Month-to-month,4,DSL,297,0,1
+C11405,2 year,16,DSL,263,0,0
+C11406,Month-to-month,23,Fiber,302,2,1
+C11407,1 year,18,DSL,360,0,0
+C11408,2 year,15,DSL,358,1,0
+C11409,Month-to-month,3,Fiber,424,0,1
+C11410,Month-to-month,31,DSL,306,2,0
+C11411,1 year,10,Fiber,509,1,1
+C11412,1 year,18,None,121,1,1
+C11413,1 year,11,Fiber,449,1,0
+C11414,Month-to-month,3,DSL,259,1,0
+C11415,Month-to-month,5,Fiber,408,0,0
+C11416,Month-to-month,3,Fiber,507,1,1
+C11417,Month-to-month,9,Fiber,435,1,1
+C11418,1 year,27,None,108,0,0
+C11419,2 year,42,None,138,0,0
+C11420,Month-to-month,2,Fiber,430,1,1
+C11421,Month-to-month,6,Fiber,450,1,0
+C11422,Month-to-month,17,Fiber,466,0,1
+C11423,Month-to-month,17,None,151,2,1
+C11424,2 year,25,None,102,2,1
+C11425,1 year,43,Fiber,353,0,0
+C11426,2 year,72,DSL,297,2,0
+C11427,1 year,37,DSL,280,0,0
+C11428,2 year,56,None,120,2,0
+C11429,1 year,28,DSL,291,1,1
+C11430,Month-to-month,24,Fiber,448,2,0
+C11431,Month-to-month,5,DSL,330,0,0
+C11432,1 year,28,DSL,324,0,0
+C11433,Month-to-month,12,DSL,287,2,0
+C11434,1 year,23,Fiber,495,1,1
+C11435,1 year,23,DSL,259,0,0
+C11436,2 year,26,DSL,310,0,0
+C11437,Month-to-month,19,Fiber,427,0,0
+C11438,Month-to-month,29,DSL,322,3,1
+C11439,Month-to-month,4,Fiber,475,2,1
+C11440,1 year,17,DSL,268,1,1
+C11441,2 year,32,Fiber,556,1,0
+C11442,1 year,61,Fiber,495,0,0
+C11443,Month-to-month,14,DSL,315,3,1
+C11444,Month-to-month,26,Fiber,474,2,1
+C11445,Month-to-month,19,Fiber,489,2,1
+C11446,Month-to-month,14,Fiber,451,0,1
+C11447,Month-to-month,22,Fiber,454,3,1
+C11448,Month-to-month,7,Fiber,460,2,1
+C11449,2 year,27,Fiber,490,0,0
+C11450,Month-to-month,18,DSL,333,4,0
+C11451,Month-to-month,8,Fiber,423,1,0
+C11452,1 year,72,None,116,2,0
+C11453,2 year,28,Fiber,410,1,0
+C11454,2 year,43,DSL,306,1,0
+C11455,1 year,21,DSL,309,0,0
+C11456,Month-to-month,7,Fiber,476,1,1
+C11457,Month-to-month,1,Fiber,474,1,1
+C11458,2 year,33,DSL,219,2,0
+C11459,2 year,53,DSL,241,1,0
+C11460,Month-to-month,37,Fiber,441,1,0
+C11461,2 year,17,DSL,319,0,0
+C11462,1 year,46,Fiber,394,1,0
+C11463,Month-to-month,12,None,128,1,1
+C11464,2 year,9,Fiber,457,0,0
+C11465,Month-to-month,15,None,99,1,0
+C11466,2 year,37,DSL,309,2,0
+C11467,Month-to-month,16,None,114,5,1
+C11468,Month-to-month,14,DSL,328,2,1
+C11469,Month-to-month,4,Fiber,528,1,1
+C11470,Month-to-month,18,DSL,258,1,0
+C11471,Month-to-month,3,None,130,2,0
+C11472,2 year,37,None,117,0,0
+C11473,Month-to-month,34,Fiber,405,4,1
+C11474,2 year,46,Fiber,337,0,0
+C11475,Month-to-month,4,None,113,1,1
+C11476,1 year,29,Fiber,389,1,0
+C11477,1 year,55,Fiber,407,1,0
+C11478,1 year,60,DSL,282,1,0
+C11479,2 year,48,Fiber,479,0,0
+C11480,1 year,19,Fiber,458,0,0
+C11481,1 year,20,Fiber,433,1,1
+C11482,Month-to-month,12,Fiber,443,0,1
+C11483,Month-to-month,13,None,146,0,1
+C11484,1 year,37,None,139,0,0
+C11485,1 year,40,Fiber,517,0,0
+C11486,1 year,30,Fiber,508,1,0
+C11487,1 year,15,Fiber,388,1,1
+C11488,Month-to-month,25,None,135,4,1
+C11489,Month-to-month,1,DSL,345,1,1
+C11490,1 year,23,DSL,313,1,0
+C11491,2 year,34,DSL,354,2,0
+C11492,Month-to-month,5,None,117,3,1
+C11493,Month-to-month,18,Fiber,447,0,1
+C11494,2 year,5,DSL,270,1,0
+C11495,1 year,23,DSL,282,1,1
+C11496,1 year,53,Fiber,462,1,0
+C11497,1 year,31,Fiber,381,1,0
+C11498,Month-to-month,4,Fiber,490,0,0
+C11499,1 year,13,Fiber,443,2,1
+C11500,1 year,40,None,129,2,0
+C11501,Month-to-month,4,Fiber,463,4,1
+C11502,Month-to-month,12,Fiber,436,0,1
+C11503,Month-to-month,14,Fiber,477,2,1
+C11504,2 year,17,Fiber,439,0,0
+C11505,2 year,50,DSL,306,1,0
+C11506,Month-to-month,2,None,134,1,0
+C11507,2 year,44,DSL,293,2,0
+C11508,Month-to-month,2,Fiber,584,2,1
+C11509,Month-to-month,4,None,145,4,1
+C11510,2 year,21,None,94,0,0
+C11511,1 year,34,DSL,334,0,1
+C11512,Month-to-month,11,Fiber,465,1,1
+C11513,Month-to-month,31,Fiber,425,2,0
+C11514,2 year,26,DSL,278,1,0
+C11515,Month-to-month,17,DSL,322,4,1
+C11516,Month-to-month,6,DSL,344,1,0
+C11517,1 year,55,None,123,0,0
+C11518,1 year,26,DSL,295,3,0
+C11519,1 year,31,None,130,0,0
+C11520,Month-to-month,5,DSL,320,1,0
+C11521,1 year,38,DSL,299,1,0
+C11522,1 year,4,DSL,329,1,0
+C11523,1 year,16,DSL,330,0,0
+C11524,Month-to-month,8,DSL,306,2,1
+C11525,1 year,43,Fiber,583,0,0
+C11526,Month-to-month,21,DSL,326,1,0
+C11527,Month-to-month,7,DSL,329,0,0
+C11528,Month-to-month,3,None,107,2,0
+C11529,1 year,22,None,131,1,0
+C11530,Month-to-month,3,DSL,364,4,1
+C11531,Month-to-month,12,Fiber,485,2,1
+C11532,Month-to-month,6,None,124,2,1
+C11533,2 year,45,DSL,334,0,0
+C11534,Month-to-month,2,Fiber,500,0,1
+C11535,2 year,71,DSL,237,0,0
+C11536,Month-to-month,3,DSL,380,1,1
+C11537,Month-to-month,26,Fiber,492,1,0
+C11538,2 year,55,DSL,262,1,0
+C11539,1 year,19,DSL,403,0,0
+C11540,1 year,48,Fiber,463,0,0
+C11541,Month-to-month,17,None,134,3,1
+C11542,1 year,31,Fiber,487,3,0
+C11543,1 year,20,Fiber,407,1,0
+C11544,2 year,40,DSL,264,0,0
+C11545,Month-to-month,20,None,101,0,0
+C11546,Month-to-month,10,DSL,249,2,1
+C11547,Month-to-month,8,Fiber,408,1,1
+C11548,2 year,9,None,99,0,0
+C11549,1 year,22,DSL,292,1,0
+C11550,1 year,17,DSL,275,0,0
+C11551,Month-to-month,22,Fiber,463,2,0
+C11552,2 year,42,Fiber,435,2,0
+C11553,Month-to-month,13,Fiber,355,1,0
+C11554,2 year,22,DSL,322,1,0
+C11555,2 year,17,DSL,267,0,0
+C11556,1 year,31,Fiber,413,1,0
+C11557,Month-to-month,10,Fiber,359,4,1
+C11558,1 year,28,DSL,339,0,0
+C11559,Month-to-month,12,DSL,263,0,1
+C11560,1 year,35,DSL,252,1,0
+C11561,2 year,19,Fiber,547,0,0
+C11562,Month-to-month,15,None,92,1,0
+C11563,Month-to-month,9,Fiber,434,1,1
+C11564,Month-to-month,14,DSL,342,0,0
+C11565,2 year,40,DSL,290,1,0
+C11566,2 year,32,Fiber,515,3,1
+C11567,Month-to-month,8,DSL,272,3,1
+C11568,Month-to-month,7,None,107,0,1
+C11569,2 year,26,DSL,255,2,0
+C11570,Month-to-month,3,Fiber,447,2,1
+C11571,Month-to-month,16,None,100,2,0
+C11572,Month-to-month,24,DSL,343,1,1
+C11573,Month-to-month,9,Fiber,398,1,0
+C11574,Month-to-month,11,DSL,299,0,1
+C11575,1 year,37,Fiber,517,1,0
+C11576,Month-to-month,3,DSL,307,5,1
+C11577,2 year,30,None,120,0,0
+C11578,2 year,39,Fiber,437,0,0
+C11579,2 year,18,Fiber,446,2,0
+C11580,2 year,53,DSL,312,0,0
+C11581,2 year,12,None,123,2,0
+C11582,Month-to-month,7,Fiber,526,3,1
+C11583,Month-to-month,21,DSL,317,1,1
+C11584,Month-to-month,33,DSL,338,2,1
+C11585,2 year,19,Fiber,517,1,0
+C11586,1 year,39,Fiber,526,1,1
+C11587,Month-to-month,20,Fiber,407,0,1
+C11588,1 year,72,Fiber,440,1,0
+C11589,2 year,46,DSL,271,0,0
+C11590,1 year,57,Fiber,539,1,0
+C11591,1 year,41,Fiber,379,1,0
+C11592,2 year,38,DSL,283,1,0
+C11593,1 year,14,None,121,0,1
+C11594,2 year,37,Fiber,406,3,0
+C11595,Month-to-month,10,DSL,296,3,1
+C11596,Month-to-month,18,DSL,329,0,1
+C11597,1 year,45,DSL,256,0,0
+C11598,1 year,7,None,117,1,0
+C11599,1 year,13,DSL,350,0,0
+C11600,Month-to-month,9,Fiber,523,3,1
+C11601,1 year,40,Fiber,487,2,0
+C11602,2 year,14,Fiber,358,1,1
+C11603,1 year,20,DSL,268,0,0
+C11604,Month-to-month,13,Fiber,470,2,1
+C11605,Month-to-month,31,Fiber,423,0,1
+C11606,2 year,72,Fiber,375,0,0
+C11607,Month-to-month,15,Fiber,435,0,0
+C11608,1 year,17,DSL,271,1,0
+C11609,Month-to-month,12,Fiber,357,4,1
+C11610,Month-to-month,19,None,132,3,1
+C11611,2 year,10,DSL,299,2,0
+C11612,1 year,42,DSL,327,1,0
+C11613,Month-to-month,28,DSL,253,3,1
+C11614,Month-to-month,1,DSL,307,2,1
+C11615,2 year,27,Fiber,512,0,0
+C11616,Month-to-month,3,DSL,330,0,1
+C11617,1 year,23,DSL,275,1,0
+C11618,1 year,32,DSL,261,0,0
+C11619,2 year,32,Fiber,437,0,0
+C11620,1 year,26,Fiber,428,0,0
+C11621,2 year,14,Fiber,388,0,0
+C11622,2 year,22,DSL,254,0,1
+C11623,Month-to-month,12,Fiber,559,1,1
+C11624,Month-to-month,2,Fiber,531,0,1
+C11625,2 year,23,Fiber,497,0,0
+C11626,Month-to-month,16,DSL,264,1,0
+C11627,Month-to-month,14,DSL,318,1,1
+C11628,1 year,47,DSL,293,0,0
+C11629,1 year,34,Fiber,411,0,0
+C11630,1 year,14,None,137,0,0
+C11631,1 year,69,DSL,273,5,0
+C11632,Month-to-month,13,DSL,231,2,1
+C11633,1 year,33,DSL,314,0,0
+C11634,Month-to-month,6,None,131,0,0
+C11635,Month-to-month,8,DSL,345,1,1
+C11636,1 year,33,None,97,0,0
+C11637,Month-to-month,15,DSL,278,1,0
+C11638,1 year,27,DSL,252,0,0
+C11639,1 year,27,None,98,1,0
+C11640,Month-to-month,10,DSL,353,1,0
+C11641,Month-to-month,5,Fiber,464,0,1
+C11642,Month-to-month,5,DSL,332,2,1
+C11643,2 year,20,DSL,318,4,0
+C11644,1 year,9,Fiber,439,3,0
+C11645,Month-to-month,11,Fiber,398,1,1
+C11646,2 year,36,DSL,277,0,0
+C11647,Month-to-month,8,Fiber,512,4,1
+C11648,Month-to-month,15,DSL,269,3,0
+C11649,Month-to-month,10,DSL,322,2,0
+C11650,Month-to-month,7,Fiber,430,0,1
+C11651,2 year,12,None,127,0,0
+C11652,2 year,72,DSL,264,1,0
+C11653,Month-to-month,2,None,130,0,0
+C11654,Month-to-month,10,None,123,2,0
+C11655,1 year,50,DSL,358,1,0
+C11656,2 year,53,Fiber,537,0,0
+C11657,2 year,46,None,120,0,0
+C11658,Month-to-month,38,DSL,354,2,1
+C11659,2 year,72,Fiber,252,1,0
+C11660,1 year,29,DSL,274,0,0
+C11661,1 year,25,DSL,308,0,0
+C11662,Month-to-month,17,Fiber,507,0,0
+C11663,1 year,50,None,128,0,0
+C11664,Month-to-month,2,Fiber,479,1,0
+C11665,Month-to-month,4,DSL,292,1,0
+C11666,2 year,54,Fiber,320,1,0
+C11667,Month-to-month,27,None,112,2,0
+C11668,1 year,36,Fiber,445,1,1
+C11669,2 year,35,Fiber,455,0,0
+C11670,2 year,20,DSL,287,0,0
+C11671,Month-to-month,18,DSL,281,3,1
+C11672,Month-to-month,4,DSL,293,3,1
+C11673,Month-to-month,2,Fiber,428,1,1
+C11674,Month-to-month,6,Fiber,446,1,1
+C11675,Month-to-month,13,Fiber,496,1,1
+C11676,Month-to-month,45,Fiber,508,2,0
+C11677,1 year,28,None,100,0,0
+C11678,Month-to-month,10,DSL,345,2,1
+C11679,1 year,29,Fiber,427,1,0
+C11680,1 year,62,DSL,256,0,0
+C11681,Month-to-month,19,Fiber,415,1,1
+C11682,Month-to-month,8,DSL,269,3,1
+C11683,Month-to-month,32,None,122,4,1
+C11684,Month-to-month,8,DSL,359,1,0
+C11685,Month-to-month,6,Fiber,447,1,0
+C11686,Month-to-month,2,Fiber,377,2,1
+C11687,2 year,28,Fiber,448,1,0
+C11688,Month-to-month,16,DSL,314,0,0
+C11689,2 year,39,DSL,292,1,0
+C11690,1 year,20,DSL,283,1,0
+C11691,Month-to-month,16,Fiber,403,6,1
+C11692,1 year,19,DSL,238,0,0
+C11693,1 year,13,Fiber,488,1,1
+C11694,Month-to-month,13,DSL,248,4,1
+C11695,1 year,72,Fiber,500,2,0
+C11696,Month-to-month,9,DSL,337,1,0
+C11697,1 year,72,DSL,256,0,0
+C11698,Month-to-month,11,DSL,278,1,1
+C11699,Month-to-month,2,Fiber,472,1,0
+C11700,Month-to-month,27,Fiber,351,1,1
+C11701,Month-to-month,11,Fiber,544,6,1
+C11702,1 year,57,DSL,296,1,0
+C11703,1 year,51,Fiber,307,0,0
+C11704,1 year,21,None,102,1,0
+C11705,2 year,25,DSL,319,1,0
+C11706,Month-to-month,33,DSL,392,0,0
+C11707,Month-to-month,2,DSL,330,1,1
+C11708,Month-to-month,11,Fiber,463,5,1
+C11709,Month-to-month,23,DSL,308,0,0
+C11710,Month-to-month,20,None,141,1,1
+C11711,Month-to-month,50,DSL,329,1,0
+C11712,Month-to-month,23,Fiber,501,2,0
+C11713,1 year,15,DSL,254,0,0
+C11714,Month-to-month,18,DSL,333,0,0
+C11715,Month-to-month,24,DSL,310,0,0
+C11716,Month-to-month,21,Fiber,405,1,1
+C11717,1 year,40,None,123,2,0
+C11718,2 year,54,DSL,249,4,0
+C11719,Month-to-month,25,DSL,279,2,1
+C11720,Month-to-month,7,Fiber,450,1,0
+C11721,2 year,42,None,121,0,0
+C11722,Month-to-month,3,DSL,353,3,1
+C11723,Month-to-month,12,None,112,0,0
+C11724,Month-to-month,7,None,120,3,1
+C11725,Month-to-month,7,None,144,1,1
+C11726,Month-to-month,8,Fiber,543,3,1
+C11727,Month-to-month,15,DSL,272,1,0
+C11728,Month-to-month,4,DSL,317,3,1
+C11729,2 year,35,Fiber,477,2,0
+C11730,Month-to-month,13,DSL,286,0,1
+C11731,Month-to-month,12,Fiber,384,3,1
+C11732,Month-to-month,15,Fiber,466,1,0
+C11733,Month-to-month,26,Fiber,444,1,1
+C11734,Month-to-month,5,Fiber,428,1,1
+C11735,Month-to-month,2,DSL,265,2,1
+C11736,1 year,59,DSL,360,0,0
+C11737,1 year,47,DSL,321,1,0
+C11738,Month-to-month,8,DSL,286,2,1
+C11739,1 year,8,None,105,2,0
+C11740,1 year,41,DSL,312,2,0
+C11741,Month-to-month,5,DSL,264,1,1
+C11742,Month-to-month,6,DSL,378,2,0
+C11743,1 year,54,Fiber,424,2,0
+C11744,2 year,15,None,103,2,0
+C11745,1 year,28,Fiber,400,0,0
+C11746,2 year,12,DSL,297,1,0
+C11747,1 year,18,Fiber,461,2,1
+C11748,Month-to-month,67,None,139,2,0
+C11749,Month-to-month,4,Fiber,406,3,1
+C11750,Month-to-month,1,DSL,334,0,1
+C11751,Month-to-month,2,Fiber,430,0,1
+C11752,2 year,16,DSL,268,0,0
+C11753,1 year,47,Fiber,498,0,0
+C11754,2 year,47,DSL,284,1,0
+C11755,1 year,41,Fiber,420,2,0
+C11756,Month-to-month,3,Fiber,428,3,1
+C11757,1 year,24,Fiber,371,1,0
+C11758,2 year,33,None,111,1,0
+C11759,Month-to-month,34,None,96,1,0
+C11760,Month-to-month,9,DSL,309,1,1
+C11761,Month-to-month,2,Fiber,528,1,1
+C11762,1 year,72,DSL,253,2,0
+C11763,Month-to-month,15,None,118,4,0
+C11764,1 year,70,None,134,2,0
+C11765,Month-to-month,3,DSL,297,1,1
+C11766,Month-to-month,16,DSL,256,2,1
+C11767,1 year,32,None,102,0,0
+C11768,1 year,50,DSL,292,0,0
+C11769,Month-to-month,17,Fiber,432,0,1
+C11770,1 year,36,None,121,1,0
+C11771,Month-to-month,53,DSL,368,0,0
+C11772,2 year,30,DSL,292,0,0
+C11773,Month-to-month,22,Fiber,475,1,1
+C11774,Month-to-month,11,Fiber,431,1,0
+C11775,1 year,34,Fiber,417,0,0
+C11776,Month-to-month,27,None,120,2,1
+C11777,Month-to-month,15,DSL,310,2,0
+C11778,Month-to-month,13,Fiber,401,1,0
+C11779,2 year,53,DSL,394,2,0
+C11780,2 year,32,DSL,274,0,0
+C11781,Month-to-month,19,Fiber,443,1,1
+C11782,Month-to-month,16,Fiber,455,2,0
+C11783,1 year,53,DSL,342,1,0
+C11784,2 year,36,DSL,310,0,0
+C11785,Month-to-month,4,Fiber,330,0,1
+C11786,1 year,15,DSL,321,0,0
+C11787,2 year,10,DSL,266,0,0
+C11788,Month-to-month,2,DSL,278,3,0
+C11789,2 year,28,Fiber,555,1,0
+C11790,Month-to-month,1,Fiber,541,0,1
+C11791,2 year,30,Fiber,486,1,0
+C11792,1 year,72,Fiber,416,0,0
+C11793,2 year,72,Fiber,482,0,0
+C11794,Month-to-month,1,None,117,0,0
+C11795,Month-to-month,14,Fiber,407,2,1
+C11796,Month-to-month,1,DSL,284,1,1
+C11797,2 year,5,Fiber,411,0,0
+C11798,2 year,48,None,92,1,0
+C11799,1 year,24,Fiber,475,0,0
+C11800,Month-to-month,14,DSL,244,0,0
+C11801,2 year,43,DSL,323,0,0
+C11802,Month-to-month,4,DSL,292,1,0
+C11803,Month-to-month,40,Fiber,413,1,0
+C11804,Month-to-month,10,DSL,401,2,0
+C11805,2 year,23,Fiber,365,0,0
+C11806,Month-to-month,2,DSL,296,0,1
+C11807,Month-to-month,16,DSL,332,0,0
+C11808,1 year,35,Fiber,457,1,0
+C11809,Month-to-month,9,None,137,2,0
+C11810,2 year,33,Fiber,491,0,0
+C11811,Month-to-month,11,Fiber,447,1,1
+C11812,1 year,34,DSL,322,0,0
+C11813,Month-to-month,14,DSL,264,2,0
+C11814,2 year,42,DSL,333,0,0
+C11815,Month-to-month,4,DSL,339,1,1
+C11816,2 year,11,DSL,268,3,0
+C11817,Month-to-month,5,Fiber,485,3,0
+C11818,2 year,24,Fiber,467,0,0
+C11819,Month-to-month,14,None,115,1,0
+C11820,Month-to-month,4,DSL,255,2,0
+C11821,1 year,72,Fiber,483,1,0
+C11822,1 year,41,Fiber,436,0,0
+C11823,Month-to-month,11,DSL,231,1,0
+C11824,1 year,23,Fiber,442,1,0
+C11825,Month-to-month,12,Fiber,412,0,0
+C11826,Month-to-month,7,DSL,330,0,0
+C11827,Month-to-month,9,Fiber,514,1,0
+C11828,2 year,64,DSL,337,1,0
+C11829,Month-to-month,3,DSL,319,1,0
+C11830,Month-to-month,10,None,126,0,0
+C11831,Month-to-month,5,Fiber,492,1,0
+C11832,Month-to-month,4,Fiber,439,3,1
+C11833,Month-to-month,43,DSL,226,0,0
+C11834,1 year,24,Fiber,390,3,0
+C11835,1 year,18,DSL,299,4,0
+C11836,2 year,10,Fiber,350,2,0
+C11837,Month-to-month,34,Fiber,433,1,1
+C11838,Month-to-month,8,DSL,299,2,1
+C11839,Month-to-month,16,DSL,326,0,1
+C11840,Month-to-month,4,DSL,306,5,1
+C11841,1 year,15,Fiber,458,2,0
+C11842,Month-to-month,19,DSL,267,1,1
+C11843,Month-to-month,27,Fiber,463,0,0
+C11844,2 year,37,DSL,276,0,0
+C11845,Month-to-month,15,Fiber,398,1,1
+C11846,Month-to-month,24,Fiber,502,3,1
+C11847,Month-to-month,10,None,131,1,0
+C11848,Month-to-month,42,Fiber,439,1,1
+C11849,Month-to-month,39,None,105,0,0
+C11850,Month-to-month,27,DSL,343,4,0
+C11851,Month-to-month,10,DSL,333,1,1
+C11852,2 year,25,DSL,286,0,0
+C11853,Month-to-month,3,DSL,327,1,1
+C11854,1 year,28,None,135,0,0
+C11855,Month-to-month,31,Fiber,345,1,1
+C11856,2 year,71,DSL,280,1,0
+C11857,2 year,37,DSL,266,0,0
+C11858,Month-to-month,2,None,130,1,0
+C11859,Month-to-month,3,DSL,241,0,0
+C11860,1 year,15,Fiber,451,0,0
+C11861,1 year,27,None,124,1,0
+C11862,1 year,56,DSL,271,2,0
+C11863,Month-to-month,30,DSL,312,3,1
+C11864,Month-to-month,4,DSL,308,2,1
+C11865,1 year,8,DSL,286,2,0
+C11866,Month-to-month,8,Fiber,483,2,1
+C11867,Month-to-month,14,DSL,299,0,0
+C11868,1 year,10,DSL,274,1,0
+C11869,2 year,32,None,147,0,0
+C11870,Month-to-month,10,DSL,336,1,0
+C11871,Month-to-month,21,Fiber,364,1,1
+C11872,1 year,70,Fiber,511,0,0
+C11873,Month-to-month,24,Fiber,410,6,1
+C11874,Month-to-month,20,DSL,309,1,0
+C11875,Month-to-month,18,None,118,0,0
+C11876,Month-to-month,6,None,118,0,0
+C11877,2 year,26,Fiber,473,0,0
+C11878,Month-to-month,9,None,102,0,0
+C11879,Month-to-month,22,DSL,220,1,0
+C11880,Month-to-month,21,None,145,2,1
+C11881,Month-to-month,5,DSL,345,0,1
+C11882,1 year,15,DSL,232,2,1
+C11883,Month-to-month,20,Fiber,393,3,1
+C11884,1 year,61,Fiber,463,0,0
+C11885,Month-to-month,7,DSL,276,0,1
+C11886,Month-to-month,5,DSL,379,1,1
+C11887,1 year,26,None,106,1,0
+C11888,1 year,14,DSL,385,0,0
+C11889,Month-to-month,6,DSL,296,2,0
+C11890,2 year,51,DSL,289,1,0
+C11891,1 year,8,Fiber,443,2,1
+C11892,1 year,72,DSL,289,1,0
+C11893,1 year,64,None,122,0,0
+C11894,2 year,12,Fiber,418,2,0
+C11895,Month-to-month,26,None,111,0,0
+C11896,Month-to-month,6,DSL,285,1,0
+C11897,Month-to-month,1,Fiber,484,1,1
+C11898,Month-to-month,1,DSL,327,0,1
+C11899,Month-to-month,19,DSL,275,1,1
+C11900,1 year,25,Fiber,443,1,0
+C11901,Month-to-month,8,DSL,325,1,1
+C11902,Month-to-month,1,DSL,330,1,0
+C11903,Month-to-month,27,DSL,317,2,1
+C11904,1 year,18,DSL,285,1,0
+C11905,Month-to-month,13,None,108,1,0
+C11906,1 year,29,DSL,262,1,0
+C11907,2 year,40,None,147,1,0
+C11908,1 year,33,None,129,2,0
+C11909,Month-to-month,19,Fiber,321,2,1
+C11910,Month-to-month,8,None,158,1,0
+C11911,Month-to-month,18,DSL,285,2,0
+C11912,Month-to-month,11,DSL,264,1,1
+C11913,Month-to-month,17,DSL,287,0,0
+C11914,Month-to-month,4,DSL,313,0,0
+C11915,Month-to-month,5,Fiber,348,1,1
+C11916,2 year,65,Fiber,296,2,0
+C11917,Month-to-month,27,DSL,251,2,1
+C11918,1 year,46,DSL,335,1,0
+C11919,Month-to-month,7,None,153,2,0
+C11920,Month-to-month,8,DSL,270,2,0
+C11921,1 year,52,DSL,273,1,0
+C11922,1 year,64,Fiber,510,4,1
+C11923,1 year,36,Fiber,409,3,0
+C11924,Month-to-month,8,Fiber,420,1,1
+C11925,Month-to-month,1,DSL,284,1,0
+C11926,1 year,57,Fiber,441,0,0
+C11927,Month-to-month,2,None,102,0,1
+C11928,2 year,23,DSL,306,2,1
+C11929,2 year,14,Fiber,518,1,1
+C11930,Month-to-month,6,Fiber,562,6,1
+C11931,Month-to-month,2,DSL,275,1,0
+C11932,1 year,15,DSL,337,0,0
+C11933,1 year,52,Fiber,446,1,0
+C11934,1 year,22,Fiber,490,0,0
+C11935,Month-to-month,10,DSL,272,3,0
+C11936,1 year,72,DSL,351,1,0
+C11937,Month-to-month,18,Fiber,444,2,1
+C11938,Month-to-month,17,DSL,360,2,1
+C11939,Month-to-month,22,Fiber,550,0,1
+C11940,Month-to-month,9,Fiber,406,0,1
+C11941,Month-to-month,7,DSL,305,2,1
+C11942,Month-to-month,15,Fiber,469,2,1
+C11943,Month-to-month,2,Fiber,598,1,1
+C11944,1 year,17,DSL,282,1,0
+C11945,1 year,29,DSL,388,0,0
+C11946,1 year,18,DSL,292,0,0
+C11947,Month-to-month,9,DSL,284,2,1
+C11948,Month-to-month,10,DSL,256,2,1
+C11949,2 year,16,Fiber,492,0,0
+C11950,Month-to-month,16,Fiber,438,1,1
+C11951,Month-to-month,13,DSL,307,1,0
+C11952,Month-to-month,2,Fiber,414,1,1
+C11953,1 year,7,Fiber,396,1,0
+C11954,1 year,20,None,109,0,0
+C11955,Month-to-month,10,None,117,0,0
+C11956,1 year,50,Fiber,491,0,0
+C11957,Month-to-month,9,Fiber,408,4,0
+C11958,Month-to-month,5,DSL,254,0,1
+C11959,1 year,45,DSL,230,0,0
+C11960,Month-to-month,7,None,109,1,0
+C11961,1 year,59,None,107,0,0
+C11962,Month-to-month,4,DSL,306,1,1
+C11963,Month-to-month,21,DSL,255,0,0
+C11964,Month-to-month,6,DSL,312,1,0
+C11965,Month-to-month,8,DSL,293,2,0
+C11966,2 year,10,None,118,2,0
+C11967,Month-to-month,15,Fiber,397,0,1
+C11968,Month-to-month,17,DSL,259,4,1
+C11969,Month-to-month,4,Fiber,480,3,1
+C11970,Month-to-month,6,None,121,0,1
+C11971,1 year,67,DSL,311,0,0
+C11972,Month-to-month,14,DSL,298,4,1
+C11973,1 year,26,Fiber,542,0,1
+C11974,Month-to-month,12,Fiber,466,0,1
+C11975,2 year,14,None,112,0,0
+C11976,1 year,32,None,127,1,0
+C11977,1 year,72,DSL,283,2,0
+C11978,2 year,9,DSL,238,0,0
+C11979,1 year,71,Fiber,458,2,0
+C11980,Month-to-month,5,Fiber,423,3,1
+C11981,2 year,66,DSL,313,0,0
+C11982,Month-to-month,18,Fiber,468,1,1
+C11983,Month-to-month,2,Fiber,517,0,1
+C11984,Month-to-month,11,DSL,351,0,0
+C11985,1 year,63,DSL,285,0,0
+C11986,1 year,15,DSL,264,1,0
+C11987,Month-to-month,1,Fiber,439,2,1
+C11988,Month-to-month,15,Fiber,449,1,1
+C11989,Month-to-month,18,Fiber,548,2,1
+C11990,Month-to-month,31,Fiber,460,2,1
+C11991,Month-to-month,15,DSL,321,1,1
+C11992,Month-to-month,6,None,124,1,0
+C11993,Month-to-month,9,DSL,322,2,1
+C11994,2 year,16,Fiber,421,0,0
+C11995,1 year,23,None,124,0,0
+C11996,1 year,29,Fiber,436,1,0
+C11997,2 year,28,None,104,0,0
+C11998,Month-to-month,2,Fiber,453,1,1
+C11999,Month-to-month,14,None,107,1,0
+C12000,Month-to-month,25,DSL,293,3,1
+C12001,Month-to-month,3,DSL,413,0,0
+C12002,Month-to-month,13,Fiber,457,2,1
+C12003,Month-to-month,5,Fiber,464,6,1
+C12004,Month-to-month,24,Fiber,462,4,1
+C12005,Month-to-month,7,DSL,303,2,0
+C12006,2 year,41,DSL,270,1,0
+C12007,Month-to-month,27,DSL,354,3,1
+C12008,Month-to-month,14,DSL,254,1,1
+C12009,1 year,52,Fiber,437,1,0
+C12010,Month-to-month,24,DSL,299,1,1
+C12011,1 year,32,Fiber,518,0,0
+C12012,2 year,18,DSL,307,0,0
+C12013,Month-to-month,6,Fiber,385,2,1
+C12014,1 year,25,None,128,1,0
+C12015,2 year,72,DSL,262,1,0
+C12016,2 year,27,DSL,342,0,0
+C12017,2 year,42,DSL,277,0,0
+C12018,Month-to-month,11,Fiber,460,2,1
+C12019,Month-to-month,9,Fiber,467,1,1
+C12020,Month-to-month,14,Fiber,387,3,1
+C12021,Month-to-month,5,Fiber,545,1,0
+C12022,Month-to-month,19,None,118,0,0
+C12023,Month-to-month,7,Fiber,490,2,0
+C12024,Month-to-month,5,DSL,243,0,0
+C12025,Month-to-month,12,None,103,0,1
+C12026,Month-to-month,12,None,104,1,1
+C12027,Month-to-month,3,DSL,279,3,1
+C12028,Month-to-month,5,Fiber,399,2,1
+C12029,2 year,14,Fiber,443,0,0
+C12030,Month-to-month,9,DSL,287,2,0
+C12031,2 year,16,Fiber,456,1,0
+C12032,Month-to-month,13,None,117,3,1
+C12033,Month-to-month,5,DSL,297,2,0
+C12034,Month-to-month,18,None,132,1,1
+C12035,Month-to-month,15,DSL,309,1,0
+C12036,Month-to-month,62,None,149,2,0
+C12037,Month-to-month,2,Fiber,437,0,1
+C12038,Month-to-month,8,Fiber,396,2,0
+C12039,Month-to-month,7,Fiber,426,3,0
+C12040,1 year,16,DSL,268,0,0
+C12041,Month-to-month,11,None,105,1,1
+C12042,Month-to-month,24,Fiber,431,1,0
+C12043,Month-to-month,15,Fiber,482,1,1
+C12044,Month-to-month,12,DSL,261,0,0
+C12045,Month-to-month,6,Fiber,446,3,1
+C12046,Month-to-month,17,Fiber,469,0,0
+C12047,1 year,54,DSL,293,1,0
+C12048,Month-to-month,32,None,85,3,0
+C12049,Month-to-month,23,DSL,225,2,0
+C12050,Month-to-month,13,DSL,306,3,0
+C12051,1 year,25,DSL,320,1,0
+C12052,2 year,15,Fiber,426,2,0
+C12053,2 year,50,DSL,315,0,0
+C12054,Month-to-month,21,Fiber,431,3,1
+C12055,1 year,55,DSL,341,1,0
+C12056,Month-to-month,28,Fiber,512,1,0
+C12057,Month-to-month,4,Fiber,383,0,1
+C12058,Month-to-month,4,DSL,306,2,0
+C12059,1 year,40,DSL,312,3,0
+C12060,1 year,62,DSL,268,2,0
+C12061,Month-to-month,12,Fiber,536,1,1
+C12062,1 year,6,None,110,1,0
+C12063,2 year,34,DSL,255,1,0
+C12064,Month-to-month,2,None,107,3,0
+C12065,Month-to-month,20,Fiber,478,1,0
+C12066,Month-to-month,7,DSL,222,3,1
+C12067,Month-to-month,35,DSL,342,2,0
+C12068,Month-to-month,12,Fiber,479,0,1
+C12069,2 year,43,DSL,301,0,0
+C12070,Month-to-month,18,None,126,5,0
+C12071,Month-to-month,27,Fiber,469,0,1
+C12072,2 year,35,None,125,0,0
+C12073,Month-to-month,11,DSL,316,3,1
+C12074,1 year,12,None,110,3,0
+C12075,1 year,72,Fiber,545,0,0
+C12076,2 year,43,None,145,0,0
+C12077,Month-to-month,9,DSL,299,2,1
+C12078,2 year,44,DSL,291,1,0
+C12079,2 year,29,DSL,376,2,0
+C12080,2 year,31,Fiber,429,1,1
+C12081,Month-to-month,3,Fiber,403,1,1
+C12082,Month-to-month,27,None,109,1,1
+C12083,Month-to-month,14,DSL,326,2,0
+C12084,1 year,27,Fiber,364,3,1
+C12085,1 year,72,Fiber,476,3,0
+C12086,2 year,42,None,127,0,0
+C12087,1 year,23,None,125,0,0
+C12088,2 year,8,DSL,333,1,0
+C12089,Month-to-month,5,Fiber,439,2,1
+C12090,Month-to-month,21,Fiber,480,0,0
+C12091,1 year,56,DSL,299,1,0
+C12092,Month-to-month,6,DSL,264,2,0
+C12093,1 year,26,DSL,290,0,0
+C12094,Month-to-month,2,Fiber,432,2,1
+C12095,Month-to-month,10,DSL,258,1,1
+C12096,Month-to-month,12,DSL,295,0,1
+C12097,Month-to-month,5,None,134,2,1
+C12098,1 year,35,Fiber,461,1,0
+C12099,Month-to-month,20,Fiber,469,3,0
+C12100,2 year,17,DSL,325,0,0
+C12101,1 year,26,Fiber,391,1,0
+C12102,1 year,72,DSL,305,1,0
+C12103,Month-to-month,1,Fiber,534,0,1
+C12104,1 year,63,DSL,353,1,0
+C12105,Month-to-month,13,DSL,295,2,0
+C12106,Month-to-month,6,None,87,5,1
+C12107,Month-to-month,15,DSL,346,2,0
+C12108,1 year,31,None,120,1,0
+C12109,2 year,7,None,133,1,0
+C12110,1 year,72,DSL,320,2,0
+C12111,1 year,13,None,116,0,0
+C12112,1 year,42,DSL,281,0,0
+C12113,Month-to-month,19,DSL,288,1,0
+C12114,Month-to-month,23,DSL,254,0,0
+C12115,Month-to-month,24,DSL,252,0,1
+C12116,Month-to-month,1,Fiber,506,4,1
+C12117,Month-to-month,9,DSL,277,1,1
+C12118,Month-to-month,3,None,121,1,0
+C12119,Month-to-month,29,None,133,3,0
+C12120,Month-to-month,9,DSL,288,1,1
+C12121,Month-to-month,14,None,129,1,0
+C12122,2 year,8,DSL,252,1,0
+C12123,Month-to-month,19,DSL,338,2,1
+C12124,Month-to-month,9,DSL,321,2,1
+C12125,Month-to-month,11,Fiber,484,3,1
+C12126,1 year,27,DSL,297,1,0
+C12127,Month-to-month,26,DSL,315,3,1
+C12128,Month-to-month,4,DSL,309,1,1
+C12129,Month-to-month,13,DSL,303,3,1
+C12130,2 year,9,Fiber,485,0,0
+C12131,Month-to-month,18,Fiber,532,1,0
+C12132,Month-to-month,5,Fiber,435,0,1
+C12133,1 year,38,Fiber,477,0,0
+C12134,Month-to-month,8,DSL,308,1,1
+C12135,Month-to-month,10,Fiber,553,2,1
+C12136,2 year,18,DSL,321,0,0
+C12137,Month-to-month,15,Fiber,493,1,1
+C12138,1 year,9,DSL,318,1,0
+C12139,1 year,72,Fiber,341,0,0
+C12140,Month-to-month,21,DSL,301,1,0
+C12141,Month-to-month,20,DSL,351,4,1
+C12142,Month-to-month,10,DSL,350,1,0
+C12143,Month-to-month,1,Fiber,470,2,0
+C12144,2 year,63,Fiber,450,3,0
+C12145,Month-to-month,13,DSL,251,3,1
+C12146,Month-to-month,21,Fiber,510,1,1
+C12147,2 year,72,None,123,0,0
+C12148,Month-to-month,9,Fiber,506,1,1
+C12149,Month-to-month,3,None,142,2,1
+C12150,Month-to-month,9,DSL,321,3,1
+C12151,Month-to-month,22,DSL,342,2,0
+C12152,Month-to-month,13,Fiber,536,0,0
+C12153,2 year,51,DSL,306,1,0
+C12154,Month-to-month,11,DSL,281,0,0
+C12155,Month-to-month,14,DSL,206,0,0
+C12156,2 year,23,None,112,1,0
+C12157,Month-to-month,15,Fiber,553,2,1
+C12158,Month-to-month,9,None,117,2,0
+C12159,2 year,23,DSL,285,3,0
+C12160,Month-to-month,61,None,117,1,0
+C12161,Month-to-month,9,DSL,305,1,0
+C12162,Month-to-month,4,Fiber,548,1,1
+C12163,2 year,38,Fiber,361,0,0
+C12164,Month-to-month,11,None,81,2,0
+C12165,Month-to-month,2,None,117,1,0
+C12166,Month-to-month,16,Fiber,413,0,1
+C12167,Month-to-month,32,DSL,289,2,1
+C12168,Month-to-month,11,DSL,258,3,1
+C12169,1 year,55,DSL,300,0,0
+C12170,Month-to-month,1,DSL,285,1,0
+C12171,Month-to-month,11,None,102,0,0
+C12172,2 year,27,None,122,0,0
+C12173,1 year,63,Fiber,464,3,1
+C12174,Month-to-month,14,Fiber,499,0,0
+C12175,Month-to-month,2,Fiber,444,4,1
+C12176,Month-to-month,4,DSL,344,1,1
+C12177,Month-to-month,7,DSL,266,3,1
+C12178,Month-to-month,20,Fiber,428,1,1
+C12179,Month-to-month,19,DSL,371,1,0
+C12180,Month-to-month,28,DSL,277,1,0
+C12181,Month-to-month,10,Fiber,425,3,0
+C12182,Month-to-month,11,None,135,1,1
+C12183,2 year,36,DSL,281,0,0
+C12184,1 year,72,None,101,1,0
+C12185,2 year,38,DSL,254,0,0
+C12186,Month-to-month,2,Fiber,520,1,1
+C12187,2 year,38,Fiber,459,1,0
+C12188,1 year,10,DSL,283,1,0
+C12189,1 year,31,Fiber,373,1,0
+C12190,Month-to-month,16,None,101,4,0
+C12191,Month-to-month,10,DSL,283,2,1
+C12192,Month-to-month,13,Fiber,423,0,0
+C12193,Month-to-month,8,DSL,260,3,1
+C12194,Month-to-month,7,DSL,330,3,1
+C12195,Month-to-month,13,Fiber,401,1,1
+C12196,1 year,16,Fiber,316,0,0
+C12197,Month-to-month,4,DSL,325,2,1
+C12198,1 year,14,None,117,2,0
+C12199,2 year,48,None,133,1,0
+C12200,Month-to-month,6,None,125,1,0
+C12201,Month-to-month,17,None,96,1,0
+C12202,Month-to-month,38,Fiber,579,4,0
+C12203,Month-to-month,13,Fiber,457,2,1
+C12204,Month-to-month,12,DSL,271,1,1
+C12205,Month-to-month,12,Fiber,472,6,1
+C12206,1 year,18,Fiber,425,0,0
+C12207,1 year,29,Fiber,462,1,0
+C12208,1 year,25,Fiber,450,0,0
+C12209,2 year,30,Fiber,421,0,0
+C12210,Month-to-month,3,DSL,281,1,1
+C12211,2 year,31,None,116,1,0
+C12212,Month-to-month,26,DSL,367,0,1
+C12213,2 year,44,Fiber,419,1,0
+C12214,Month-to-month,5,Fiber,572,3,1
+C12215,Month-to-month,8,Fiber,419,1,1
+C12216,1 year,23,Fiber,449,1,0
+C12217,2 year,9,Fiber,367,0,0
+C12218,Month-to-month,23,Fiber,505,2,0
+C12219,1 year,22,Fiber,431,1,1
+C12220,2 year,18,Fiber,439,0,0
+C12221,2 year,54,DSL,352,4,0
+C12222,1 year,18,Fiber,400,0,0
+C12223,Month-to-month,25,Fiber,473,1,1
+C12224,Month-to-month,10,Fiber,524,0,0
+C12225,1 year,24,DSL,340,1,0
+C12226,1 year,72,DSL,310,2,0
+C12227,2 year,8,Fiber,429,0,0
+C12228,2 year,46,None,115,0,0
+C12229,Month-to-month,12,Fiber,476,7,1
+C12230,2 year,33,DSL,228,0,0
+C12231,1 year,41,Fiber,509,0,0
+C12232,Month-to-month,14,Fiber,424,2,1
+C12233,2 year,54,DSL,230,2,0
+C12234,Month-to-month,2,Fiber,477,0,0
+C12235,Month-to-month,6,DSL,262,2,1
+C12236,2 year,32,Fiber,373,2,0
+C12237,Month-to-month,5,Fiber,447,2,0
+C12238,2 year,41,Fiber,390,1,0
+C12239,1 year,28,DSL,292,0,0
+C12240,Month-to-month,6,None,144,3,1
+C12241,Month-to-month,14,Fiber,476,1,1
+C12242,2 year,27,DSL,341,0,0
+C12243,2 year,34,Fiber,407,1,0
+C12244,Month-to-month,5,Fiber,582,1,1
+C12245,1 year,19,DSL,281,1,0
+C12246,Month-to-month,6,Fiber,431,1,1
+C12247,2 year,27,None,113,0,0
+C12248,1 year,16,Fiber,430,0,0
+C12249,2 year,39,DSL,304,1,0
+C12250,Month-to-month,16,None,126,1,1
+C12251,1 year,24,Fiber,509,1,0
+C12252,2 year,60,None,131,0,0
+C12253,Month-to-month,15,Fiber,450,1,1
+C12254,2 year,32,None,106,2,0
+C12255,Month-to-month,2,DSL,318,1,1
+C12256,1 year,20,Fiber,446,0,0
+C12257,Month-to-month,11,DSL,292,1,0
+C12258,2 year,30,Fiber,477,1,0
+C12259,Month-to-month,32,Fiber,370,1,1
+C12260,Month-to-month,12,DSL,240,0,1
+C12261,2 year,34,Fiber,444,1,0
+C12262,2 year,32,DSL,309,0,0
+C12263,1 year,55,Fiber,494,0,0
+C12264,1 year,25,Fiber,391,2,0
+C12265,Month-to-month,16,DSL,312,1,0
+C12266,Month-to-month,8,DSL,334,0,0
+C12267,Month-to-month,7,Fiber,433,0,1
+C12268,2 year,14,Fiber,315,3,0
+C12269,Month-to-month,7,Fiber,461,5,1
+C12270,Month-to-month,6,None,131,1,0
+C12271,Month-to-month,6,DSL,271,0,0
+C12272,Month-to-month,5,Fiber,535,3,1
+C12273,Month-to-month,50,Fiber,513,4,1
+C12274,1 year,72,None,123,3,0
+C12275,Month-to-month,14,Fiber,441,0,0
+C12276,Month-to-month,19,DSL,322,2,0
+C12277,2 year,23,Fiber,326,0,0
+C12278,1 year,20,DSL,270,1,0
+C12279,Month-to-month,10,DSL,236,2,0
+C12280,1 year,8,DSL,291,0,0
+C12281,2 year,52,Fiber,461,1,0
+C12282,Month-to-month,19,Fiber,470,1,0
+C12283,Month-to-month,7,DSL,275,2,1
+C12284,Month-to-month,13,Fiber,453,2,1
+C12285,2 year,48,DSL,323,0,0
+C12286,Month-to-month,1,Fiber,309,0,1
+C12287,Month-to-month,8,Fiber,508,1,1
+C12288,Month-to-month,13,DSL,365,3,1
+C12289,Month-to-month,7,Fiber,486,3,1
+C12290,Month-to-month,60,None,117,2,0
+C12291,1 year,53,Fiber,341,1,0
+C12292,1 year,50,None,94,0,0
+C12293,Month-to-month,13,None,135,1,0
+C12294,1 year,13,Fiber,369,0,0
+C12295,Month-to-month,3,Fiber,378,1,1
+C12296,1 year,61,DSL,333,0,1
+C12297,Month-to-month,7,Fiber,492,3,1
+C12298,1 year,28,DSL,321,3,0
+C12299,1 year,21,Fiber,481,0,0
+C12300,1 year,24,Fiber,463,2,1
+C12301,2 year,72,DSL,313,0,0
+C12302,2 year,50,Fiber,444,0,0
+C12303,Month-to-month,6,DSL,295,1,0
+C12304,Month-to-month,10,DSL,358,2,1
+C12305,Month-to-month,4,DSL,374,1,1
+C12306,1 year,24,DSL,334,1,0
+C12307,Month-to-month,31,Fiber,540,4,0
+C12308,Month-to-month,12,None,103,1,1
+C12309,1 year,46,DSL,294,0,0
+C12310,2 year,72,None,105,1,0
+C12311,Month-to-month,2,DSL,316,1,0
+C12312,Month-to-month,9,Fiber,449,1,0
+C12313,Month-to-month,1,DSL,315,3,1
+C12314,1 year,23,Fiber,407,0,0
+C12315,2 year,58,Fiber,478,1,0
+C12316,1 year,48,DSL,311,2,0
+C12317,1 year,34,Fiber,464,0,0
+C12318,Month-to-month,20,Fiber,429,2,1
+C12319,Month-to-month,10,Fiber,455,0,1
+C12320,1 year,33,Fiber,538,1,0
+C12321,Month-to-month,24,DSL,228,1,1
+C12322,Month-to-month,15,DSL,316,4,1
+C12323,2 year,24,Fiber,410,0,0
+C12324,Month-to-month,2,DSL,266,1,1
+C12325,Month-to-month,30,Fiber,566,1,1
+C12326,2 year,58,Fiber,458,1,0
+C12327,1 year,45,Fiber,425,2,0
+C12328,Month-to-month,24,Fiber,518,1,0
+C12329,Month-to-month,5,DSL,282,1,0
+C12330,Month-to-month,17,None,115,3,0
+C12331,2 year,31,None,123,2,0
+C12332,Month-to-month,3,DSL,298,2,1
+C12333,Month-to-month,7,Fiber,438,2,0
+C12334,Month-to-month,20,DSL,332,2,1
+C12335,Month-to-month,16,Fiber,426,4,1
+C12336,Month-to-month,8,DSL,290,0,0
+C12337,Month-to-month,7,DSL,300,1,1
+C12338,Month-to-month,6,None,126,5,0
+C12339,Month-to-month,4,Fiber,479,3,1
+C12340,2 year,66,None,122,2,0
+C12341,Month-to-month,1,Fiber,299,0,1
+C12342,Month-to-month,3,None,123,1,0
+C12343,Month-to-month,7,DSL,376,2,1
+C12344,Month-to-month,18,Fiber,458,1,0
+C12345,Month-to-month,7,None,117,3,1
+C12346,Month-to-month,4,Fiber,500,1,1
+C12347,2 year,26,None,128,0,0
+C12348,Month-to-month,20,DSL,255,3,1
+C12349,Month-to-month,30,None,133,3,0
+C12350,Month-to-month,10,None,124,3,1
+C12351,Month-to-month,8,Fiber,528,0,0
+C12352,1 year,36,None,104,0,0
+C12353,2 year,71,None,121,3,0
+C12354,Month-to-month,7,DSL,327,1,0
+C12355,Month-to-month,4,DSL,292,2,1
+C12356,Month-to-month,6,None,106,2,1
+C12357,1 year,30,DSL,269,1,0
+C12358,1 year,27,Fiber,430,1,1
+C12359,2 year,27,Fiber,430,0,0
+C12360,1 year,59,None,134,0,0
+C12361,Month-to-month,4,None,132,1,0
+C12362,Month-to-month,40,Fiber,469,3,1
+C12363,2 year,11,DSL,288,0,0
+C12364,1 year,54,Fiber,460,1,0
+C12365,Month-to-month,17,DSL,231,3,1
+C12366,Month-to-month,6,DSL,308,2,1
+C12367,Month-to-month,8,None,139,1,0
+C12368,Month-to-month,25,Fiber,459,2,1
+C12369,Month-to-month,9,Fiber,356,3,1
+C12370,Month-to-month,10,Fiber,486,1,0
+C12371,Month-to-month,7,DSL,284,0,1
+C12372,Month-to-month,4,Fiber,514,5,1
+C12373,2 year,33,Fiber,468,0,0
+C12374,2 year,22,Fiber,529,2,1
+C12375,Month-to-month,12,DSL,329,2,0
+C12376,Month-to-month,18,DSL,260,1,0
+C12377,2 year,44,DSL,354,2,0
+C12378,Month-to-month,44,DSL,301,2,0
+C12379,Month-to-month,12,None,93,3,1
+C12380,2 year,50,Fiber,409,0,0
+C12381,1 year,13,Fiber,341,2,0
+C12382,2 year,56,Fiber,419,0,0
+C12383,Month-to-month,1,DSL,325,0,0
+C12384,1 year,26,None,91,2,0
+C12385,Month-to-month,50,DSL,312,0,0
+C12386,1 year,45,DSL,362,1,0
+C12387,Month-to-month,11,DSL,300,1,1
+C12388,1 year,22,Fiber,471,1,0
+C12389,Month-to-month,21,None,119,3,1
+C12390,Month-to-month,17,DSL,292,1,1
+C12391,Month-to-month,11,None,107,4,1
+C12392,1 year,29,Fiber,430,2,0
+C12393,Month-to-month,13,Fiber,431,1,1
+C12394,1 year,72,Fiber,494,0,0
+C12395,2 year,24,None,128,0,0
+C12396,Month-to-month,18,Fiber,410,4,1
+C12397,Month-to-month,6,None,109,2,1
+C12398,Month-to-month,12,DSL,391,2,0
+C12399,1 year,8,Fiber,423,0,0
+C12400,2 year,9,None,121,2,0
+C12401,Month-to-month,3,None,127,2,1
+C12402,2 year,46,Fiber,443,0,0
+C12403,1 year,49,Fiber,333,1,0
+C12404,1 year,40,Fiber,380,1,1
+C12405,1 year,24,Fiber,483,2,0
+C12406,Month-to-month,4,DSL,296,0,0
+C12407,Month-to-month,11,DSL,321,3,1
+C12408,1 year,17,None,143,0,0
+C12409,Month-to-month,1,None,126,1,0
+C12410,1 year,30,None,112,1,0
+C12411,Month-to-month,21,None,113,2,0
+C12412,Month-to-month,3,Fiber,383,1,1
+C12413,1 year,72,Fiber,470,1,0
+C12414,2 year,15,Fiber,446,0,0
+C12415,Month-to-month,34,None,126,0,0
+C12416,1 year,11,Fiber,455,0,0
+C12417,2 year,67,Fiber,501,0,0
+C12418,2 year,4,Fiber,457,1,0
+C12419,Month-to-month,16,None,116,1,1
+C12420,2 year,72,Fiber,375,0,0
+C12421,1 year,61,DSL,281,1,0
+C12422,2 year,41,Fiber,464,1,0
+C12423,Month-to-month,7,DSL,288,2,1
+C12424,Month-to-month,9,Fiber,408,3,1
+C12425,Month-to-month,8,Fiber,449,1,1
+C12426,Month-to-month,5,Fiber,441,3,1
+C12427,2 year,39,DSL,303,0,0
+C12428,2 year,33,None,128,2,0
+C12429,Month-to-month,19,Fiber,406,3,0
+C12430,Month-to-month,1,Fiber,421,0,0
+C12431,2 year,13,Fiber,463,0,0
+C12432,Month-to-month,14,Fiber,406,0,1
+C12433,Month-to-month,38,Fiber,495,3,1
+C12434,1 year,37,Fiber,387,0,0
+C12435,Month-to-month,37,Fiber,392,0,0
+C12436,2 year,50,Fiber,414,0,0
+C12437,Month-to-month,3,Fiber,439,2,1
+C12438,Month-to-month,17,Fiber,484,1,0
+C12439,Month-to-month,7,DSL,308,2,1
+C12440,Month-to-month,14,None,114,1,0
+C12441,Month-to-month,7,None,127,6,1
+C12442,1 year,48,None,98,0,0
+C12443,Month-to-month,2,DSL,276,2,1
+C12444,2 year,33,Fiber,427,2,0
+C12445,Month-to-month,8,None,110,2,1
+C12446,1 year,62,Fiber,321,0,0
+C12447,Month-to-month,8,Fiber,526,3,1
+C12448,2 year,6,Fiber,432,0,0
+C12449,1 year,21,Fiber,506,0,1
+C12450,Month-to-month,4,None,124,1,1
+C12451,Month-to-month,9,DSL,304,2,1
+C12452,Month-to-month,3,Fiber,481,1,1
+C12453,Month-to-month,25,DSL,230,0,0
+C12454,2 year,28,Fiber,322,1,0
+C12455,Month-to-month,2,DSL,340,2,0
+C12456,2 year,54,Fiber,499,1,0
+C12457,Month-to-month,14,Fiber,530,1,1
+C12458,Month-to-month,3,None,116,4,1
+C12459,1 year,19,DSL,221,0,0
+C12460,Month-to-month,5,DSL,254,1,1
+C12461,Month-to-month,7,DSL,338,1,0
+C12462,Month-to-month,10,Fiber,512,1,0
+C12463,1 year,38,Fiber,476,1,0
+C12464,2 year,36,DSL,299,2,0
+C12465,Month-to-month,12,None,119,1,0
+C12466,Month-to-month,5,Fiber,418,2,1
+C12467,2 year,19,Fiber,396,2,0
+C12468,2 year,56,DSL,308,3,0
+C12469,Month-to-month,1,Fiber,454,2,1
+C12470,Month-to-month,3,Fiber,420,0,1
+C12471,Month-to-month,20,DSL,341,1,0
+C12472,1 year,42,Fiber,483,1,0
+C12473,Month-to-month,9,Fiber,397,0,0
+C12474,2 year,62,DSL,322,0,0
+C12475,Month-to-month,25,Fiber,429,1,1
+C12476,1 year,31,Fiber,392,0,1
+C12477,Month-to-month,6,None,143,1,0
+C12478,2 year,39,None,113,0,0
+C12479,2 year,21,DSL,283,0,0
+C12480,2 year,16,DSL,310,0,0
+C12481,Month-to-month,3,None,141,4,1
+C12482,Month-to-month,4,Fiber,508,0,0
+C12483,1 year,10,Fiber,469,2,0
+C12484,Month-to-month,2,DSL,327,4,1
+C12485,Month-to-month,5,Fiber,547,0,0
+C12486,2 year,72,Fiber,464,0,0
+C12487,Month-to-month,20,Fiber,553,2,1
+C12488,1 year,44,None,123,1,0
+C12489,2 year,34,Fiber,451,0,0
+C12490,1 year,28,DSL,302,2,0
+C12491,1 year,53,Fiber,383,3,0
+C12492,1 year,38,DSL,294,1,0
+C12493,2 year,47,DSL,312,0,0
+C12494,1 year,30,None,124,0,0
+C12495,1 year,9,DSL,349,2,1
+C12496,Month-to-month,2,Fiber,389,2,1
+C12497,1 year,22,DSL,311,0,0
+C12498,Month-to-month,12,Fiber,403,2,0
+C12499,Month-to-month,8,DSL,324,1,0
+C12500,1 year,57,DSL,282,0,0
+C12501,Month-to-month,13,DSL,229,2,1
+C12502,Month-to-month,4,DSL,291,1,1
+C12503,2 year,23,Fiber,367,1,0
+C12504,Month-to-month,12,DSL,287,1,0
+C12505,2 year,24,DSL,289,0,0
+C12506,1 year,8,DSL,318,0,0
+C12507,1 year,31,DSL,273,0,0
+C12508,Month-to-month,9,Fiber,494,1,1
+C12509,1 year,35,Fiber,520,1,0
+C12510,Month-to-month,6,None,119,2,1
+C12511,Month-to-month,10,None,102,0,0
+C12512,Month-to-month,16,DSL,322,0,0
+C12513,1 year,43,Fiber,344,0,0
+C12514,Month-to-month,18,DSL,316,4,0
+C12515,Month-to-month,16,None,122,4,1
+C12516,1 year,52,DSL,339,0,0
+C12517,2 year,14,DSL,349,1,0
+C12518,Month-to-month,8,Fiber,389,3,1
+C12519,1 year,25,Fiber,386,1,0
+C12520,1 year,22,Fiber,410,0,0
+C12521,2 year,47,Fiber,354,1,0
+C12522,Month-to-month,1,None,123,1,1
+C12523,1 year,28,Fiber,416,2,0
+C12524,2 year,42,DSL,239,0,0
+C12525,Month-to-month,4,DSL,327,1,0
+C12526,2 year,7,Fiber,491,2,0
+C12527,Month-to-month,15,None,101,1,0
+C12528,1 year,10,Fiber,532,0,1
+C12529,Month-to-month,5,Fiber,416,0,1
+C12530,Month-to-month,29,DSL,318,2,0
+C12531,Month-to-month,7,DSL,298,2,1
+C12532,1 year,41,DSL,357,0,0
+C12533,Month-to-month,17,None,117,2,1
+C12534,1 year,33,None,108,1,0
+C12535,2 year,72,None,122,0,0
+C12536,Month-to-month,3,Fiber,429,1,1
+C12537,Month-to-month,33,Fiber,461,1,1
+C12538,1 year,19,DSL,292,0,0
+C12539,Month-to-month,16,DSL,317,1,0
+C12540,1 year,37,DSL,273,2,0
+C12541,Month-to-month,24,Fiber,451,2,0
+C12542,1 year,34,Fiber,497,2,0
+C12543,Month-to-month,10,Fiber,407,2,0
+C12544,2 year,45,None,117,1,0
+C12545,Month-to-month,16,None,127,1,1
+C12546,1 year,38,Fiber,461,1,0
+C12547,Month-to-month,19,Fiber,405,5,1
+C12548,Month-to-month,5,Fiber,453,2,1
+C12549,Month-to-month,5,DSL,264,4,1
+C12550,2 year,25,DSL,261,0,0
+C12551,Month-to-month,9,Fiber,416,2,0
+C12552,1 year,21,Fiber,477,1,1
+C12553,2 year,3,DSL,261,0,0
+C12554,Month-to-month,4,DSL,303,1,1
+C12555,2 year,29,Fiber,390,0,0
+C12556,Month-to-month,20,Fiber,434,2,1
+C12557,1 year,22,Fiber,437,0,0
+C12558,2 year,72,Fiber,313,0,0
+C12559,1 year,23,Fiber,381,1,0
+C12560,1 year,33,DSL,333,2,0
+C12561,1 year,34,None,105,0,0
+C12562,Month-to-month,22,DSL,293,1,0
+C12563,Month-to-month,4,DSL,327,1,1
+C12564,2 year,11,DSL,309,2,0
+C12565,Month-to-month,6,Fiber,392,0,1
+C12566,Month-to-month,14,DSL,237,0,0
+C12567,1 year,45,Fiber,504,1,0
+C12568,2 year,38,Fiber,425,1,1
+C12569,Month-to-month,3,DSL,289,0,1
+C12570,Month-to-month,15,None,119,2,0
+C12571,Month-to-month,2,DSL,337,3,1
+C12572,Month-to-month,20,None,113,2,0
+C12573,Month-to-month,4,DSL,311,4,1
+C12574,Month-to-month,24,Fiber,501,4,1
+C12575,Month-to-month,3,DSL,282,1,1
+C12576,Month-to-month,10,None,121,0,0
+C12577,Month-to-month,2,DSL,253,2,1
+C12578,Month-to-month,10,Fiber,473,1,0
+C12579,Month-to-month,13,DSL,240,3,1
+C12580,1 year,36,Fiber,404,0,1
+C12581,Month-to-month,2,DSL,272,2,1
+C12582,1 year,43,Fiber,472,0,0
+C12583,2 year,41,DSL,277,1,0
+C12584,Month-to-month,12,None,94,1,0
+C12585,Month-to-month,8,Fiber,454,2,0
+C12586,Month-to-month,32,DSL,303,3,0
+C12587,2 year,14,Fiber,449,0,0
+C12588,1 year,17,Fiber,512,0,0
+C12589,1 year,21,Fiber,413,2,0
+C12590,1 year,42,None,98,1,0
+C12591,Month-to-month,16,None,115,0,0
+C12592,1 year,47,DSL,344,1,0
+C12593,1 year,38,DSL,332,0,0
+C12594,1 year,61,None,129,2,0
+C12595,Month-to-month,13,DSL,323,2,0
+C12596,Month-to-month,21,DSL,321,1,0
+C12597,Month-to-month,7,DSL,272,0,1
+C12598,Month-to-month,32,DSL,312,0,1
+C12599,1 year,38,DSL,276,0,0
+C12600,Month-to-month,42,Fiber,443,1,1
+C12601,1 year,35,DSL,317,0,0
+C12602,Month-to-month,4,None,102,1,1
+C12603,Month-to-month,10,DSL,313,2,1
+C12604,2 year,32,Fiber,481,0,0
+C12605,2 year,54,Fiber,407,0,0
+C12606,1 year,11,Fiber,431,2,0
+C12607,Month-to-month,3,DSL,322,3,1
+C12608,2 year,41,None,109,0,0
+C12609,Month-to-month,27,None,149,2,1
+C12610,Month-to-month,35,None,104,1,0
+C12611,1 year,43,Fiber,438,1,0
+C12612,Month-to-month,17,None,84,3,0
+C12613,Month-to-month,5,Fiber,480,2,0
+C12614,1 year,22,None,101,2,0
+C12615,1 year,72,Fiber,400,2,0
+C12616,Month-to-month,8,Fiber,436,3,1
+C12617,1 year,72,Fiber,445,1,0
+C12618,Month-to-month,13,Fiber,556,2,1
+C12619,Month-to-month,6,DSL,309,2,1
+C12620,Month-to-month,15,Fiber,397,0,0
+C12621,Month-to-month,16,Fiber,382,1,1
+C12622,Month-to-month,17,Fiber,551,1,0
+C12623,Month-to-month,24,Fiber,459,0,0
+C12624,Month-to-month,31,DSL,324,2,0
+C12625,Month-to-month,26,Fiber,437,2,1
+C12626,Month-to-month,12,Fiber,480,1,1
+C12627,1 year,11,Fiber,406,1,0
+C12628,Month-to-month,6,Fiber,445,2,1
+C12629,Month-to-month,8,Fiber,461,1,1
+C12630,1 year,20,DSL,227,0,0
+C12631,Month-to-month,3,Fiber,441,3,1
+C12632,1 year,9,DSL,309,0,0
+C12633,1 year,30,Fiber,458,0,0
+C12634,Month-to-month,6,Fiber,459,1,1
+C12635,Month-to-month,14,DSL,336,0,1
+C12636,1 year,56,DSL,340,1,0
+C12637,2 year,72,Fiber,487,1,0
+C12638,1 year,40,None,114,0,0
+C12639,Month-to-month,10,None,110,4,1
+C12640,1 year,38,Fiber,398,1,0
+C12641,1 year,28,DSL,293,3,0
+C12642,1 year,65,DSL,306,0,0
+C12643,1 year,58,None,131,0,0
+C12644,Month-to-month,6,Fiber,443,2,1
+C12645,2 year,33,Fiber,340,0,0
+C12646,Month-to-month,5,DSL,296,0,0
+C12647,Month-to-month,19,None,152,0,0
+C12648,Month-to-month,4,DSL,269,2,1
+C12649,1 year,64,DSL,309,1,0
+C12650,Month-to-month,12,DSL,402,1,1
+C12651,Month-to-month,20,None,87,0,0
+C12652,2 year,27,DSL,235,0,0
+C12653,Month-to-month,20,None,117,1,0
+C12654,Month-to-month,3,Fiber,473,2,1
+C12655,Month-to-month,19,None,117,3,1
+C12656,1 year,6,Fiber,481,0,0
+C12657,Month-to-month,15,Fiber,438,3,1
+C12658,1 year,31,DSL,281,1,0
+C12659,Month-to-month,11,DSL,338,2,1
+C12660,2 year,38,DSL,266,0,0
+C12661,Month-to-month,2,None,123,3,0
+C12662,Month-to-month,8,DSL,330,1,1
+C12663,1 year,27,Fiber,385,0,0
+C12664,1 year,71,Fiber,383,0,0
+C12665,Month-to-month,19,Fiber,485,3,1
+C12666,Month-to-month,7,DSL,303,1,1
+C12667,Month-to-month,12,DSL,307,1,0
+C12668,Month-to-month,2,Fiber,537,2,1
+C12669,2 year,19,DSL,262,0,0
+C12670,2 year,44,DSL,314,3,0
+C12671,Month-to-month,16,Fiber,415,2,0
+C12672,1 year,19,DSL,332,0,0
+C12673,2 year,14,Fiber,375,1,0
+C12674,1 year,53,DSL,254,0,0
+C12675,Month-to-month,23,DSL,262,3,0
+C12676,Month-to-month,12,DSL,296,1,1
+C12677,2 year,22,DSL,294,0,0
+C12678,1 year,44,Fiber,513,1,0
+C12679,Month-to-month,9,Fiber,529,4,0
+C12680,1 year,18,Fiber,451,1,0
+C12681,1 year,72,Fiber,418,0,0
+C12682,Month-to-month,11,None,120,4,1
+C12683,Month-to-month,6,Fiber,435,2,1
+C12684,Month-to-month,10,Fiber,439,1,1
+C12685,Month-to-month,1,DSL,300,2,1
+C12686,Month-to-month,4,DSL,280,6,1
+C12687,Month-to-month,17,DSL,215,4,0
+C12688,Month-to-month,17,Fiber,510,0,1
+C12689,2 year,57,Fiber,407,3,0
+C12690,Month-to-month,22,DSL,353,1,0
+C12691,1 year,25,Fiber,476,1,0
+C12692,Month-to-month,15,DSL,294,3,0
+C12693,Month-to-month,1,DSL,308,4,1
+C12694,2 year,24,DSL,254,0,0
+C12695,Month-to-month,15,None,102,2,0
+C12696,1 year,27,DSL,297,1,0
+C12697,1 year,58,None,113,0,0
+C12698,1 year,25,DSL,277,2,0
+C12699,2 year,8,DSL,228,1,0
+C12700,Month-to-month,12,DSL,258,2,0
+C12701,Month-to-month,2,Fiber,347,2,1
+C12702,Month-to-month,35,None,116,2,0
+C12703,Month-to-month,3,DSL,285,2,1
+C12704,Month-to-month,10,Fiber,449,1,0
+C12705,2 year,25,DSL,314,1,0
+C12706,1 year,54,DSL,294,0,0
+C12707,Month-to-month,15,Fiber,375,1,1
+C12708,Month-to-month,22,DSL,249,1,1
+C12709,2 year,30,None,111,0,1
+C12710,Month-to-month,4,DSL,215,2,1
+C12711,Month-to-month,14,Fiber,436,3,0
+C12712,Month-to-month,9,DSL,321,1,0
+C12713,1 year,13,DSL,336,0,0
+C12714,Month-to-month,11,Fiber,376,2,1
+C12715,2 year,72,DSL,276,1,0
+C12716,2 year,57,Fiber,412,2,1
+C12717,Month-to-month,2,DSL,328,2,1
+C12718,1 year,69,Fiber,386,0,0
+C12719,1 year,7,Fiber,458,0,0
+C12720,2 year,17,DSL,293,2,0
+C12721,Month-to-month,4,DSL,283,1,1
+C12722,Month-to-month,36,Fiber,453,2,0
+C12723,Month-to-month,24,DSL,324,0,0
+C12724,2 year,42,None,128,2,0
+C12725,Month-to-month,1,Fiber,382,1,0
+C12726,2 year,9,DSL,343,2,0
+C12727,2 year,33,Fiber,438,1,0
+C12728,Month-to-month,27,Fiber,394,4,1
+C12729,Month-to-month,6,DSL,271,0,0
+C12730,1 year,65,Fiber,381,2,0
+C12731,Month-to-month,7,None,128,2,1
+C12732,1 year,15,Fiber,362,1,0
+C12733,1 year,10,DSL,307,1,0
+C12734,Month-to-month,14,Fiber,567,2,1
+C12735,2 year,40,DSL,307,0,0
+C12736,Month-to-month,29,DSL,237,1,1
+C12737,1 year,46,None,126,0,0
+C12738,1 year,31,Fiber,483,0,0
+C12739,Month-to-month,15,DSL,316,3,0
+C12740,Month-to-month,9,Fiber,421,0,1
+C12741,1 year,45,DSL,267,0,0
+C12742,Month-to-month,13,DSL,307,2,0
+C12743,1 year,29,Fiber,432,1,0
+C12744,2 year,47,Fiber,509,0,0
+C12745,1 year,35,DSL,333,0,1
+C12746,1 year,27,DSL,356,0,0
+C12747,2 year,52,DSL,309,1,0
+C12748,Month-to-month,12,DSL,299,2,1
+C12749,1 year,19,None,115,2,0
+C12750,2 year,17,None,109,1,0
+C12751,1 year,15,None,111,1,0
+C12752,Month-to-month,14,DSL,271,2,1
+C12753,2 year,43,DSL,312,0,0
+C12754,2 year,13,Fiber,435,0,1
+C12755,Month-to-month,27,DSL,312,1,0
+C12756,2 year,23,Fiber,440,1,0
+C12757,Month-to-month,13,None,102,2,0
+C12758,1 year,34,Fiber,366,2,0
+C12759,1 year,20,DSL,313,0,0
+C12760,2 year,32,Fiber,464,2,0
+C12761,2 year,33,Fiber,356,0,0
+C12762,1 year,18,None,123,0,0
+C12763,Month-to-month,25,Fiber,377,4,1
+C12764,Month-to-month,2,DSL,318,2,1
+C12765,2 year,43,None,99,0,0
+C12766,2 year,11,DSL,345,1,0
+C12767,2 year,19,Fiber,481,1,0
+C12768,Month-to-month,18,None,126,1,0
+C12769,2 year,66,Fiber,433,2,0
+C12770,1 year,31,Fiber,476,1,0
+C12771,Month-to-month,6,DSL,300,6,1
+C12772,Month-to-month,10,None,112,1,0
+C12773,Month-to-month,8,DSL,327,3,1
+C12774,Month-to-month,12,DSL,323,3,1
+C12775,2 year,12,Fiber,488,2,1
+C12776,2 year,4,Fiber,468,1,1
+C12777,1 year,18,Fiber,502,1,0
+C12778,1 year,68,None,141,0,0
+C12779,2 year,22,Fiber,378,2,0
+C12780,Month-to-month,2,Fiber,459,4,1
+C12781,1 year,72,None,115,0,0
+C12782,Month-to-month,20,Fiber,511,1,1
+C12783,2 year,27,Fiber,494,0,0
+C12784,Month-to-month,12,None,106,0,0
+C12785,2 year,27,Fiber,523,2,0
+C12786,Month-to-month,2,DSL,317,1,0
+C12787,1 year,17,DSL,224,1,0
+C12788,Month-to-month,28,DSL,344,4,1
+C12789,Month-to-month,14,DSL,324,1,1
+C12790,Month-to-month,8,DSL,232,2,1
+C12791,Month-to-month,10,Fiber,457,3,1
+C12792,Month-to-month,10,Fiber,537,4,0
+C12793,Month-to-month,12,Fiber,544,0,1
+C12794,2 year,16,Fiber,466,0,0
+C12795,Month-to-month,21,Fiber,530,0,0
+C12796,Month-to-month,2,DSL,323,4,1
+C12797,Month-to-month,5,None,125,0,0
+C12798,2 year,10,DSL,244,0,0
+C12799,2 year,46,Fiber,407,1,0
+C12800,Month-to-month,8,Fiber,423,2,1
+C12801,Month-to-month,24,Fiber,424,1,0
+C12802,Month-to-month,14,DSL,278,2,0
+C12803,Month-to-month,16,None,143,4,0
+C12804,Month-to-month,3,DSL,244,1,1
+C12805,2 year,59,DSL,257,2,0
+C12806,Month-to-month,8,DSL,316,2,1
+C12807,2 year,64,None,112,0,0
+C12808,1 year,54,DSL,278,2,0
+C12809,Month-to-month,1,None,127,2,1
+C12810,Month-to-month,5,Fiber,502,1,1
+C12811,2 year,23,Fiber,406,1,0
+C12812,2 year,72,Fiber,378,0,0
+C12813,Month-to-month,15,None,129,1,1
+C12814,Month-to-month,8,DSL,283,2,1
+C12815,Month-to-month,42,Fiber,489,2,0
+C12816,Month-to-month,22,Fiber,486,1,0
+C12817,1 year,27,DSL,333,0,0
+C12818,Month-to-month,5,Fiber,388,3,1
+C12819,1 year,37,None,131,1,0
+C12820,Month-to-month,4,Fiber,422,4,1
+C12821,1 year,43,Fiber,526,0,0
+C12822,Month-to-month,7,DSL,366,1,1
+C12823,2 year,47,None,136,0,0
+C12824,Month-to-month,12,DSL,286,0,1
+C12825,Month-to-month,5,DSL,385,0,1
+C12826,1 year,9,DSL,286,0,1
+C12827,Month-to-month,10,Fiber,496,3,1
+C12828,Month-to-month,47,Fiber,429,2,1
+C12829,Month-to-month,3,Fiber,433,3,1
+C12830,Month-to-month,2,DSL,335,1,1
+C12831,Month-to-month,5,Fiber,450,3,1
+C12832,1 year,33,DSL,263,2,0
+C12833,1 year,30,Fiber,441,0,0
+C12834,Month-to-month,5,DSL,285,5,1
+C12835,1 year,72,DSL,275,1,0
+C12836,1 year,70,Fiber,444,0,0
+C12837,Month-to-month,9,Fiber,407,4,1
+C12838,Month-to-month,37,DSL,280,1,1
+C12839,Month-to-month,14,Fiber,456,2,1
+C12840,Month-to-month,3,Fiber,381,0,1
+C12841,1 year,23,None,141,1,0
+C12842,1 year,22,Fiber,488,0,0
+C12843,Month-to-month,3,Fiber,443,1,1
+C12844,Month-to-month,15,Fiber,379,3,1
+C12845,2 year,22,DSL,305,3,0
+C12846,Month-to-month,15,Fiber,522,0,1
+C12847,Month-to-month,8,Fiber,474,1,1
+C12848,Month-to-month,3,Fiber,409,5,1
+C12849,Month-to-month,19,DSL,294,2,0
+C12850,Month-to-month,9,DSL,311,1,1
+C12851,2 year,22,DSL,285,1,0
+C12852,Month-to-month,19,Fiber,389,2,0
+C12853,Month-to-month,30,DSL,288,2,0
+C12854,Month-to-month,13,Fiber,453,3,1
+C12855,Month-to-month,1,Fiber,444,8,1
+C12856,2 year,34,DSL,301,2,0
+C12857,Month-to-month,3,None,121,2,0
+C12858,Month-to-month,7,DSL,288,2,0
+C12859,1 year,36,None,105,0,0
+C12860,1 year,19,None,128,1,0
+C12861,2 year,9,DSL,287,1,0
+C12862,Month-to-month,2,Fiber,448,3,1
+C12863,1 year,21,None,159,0,0
+C12864,Month-to-month,33,None,112,4,1
+C12865,Month-to-month,19,DSL,254,2,0
+C12866,2 year,22,None,127,0,0
+C12867,2 year,72,Fiber,485,2,0
+C12868,Month-to-month,27,DSL,308,1,1
+C12869,Month-to-month,13,Fiber,540,3,1
+C12870,Month-to-month,3,None,110,1,0
+C12871,Month-to-month,5,Fiber,630,1,1
+C12872,Month-to-month,23,None,121,1,0
+C12873,1 year,12,Fiber,519,2,0
+C12874,2 year,26,None,113,0,0
+C12875,Month-to-month,21,DSL,309,4,1
+C12876,Month-to-month,2,Fiber,492,0,1
+C12877,1 year,18,DSL,268,0,0
+C12878,2 year,27,Fiber,444,1,0
+C12879,2 year,72,Fiber,532,1,0
+C12880,2 year,16,DSL,340,0,0
+C12881,Month-to-month,11,DSL,332,2,1
+C12882,Month-to-month,20,DSL,332,0,0
+C12883,2 year,19,Fiber,425,1,0
+C12884,2 year,18,Fiber,458,1,0
+C12885,Month-to-month,20,Fiber,409,4,1
+C12886,1 year,68,None,131,0,0
+C12887,Month-to-month,19,Fiber,490,2,0
+C12888,2 year,21,Fiber,386,0,0
+C12889,2 year,72,Fiber,471,0,0
+C12890,1 year,57,Fiber,474,2,0
+C12891,2 year,16,None,113,1,0
+C12892,Month-to-month,16,Fiber,501,2,0
+C12893,Month-to-month,6,None,133,5,0
+C12894,Month-to-month,19,Fiber,559,1,1
+C12895,1 year,9,DSL,331,0,1
+C12896,Month-to-month,4,Fiber,466,0,0
+C12897,Month-to-month,12,DSL,272,3,1
+C12898,1 year,39,None,117,1,0
+C12899,Month-to-month,17,Fiber,496,0,1
+C12900,1 year,41,None,99,0,0
+C12901,1 year,72,None,126,0,0
+C12902,Month-to-month,10,DSL,291,1,1
+C12903,1 year,43,None,110,1,0
+C12904,Month-to-month,1,DSL,326,0,1
+C12905,1 year,47,None,121,0,0
+C12906,1 year,20,None,111,1,0
+C12907,Month-to-month,9,Fiber,501,2,0
+C12908,2 year,72,Fiber,479,0,0
+C12909,1 year,34,DSL,290,0,0
+C12910,Month-to-month,9,DSL,260,1,0
+C12911,1 year,27,Fiber,428,0,0
+C12912,Month-to-month,4,None,89,0,0
+C12913,Month-to-month,1,None,101,0,1
+C12914,Month-to-month,39,Fiber,548,4,1
+C12915,1 year,42,DSL,323,1,0
+C12916,Month-to-month,15,Fiber,457,3,1
+C12917,Month-to-month,15,DSL,346,3,0
+C12918,Month-to-month,3,Fiber,462,1,0
+C12919,1 year,72,None,96,1,0
+C12920,Month-to-month,44,DSL,303,1,1
+C12921,Month-to-month,13,None,129,0,0
+C12922,2 year,23,DSL,314,0,0
+C12923,Month-to-month,10,Fiber,383,4,1
+C12924,Month-to-month,2,Fiber,503,1,1
+C12925,Month-to-month,10,DSL,225,1,1
+C12926,Month-to-month,2,DSL,292,4,1
+C12927,1 year,31,None,130,2,0
+C12928,1 year,14,None,117,1,0
+C12929,2 year,62,DSL,313,0,0
+C12930,Month-to-month,6,Fiber,437,2,1
+C12931,1 year,26,None,127,1,1
+C12932,Month-to-month,8,DSL,300,0,0
+C12933,Month-to-month,4,DSL,246,3,1
+C12934,Month-to-month,6,DSL,264,2,1
+C12935,Month-to-month,3,DSL,330,2,0
+C12936,Month-to-month,28,DSL,303,3,1
+C12937,Month-to-month,10,Fiber,441,0,1
+C12938,1 year,32,DSL,195,1,0
+C12939,Month-to-month,5,None,112,0,0
+C12940,2 year,13,Fiber,413,0,0
+C12941,Month-to-month,17,None,120,1,1
+C12942,2 year,35,None,120,2,0
+C12943,Month-to-month,7,DSL,261,4,1
+C12944,2 year,49,DSL,331,1,0
+C12945,Month-to-month,16,Fiber,528,2,0
+C12946,Month-to-month,16,DSL,276,1,0
+C12947,2 year,26,DSL,327,0,0
+C12948,Month-to-month,15,DSL,319,1,0
+C12949,1 year,43,Fiber,350,0,0
+C12950,1 year,23,DSL,315,0,0
+C12951,Month-to-month,4,DSL,285,4,1
+C12952,Month-to-month,17,Fiber,369,1,0
+C12953,Month-to-month,12,Fiber,387,0,1
+C12954,Month-to-month,2,Fiber,498,1,1
+C12955,Month-to-month,9,DSL,327,2,1
+C12956,1 year,17,DSL,285,0,1
+C12957,2 year,56,DSL,280,1,0
+C12958,1 year,48,None,97,0,0
+C12959,Month-to-month,22,Fiber,511,1,1
+C12960,1 year,29,Fiber,419,1,0
+C12961,1 year,34,None,122,0,0
+C12962,Month-to-month,17,Fiber,431,1,0
+C12963,2 year,4,Fiber,477,1,0
+C12964,Month-to-month,24,DSL,365,0,0
+C12965,2 year,8,DSL,308,0,0
+C12966,Month-to-month,9,None,130,1,0
+C12967,1 year,44,DSL,267,0,0
+C12968,Month-to-month,16,Fiber,419,0,1
+C12969,2 year,38,DSL,364,2,0
+C12970,2 year,43,Fiber,528,2,0
+C12971,2 year,64,Fiber,471,0,0
+C12972,1 year,13,DSL,310,1,1
+C12973,Month-to-month,10,None,136,1,0
+C12974,1 year,14,Fiber,499,1,1
+C12975,Month-to-month,5,Fiber,340,1,1
+C12976,Month-to-month,16,Fiber,529,2,1
+C12977,Month-to-month,7,DSL,264,1,1
+C12978,Month-to-month,11,None,110,2,1
+C12979,Month-to-month,16,Fiber,489,0,1
+C12980,Month-to-month,2,Fiber,464,1,1
+C12981,Month-to-month,3,DSL,380,0,1
+C12982,Month-to-month,25,DSL,317,2,1
+C12983,1 year,54,DSL,256,0,0
+C12984,2 year,69,None,122,0,0
+C12985,1 year,10,DSL,279,0,1
+C12986,Month-to-month,4,DSL,358,2,1
+C12987,2 year,30,Fiber,442,1,0
+C12988,Month-to-month,8,Fiber,449,2,1
+C12989,Month-to-month,28,None,113,3,1
+C12990,Month-to-month,16,Fiber,449,5,1
+C12991,Month-to-month,18,Fiber,453,1,0
+C12992,Month-to-month,2,Fiber,450,1,0
+C12993,Month-to-month,20,Fiber,489,1,1
+C12994,2 year,38,DSL,334,0,0
+C12995,Month-to-month,3,DSL,291,0,1
+C12996,2 year,24,Fiber,349,1,0
+C12997,1 year,56,DSL,298,0,0
+C12998,2 year,35,None,113,0,0
+C12999,Month-to-month,12,Fiber,386,1,1
+C13000,Month-to-month,25,DSL,294,4,1
+C13001,2 year,17,Fiber,445,1,0
+C13002,1 year,36,None,112,0,0
+C13003,Month-to-month,1,DSL,298,1,1
+C13004,Month-to-month,16,DSL,321,1,0
+C13005,1 year,37,None,138,1,0
+C13006,Month-to-month,23,Fiber,525,0,1
+C13007,Month-to-month,1,Fiber,541,3,1
+C13008,Month-to-month,5,DSL,283,1,0
+C13009,Month-to-month,3,Fiber,454,1,0
+C13010,2 year,34,DSL,310,0,0
+C13011,2 year,14,Fiber,443,1,0
+C13012,2 year,46,Fiber,482,0,1
+C13013,Month-to-month,9,DSL,323,3,1
+C13014,1 year,40,DSL,317,0,0
+C13015,2 year,16,DSL,276,1,0
+C13016,2 year,19,Fiber,483,0,0
+C13017,Month-to-month,9,DSL,293,2,1
+C13018,1 year,22,DSL,302,1,1
+C13019,Month-to-month,28,DSL,235,2,1
+C13020,Month-to-month,13,DSL,330,3,1
+C13021,2 year,36,DSL,290,2,0
+C13022,1 year,40,DSL,297,0,0
+C13023,Month-to-month,4,Fiber,509,4,1
+C13024,Month-to-month,5,Fiber,542,1,1
+C13025,2 year,28,DSL,303,0,0
+C13026,1 year,15,None,138,0,0
+C13027,1 year,53,DSL,318,1,0
+C13028,2 year,19,Fiber,378,0,0
+C13029,Month-to-month,21,None,115,4,0
+C13030,Month-to-month,21,Fiber,508,2,1
+C13031,2 year,17,None,125,2,0
+C13032,Month-to-month,3,Fiber,411,2,1
+C13033,1 year,11,DSL,218,1,0
+C13034,1 year,22,Fiber,488,1,1
+C13035,1 year,13,Fiber,397,1,0
+C13036,1 year,21,Fiber,392,0,0
+C13037,Month-to-month,15,DSL,277,2,1
+C13038,Month-to-month,21,DSL,311,2,1
+C13039,1 year,14,DSL,295,1,1
+C13040,Month-to-month,2,Fiber,427,0,0
+C13041,1 year,35,Fiber,444,1,0
+C13042,Month-to-month,10,None,120,2,1
+C13043,Month-to-month,5,Fiber,546,2,1
+C13044,Month-to-month,36,None,113,2,0
+C13045,1 year,52,DSL,301,0,0
+C13046,Month-to-month,16,None,131,3,0
+C13047,Month-to-month,15,Fiber,439,2,1
+C13048,2 year,13,DSL,308,1,0
+C13049,Month-to-month,32,Fiber,440,0,1
+C13050,Month-to-month,2,DSL,328,0,0
+C13051,Month-to-month,8,Fiber,421,3,1
+C13052,1 year,19,DSL,234,0,0
+C13053,Month-to-month,7,DSL,273,1,0
+C13054,Month-to-month,29,None,123,2,0
+C13055,1 year,37,Fiber,464,1,0
+C13056,Month-to-month,11,Fiber,493,2,1
+C13057,Month-to-month,3,None,116,3,0
+C13058,Month-to-month,26,Fiber,556,2,1
+C13059,1 year,9,None,136,1,0
+C13060,Month-to-month,9,DSL,282,1,0
+C13061,2 year,27,Fiber,396,2,0
+C13062,Month-to-month,50,Fiber,441,1,0
+C13063,Month-to-month,6,DSL,380,4,0
+C13064,Month-to-month,4,DSL,325,1,1
+C13065,Month-to-month,5,None,126,1,0
+C13066,Month-to-month,15,None,102,3,0
+C13067,1 year,72,DSL,309,0,0
+C13068,Month-to-month,8,Fiber,540,2,1
+C13069,Month-to-month,8,Fiber,342,4,1
+C13070,Month-to-month,8,DSL,303,3,1
+C13071,1 year,39,DSL,329,0,0
+C13072,1 year,6,DSL,332,1,0
+C13073,2 year,13,DSL,297,1,0
+C13074,Month-to-month,6,Fiber,392,0,1
+C13075,1 year,20,DSL,265,0,0
+C13076,Month-to-month,4,None,119,1,0
+C13077,Month-to-month,3,Fiber,494,2,1
+C13078,Month-to-month,21,Fiber,436,2,1
+C13079,Month-to-month,32,DSL,254,0,1
+C13080,2 year,13,Fiber,453,0,0
+C13081,1 year,19,Fiber,393,1,0
+C13082,Month-to-month,20,None,121,4,1
+C13083,Month-to-month,11,Fiber,439,2,1
+C13084,Month-to-month,8,Fiber,466,5,0
+C13085,Month-to-month,23,DSL,304,1,0
+C13086,Month-to-month,9,DSL,344,2,0
+C13087,2 year,72,None,112,0,0
+C13088,Month-to-month,12,Fiber,418,3,0
+C13089,Month-to-month,44,DSL,286,4,0
+C13090,Month-to-month,7,Fiber,412,4,1
+C13091,2 year,15,Fiber,424,0,0
+C13092,2 year,56,Fiber,410,0,0
+C13093,1 year,30,DSL,315,0,0
+C13094,Month-to-month,26,None,131,4,1
+C13095,Month-to-month,14,Fiber,489,3,1
+C13096,Month-to-month,22,Fiber,507,0,1
+C13097,Month-to-month,12,Fiber,468,1,1
+C13098,Month-to-month,13,Fiber,433,0,1
+C13099,2 year,21,Fiber,402,1,0
+C13100,Month-to-month,5,DSL,311,1,1
+C13101,Month-to-month,1,DSL,281,1,0
+C13102,Month-to-month,35,None,112,0,1
+C13103,Month-to-month,21,None,129,2,1
+C13104,Month-to-month,3,None,108,2,1
+C13105,1 year,32,Fiber,429,0,0
+C13106,2 year,50,DSL,243,0,0
+C13107,2 year,50,Fiber,512,1,0
+C13108,1 year,72,None,116,1,0
+C13109,Month-to-month,43,DSL,357,0,1
+C13110,Month-to-month,2,DSL,263,1,1
+C13111,2 year,33,DSL,305,2,0
+C13112,Month-to-month,13,None,133,1,1
+C13113,2 year,28,Fiber,513,1,0
+C13114,2 year,29,DSL,344,0,0
+C13115,2 year,23,DSL,274,2,0
+C13116,Month-to-month,21,DSL,265,2,1
+C13117,Month-to-month,9,Fiber,385,1,0
+C13118,Month-to-month,22,DSL,279,1,0
+C13119,Month-to-month,1,Fiber,348,1,1
+C13120,Month-to-month,5,Fiber,381,1,0
+C13121,Month-to-month,23,DSL,301,3,1
+C13122,Month-to-month,29,Fiber,463,1,0
+C13123,Month-to-month,6,Fiber,489,3,0
+C13124,1 year,59,Fiber,453,1,0
+C13125,Month-to-month,18,None,110,3,0
+C13126,Month-to-month,13,Fiber,443,1,0
+C13127,Month-to-month,16,Fiber,432,1,1
+C13128,2 year,65,DSL,324,1,0
+C13129,Month-to-month,2,DSL,242,1,0
+C13130,2 year,32,None,120,0,0
+C13131,2 year,21,DSL,261,0,0
+C13132,Month-to-month,1,None,115,2,1
+C13133,2 year,43,DSL,259,0,0
+C13134,1 year,35,Fiber,496,2,0
+C13135,Month-to-month,29,None,129,2,1
+C13136,2 year,57,Fiber,538,0,0
+C13137,1 year,30,DSL,277,0,0
+C13138,Month-to-month,1,DSL,280,0,0
+C13139,1 year,72,Fiber,408,0,0
+C13140,1 year,22,None,122,0,0
+C13141,Month-to-month,17,None,139,2,1
+C13142,1 year,36,DSL,331,0,0
+C13143,Month-to-month,20,DSL,265,3,0
+C13144,Month-to-month,9,Fiber,492,0,1
+C13145,2 year,31,DSL,292,1,0
+C13146,Month-to-month,23,None,123,2,0
+C13147,2 year,38,None,114,0,0
+C13148,Month-to-month,4,Fiber,477,1,1
+C13149,1 year,51,DSL,314,1,0
+C13150,1 year,16,DSL,202,2,0
+C13151,2 year,34,DSL,268,0,0
+C13152,Month-to-month,26,DSL,322,0,0
+C13153,Month-to-month,34,Fiber,461,1,0
+C13154,2 year,24,DSL,333,1,0
+C13155,2 year,30,Fiber,462,1,0
+C13156,1 year,30,Fiber,372,0,0
+C13157,Month-to-month,14,None,98,2,1
+C13158,2 year,49,DSL,311,2,0
+C13159,Month-to-month,8,Fiber,393,2,1
+C13160,Month-to-month,18,DSL,340,3,1
+C13161,Month-to-month,21,Fiber,493,0,0
+C13162,1 year,19,Fiber,475,1,1
+C13163,Month-to-month,2,DSL,308,3,0
+C13164,Month-to-month,14,DSL,248,3,1
+C13165,1 year,49,DSL,271,0,0
+C13166,Month-to-month,24,None,132,0,0
+C13167,Month-to-month,2,Fiber,455,1,1
+C13168,Month-to-month,26,Fiber,443,0,0
+C13169,Month-to-month,10,None,129,2,1
+C13170,Month-to-month,5,Fiber,465,1,1
+C13171,Month-to-month,13,None,122,1,0
+C13172,Month-to-month,5,Fiber,390,2,0
+C13173,1 year,19,None,121,1,0
+C13174,Month-to-month,3,DSL,311,2,1
+C13175,Month-to-month,1,Fiber,344,3,1
+C13176,1 year,12,DSL,297,1,0
+C13177,2 year,66,None,123,0,0
+C13178,Month-to-month,15,DSL,337,4,1
+C13179,1 year,34,Fiber,557,0,0
+C13180,2 year,31,DSL,318,0,0
+C13181,1 year,45,None,127,0,0
+C13182,Month-to-month,5,DSL,293,0,0
+C13183,Month-to-month,49,DSL,267,0,0
+C13184,Month-to-month,16,Fiber,497,1,1
+C13185,1 year,23,DSL,343,0,0
+C13186,Month-to-month,5,None,117,1,1
+C13187,Month-to-month,13,None,112,3,0
+C13188,1 year,19,DSL,200,0,0
+C13189,Month-to-month,6,DSL,282,2,0
+C13190,1 year,64,Fiber,488,0,0
+C13191,Month-to-month,12,Fiber,432,0,0
+C13192,1 year,35,Fiber,455,1,0
+C13193,Month-to-month,18,DSL,400,1,0
+C13194,2 year,7,Fiber,417,0,0
+C13195,Month-to-month,41,DSL,341,2,0
+C13196,Month-to-month,20,Fiber,392,2,0
+C13197,1 year,32,None,120,1,0
+C13198,Month-to-month,15,Fiber,397,2,1
+C13199,Month-to-month,3,Fiber,450,2,1
+C13200,Month-to-month,25,Fiber,432,7,1
+C13201,2 year,15,Fiber,361,1,0
+C13202,Month-to-month,1,None,108,3,1
+C13203,2 year,57,DSL,326,2,0
+C13204,Month-to-month,57,None,127,2,0
+C13205,2 year,72,None,129,0,0
+C13206,Month-to-month,18,DSL,322,2,1
+C13207,Month-to-month,13,Fiber,474,2,1
+C13208,Month-to-month,58,None,125,2,0
+C13209,Month-to-month,11,Fiber,383,3,1
+C13210,Month-to-month,7,Fiber,537,2,1
+C13211,1 year,33,Fiber,385,0,0
+C13212,Month-to-month,13,DSL,360,0,0
+C13213,Month-to-month,62,Fiber,398,1,0
+C13214,Month-to-month,11,Fiber,367,0,1
+C13215,1 year,46,Fiber,491,2,0
+C13216,Month-to-month,4,Fiber,426,4,0
+C13217,1 year,20,Fiber,378,3,1
+C13218,1 year,27,Fiber,374,0,0
+C13219,Month-to-month,2,Fiber,504,0,1
+C13220,Month-to-month,6,Fiber,354,2,0
+C13221,Month-to-month,10,None,149,2,0
+C13222,2 year,49,Fiber,387,2,0
+C13223,Month-to-month,21,None,139,3,1
+C13224,Month-to-month,2,Fiber,497,2,1
+C13225,1 year,6,DSL,301,0,0
+C13226,Month-to-month,10,Fiber,369,0,0
+C13227,Month-to-month,19,DSL,301,2,1
+C13228,Month-to-month,3,Fiber,470,1,1
+C13229,Month-to-month,13,Fiber,560,0,1
+C13230,1 year,53,DSL,260,4,0
+C13231,2 year,20,DSL,270,1,0
+C13232,Month-to-month,19,DSL,295,1,1
+C13233,2 year,28,None,144,0,0
+C13234,Month-to-month,16,DSL,310,1,0
+C13235,1 year,38,DSL,273,4,0
+C13236,2 year,13,Fiber,490,0,0
+C13237,Month-to-month,14,DSL,347,2,0
+C13238,Month-to-month,1,None,128,1,1
+C13239,Month-to-month,4,DSL,284,2,0
+C13240,Month-to-month,23,Fiber,461,2,1
+C13241,1 year,24,None,110,1,0
+C13242,1 year,44,Fiber,455,0,0
+C13243,2 year,28,Fiber,423,2,0
+C13244,1 year,32,Fiber,428,1,0
+C13245,Month-to-month,4,DSL,290,0,1
+C13246,Month-to-month,10,None,117,1,1
+C13247,Month-to-month,6,DSL,287,3,1
+C13248,2 year,23,Fiber,433,0,0
+C13249,2 year,25,None,112,0,0
+C13250,2 year,33,None,114,0,0
+C13251,1 year,20,None,98,0,1
+C13252,2 year,31,DSL,355,0,0
+C13253,1 year,28,Fiber,445,0,0
+C13254,Month-to-month,13,Fiber,412,0,0
+C13255,Month-to-month,10,None,108,3,1
+C13256,Month-to-month,5,Fiber,525,1,1
+C13257,Month-to-month,12,DSL,294,0,0
+C13258,Month-to-month,14,DSL,351,2,1
+C13259,Month-to-month,38,Fiber,494,3,1
+C13260,Month-to-month,7,DSL,324,0,1
+C13261,Month-to-month,3,Fiber,430,4,1
+C13262,Month-to-month,24,DSL,237,2,0
+C13263,Month-to-month,19,DSL,324,0,0
+C13264,Month-to-month,8,DSL,344,3,1
+C13265,Month-to-month,6,None,110,2,1
+C13266,1 year,40,DSL,293,0,1
+C13267,Month-to-month,13,None,98,1,0
+C13268,1 year,16,DSL,317,0,1
+C13269,2 year,64,Fiber,396,1,0
+C13270,Month-to-month,8,DSL,310,3,1
+C13271,2 year,13,Fiber,606,0,0
+C13272,1 year,49,Fiber,456,1,0
+C13273,2 year,58,DSL,364,0,0
+C13274,Month-to-month,24,DSL,268,4,1
+C13275,2 year,23,None,128,2,0
+C13276,Month-to-month,20,DSL,339,4,1
+C13277,Month-to-month,18,None,134,1,0
+C13278,2 year,43,DSL,333,0,0
+C13279,1 year,13,DSL,301,1,0
+C13280,Month-to-month,10,DSL,323,1,0
+C13281,Month-to-month,18,Fiber,550,1,1
+C13282,Month-to-month,7,Fiber,441,1,1
+C13283,1 year,18,Fiber,463,0,0
+C13284,Month-to-month,7,DSL,314,3,1
+C13285,Month-to-month,9,None,105,2,0
+C13286,Month-to-month,6,Fiber,423,1,1
+C13287,Month-to-month,11,None,103,1,0
+C13288,2 year,28,None,132,0,0
+C13289,2 year,31,None,102,1,0
+C13290,1 year,13,Fiber,499,3,0
+C13291,2 year,26,Fiber,437,0,0
+C13292,Month-to-month,6,DSL,290,0,1
+C13293,2 year,19,Fiber,461,1,0
+C13294,1 year,37,None,111,1,0
+C13295,1 year,20,None,138,3,1
+C13296,1 year,17,Fiber,483,0,0
+C13297,Month-to-month,6,Fiber,595,1,1
+C13298,Month-to-month,5,DSL,307,2,0
+C13299,1 year,21,Fiber,381,0,0
+C13300,2 year,24,None,123,0,0
+C13301,Month-to-month,22,None,140,1,0
+C13302,Month-to-month,3,DSL,295,1,0
+C13303,Month-to-month,1,DSL,270,1,1
+C13304,Month-to-month,4,Fiber,498,1,1
+C13305,1 year,68,None,107,0,0
+C13306,Month-to-month,13,Fiber,423,2,1
+C13307,1 year,30,Fiber,500,1,1
+C13308,2 year,39,Fiber,433,0,0
+C13309,2 year,44,Fiber,430,0,0
+C13310,2 year,23,None,127,1,0
+C13311,Month-to-month,35,Fiber,597,5,1
+C13312,Month-to-month,10,Fiber,470,0,1
+C13313,Month-to-month,14,Fiber,492,2,1
+C13314,1 year,56,Fiber,475,1,0
+C13315,1 year,21,DSL,301,2,0
+C13316,2 year,60,None,90,0,0
+C13317,Month-to-month,16,None,117,0,0
+C13318,Month-to-month,25,DSL,248,1,1
+C13319,1 year,13,Fiber,439,1,0
+C13320,2 year,29,Fiber,457,1,1
+C13321,2 year,24,Fiber,372,1,0
+C13322,2 year,32,None,114,0,0
+C13323,Month-to-month,30,Fiber,525,1,1
+C13324,Month-to-month,13,Fiber,411,4,1
+C13325,1 year,49,Fiber,427,0,0
+C13326,Month-to-month,2,DSL,330,1,1
+C13327,1 year,42,Fiber,405,0,0
+C13328,2 year,72,Fiber,462,2,0
+C13329,2 year,23,None,108,1,0
+C13330,Month-to-month,19,DSL,308,1,1
+C13331,Month-to-month,3,Fiber,451,1,1
+C13332,2 year,33,Fiber,379,0,0
+C13333,Month-to-month,9,Fiber,550,2,1
+C13334,Month-to-month,4,Fiber,355,2,1
+C13335,1 year,23,None,96,1,0
+C13336,1 year,56,Fiber,492,0,1
+C13337,Month-to-month,41,Fiber,508,1,0
+C13338,Month-to-month,15,DSL,386,2,0
+C13339,1 year,9,DSL,306,0,0
+C13340,2 year,54,None,131,0,0
+C13341,2 year,68,None,137,2,0
+C13342,1 year,58,Fiber,441,1,0
+C13343,2 year,72,DSL,248,1,0
+C13344,1 year,72,None,121,0,0
+C13345,2 year,71,DSL,284,3,0
+C13346,Month-to-month,10,None,114,1,1
+C13347,1 year,35,None,138,0,0
+C13348,Month-to-month,8,None,88,2,1
+C13349,Month-to-month,2,Fiber,467,2,1
+C13350,1 year,56,None,139,0,0
+C13351,1 year,22,None,137,0,0
+C13352,Month-to-month,9,Fiber,498,1,1
+C13353,2 year,30,Fiber,445,2,0
+C13354,Month-to-month,10,Fiber,517,0,1
+C13355,1 year,22,DSL,337,1,0
+C13356,Month-to-month,10,Fiber,471,2,1
+C13357,Month-to-month,3,Fiber,397,3,1
+C13358,Month-to-month,4,None,115,4,1
+C13359,Month-to-month,12,DSL,327,0,1
+C13360,Month-to-month,17,DSL,295,4,1
+C13361,1 year,16,None,146,1,0
+C13362,1 year,14,DSL,284,0,0
+C13363,Month-to-month,9,DSL,305,0,0
+C13364,2 year,11,Fiber,466,0,0
+C13365,2 year,32,Fiber,515,2,0
+C13366,Month-to-month,9,DSL,256,2,1
+C13367,Month-to-month,17,None,110,2,0
+C13368,2 year,15,None,104,1,0
+C13369,2 year,37,DSL,231,0,0
+C13370,2 year,25,Fiber,414,2,0
+C13371,1 year,44,Fiber,444,2,0
+C13372,1 year,27,DSL,290,2,0
+C13373,2 year,56,DSL,384,1,0
+C13374,1 year,69,DSL,334,2,0
+C13375,1 year,10,DSL,324,1,1
+C13376,Month-to-month,4,None,117,0,1
+C13377,Month-to-month,8,DSL,296,1,1
+C13378,1 year,13,Fiber,408,1,0
+C13379,Month-to-month,14,Fiber,546,1,1
+C13380,Month-to-month,9,Fiber,463,1,0
+C13381,1 year,30,Fiber,403,0,0
+C13382,2 year,72,None,125,1,0
+C13383,2 year,35,Fiber,408,0,0
+C13384,Month-to-month,8,DSL,323,0,0
+C13385,Month-to-month,8,Fiber,419,1,1
+C13386,Month-to-month,10,Fiber,583,1,1
+C13387,1 year,40,None,128,0,0
+C13388,Month-to-month,11,DSL,361,0,0
+C13389,Month-to-month,15,Fiber,461,2,1
+C13390,Month-to-month,54,Fiber,477,0,0
+C13391,Month-to-month,23,DSL,283,4,1
+C13392,Month-to-month,23,None,119,1,1
+C13393,1 year,30,DSL,307,1,0
+C13394,2 year,66,Fiber,543,0,0
+C13395,1 year,39,DSL,376,1,0
+C13396,Month-to-month,16,Fiber,545,2,0
+C13397,Month-to-month,6,Fiber,427,3,1
+C13398,Month-to-month,26,Fiber,384,3,0
+C13399,Month-to-month,18,None,102,3,0
+C13400,2 year,14,Fiber,424,2,0
+C13401,2 year,61,DSL,335,0,0
+C13402,Month-to-month,16,Fiber,404,1,1
+C13403,2 year,21,Fiber,385,1,0
+C13404,Month-to-month,7,Fiber,436,1,1
+C13405,Month-to-month,15,DSL,373,2,0
+C13406,2 year,47,Fiber,504,0,0
+C13407,2 year,69,DSL,330,2,0
+C13408,1 year,72,Fiber,559,3,1
+C13409,Month-to-month,1,DSL,269,1,0
+C13410,1 year,47,DSL,303,1,0
+C13411,Month-to-month,1,DSL,244,1,1
+C13412,Month-to-month,14,None,139,6,1
+C13413,Month-to-month,9,DSL,304,1,1
+C13414,Month-to-month,2,DSL,241,1,0
+C13415,2 year,65,Fiber,323,1,0
+C13416,1 year,53,DSL,272,1,0
+C13417,Month-to-month,8,Fiber,507,0,0
+C13418,Month-to-month,19,DSL,302,1,1
+C13419,Month-to-month,11,DSL,287,0,0
+C13420,1 year,64,Fiber,509,0,0
+C13421,1 year,24,Fiber,550,2,1
+C13422,Month-to-month,2,DSL,332,1,0
+C13423,Month-to-month,6,Fiber,563,0,0
+C13424,2 year,39,Fiber,401,2,0
+C13425,1 year,25,DSL,282,0,0
+C13426,Month-to-month,4,DSL,319,2,1
+C13427,Month-to-month,5,None,115,0,1
+C13428,Month-to-month,4,Fiber,542,3,1
+C13429,2 year,36,DSL,304,0,0
+C13430,Month-to-month,1,Fiber,463,2,1
+C13431,Month-to-month,25,DSL,283,5,1
+C13432,1 year,28,DSL,267,0,0
+C13433,Month-to-month,16,DSL,366,0,0
+C13434,Month-to-month,14,Fiber,386,3,1
+C13435,Month-to-month,8,Fiber,430,0,1
+C13436,1 year,9,DSL,300,1,0
+C13437,2 year,55,Fiber,349,0,0
+C13438,Month-to-month,36,None,122,1,1
+C13439,Month-to-month,7,Fiber,415,2,1
+C13440,1 year,14,Fiber,461,1,0
+C13441,Month-to-month,1,DSL,368,3,1
+C13442,1 year,70,Fiber,385,2,0
+C13443,2 year,30,DSL,347,0,0
+C13444,2 year,9,None,141,2,0
+C13445,Month-to-month,18,Fiber,415,1,1
+C13446,Month-to-month,34,None,115,2,0
+C13447,Month-to-month,12,None,127,2,1
+C13448,Month-to-month,12,Fiber,501,2,1
+C13449,Month-to-month,12,DSL,281,3,1
+C13450,2 year,28,DSL,331,1,0
+C13451,Month-to-month,5,DSL,315,1,1
+C13452,Month-to-month,3,Fiber,449,1,1
+C13453,Month-to-month,7,Fiber,531,7,1
+C13454,2 year,55,DSL,278,0,0
+C13455,Month-to-month,46,Fiber,421,2,0
+C13456,1 year,47,Fiber,437,0,0
+C13457,2 year,21,Fiber,499,3,1
+C13458,Month-to-month,6,Fiber,378,1,1
+C13459,Month-to-month,41,DSL,245,1,0
+C13460,2 year,24,DSL,319,1,0
+C13461,1 year,48,DSL,272,1,0
+C13462,1 year,14,None,118,0,0
+C13463,Month-to-month,1,DSL,242,1,1
+C13464,2 year,62,Fiber,504,0,0
+C13465,1 year,21,Fiber,462,2,0
+C13466,Month-to-month,10,None,117,1,1
+C13467,Month-to-month,15,Fiber,421,2,0
+C13468,1 year,24,DSL,274,0,0
+C13469,1 year,5,None,113,2,1
+C13470,2 year,72,Fiber,477,0,0
+C13471,2 year,23,None,121,0,0
+C13472,1 year,28,Fiber,473,0,0
+C13473,Month-to-month,23,DSL,299,2,0
+C13474,Month-to-month,32,Fiber,522,1,1
+C13475,Month-to-month,6,DSL,297,4,1
+C13476,1 year,31,DSL,323,0,1
+C13477,Month-to-month,17,Fiber,493,0,1
+C13478,1 year,17,DSL,309,1,0
+C13479,2 year,27,None,96,2,0
+C13480,2 year,8,Fiber,404,1,0
+C13481,Month-to-month,9,Fiber,375,1,1
+C13482,Month-to-month,1,DSL,366,4,1
+C13483,1 year,25,Fiber,535,0,0
+C13484,1 year,38,Fiber,361,1,0
+C13485,Month-to-month,16,Fiber,492,2,0
+C13486,2 year,34,DSL,237,2,0
+C13487,Month-to-month,8,DSL,262,4,1
+C13488,2 year,72,Fiber,318,1,0
+C13489,Month-to-month,11,DSL,307,4,0
+C13490,Month-to-month,10,DSL,387,0,0
+C13491,Month-to-month,1,Fiber,431,6,1
+C13492,Month-to-month,9,DSL,330,0,0
+C13493,Month-to-month,9,Fiber,487,1,0
+C13494,1 year,43,Fiber,420,1,0
+C13495,Month-to-month,7,None,158,3,0
+C13496,Month-to-month,43,DSL,334,1,0
+C13497,1 year,20,Fiber,399,0,0
+C13498,Month-to-month,1,DSL,294,6,1
+C13499,Month-to-month,4,Fiber,413,0,0
+C13500,2 year,19,DSL,315,0,0
+C13501,2 year,72,Fiber,499,0,0
+C13502,2 year,16,DSL,280,1,0
+C13503,2 year,72,Fiber,461,0,0
+C13504,Month-to-month,18,Fiber,433,1,1
+C13505,1 year,12,Fiber,373,1,0
+C13506,1 year,47,Fiber,498,0,0
+C13507,Month-to-month,32,DSL,303,0,0
+C13508,Month-to-month,8,DSL,323,4,1
+C13509,Month-to-month,12,None,119,1,1
+C13510,2 year,28,DSL,344,0,0
+C13511,2 year,19,Fiber,477,0,0
+C13512,Month-to-month,5,Fiber,460,1,0
+C13513,Month-to-month,4,None,160,0,1
+C13514,Month-to-month,2,DSL,348,5,1
+C13515,Month-to-month,35,Fiber,435,2,0
+C13516,Month-to-month,20,DSL,321,1,0
+C13517,1 year,6,Fiber,426,0,0
+C13518,2 year,36,DSL,291,1,0
+C13519,Month-to-month,18,DSL,314,1,1
+C13520,Month-to-month,19,Fiber,437,0,0
+C13521,2 year,31,Fiber,482,0,0
+C13522,Month-to-month,15,None,107,1,0
+C13523,1 year,66,Fiber,499,1,0
+C13524,2 year,6,DSL,382,0,0
+C13525,1 year,43,DSL,274,1,1
+C13526,Month-to-month,8,DSL,318,0,0
+C13527,1 year,23,DSL,315,3,1
+C13528,2 year,72,None,122,0,0
+C13529,Month-to-month,28,None,135,0,0
+C13530,1 year,26,DSL,303,0,0
+C13531,Month-to-month,5,Fiber,488,3,1
+C13532,2 year,48,Fiber,472,1,0
+C13533,2 year,25,Fiber,492,1,0
+C13534,1 year,48,DSL,352,1,0
+C13535,Month-to-month,17,Fiber,444,3,1
+C13536,2 year,14,None,110,0,0
+C13537,1 year,16,Fiber,375,0,1
+C13538,Month-to-month,18,None,101,4,1
+C13539,1 year,38,Fiber,439,0,0
+C13540,Month-to-month,1,Fiber,472,3,1
+C13541,1 year,30,DSL,264,2,0
+C13542,Month-to-month,30,Fiber,459,2,0
+C13543,2 year,72,Fiber,445,1,0
+C13544,2 year,23,None,102,4,0
+C13545,2 year,32,Fiber,386,1,0
+C13546,1 year,65,DSL,310,0,0
+C13547,Month-to-month,5,DSL,268,2,1
+C13548,Month-to-month,7,Fiber,352,3,1
+C13549,Month-to-month,16,DSL,318,2,1
+C13550,2 year,8,Fiber,380,0,0
+C13551,Month-to-month,33,Fiber,372,1,1
+C13552,1 year,50,None,130,0,0
+C13553,2 year,12,DSL,314,0,0
+C13554,1 year,20,None,132,0,0
+C13555,1 year,27,DSL,359,1,1
+C13556,Month-to-month,6,Fiber,472,3,1
+C13557,1 year,59,DSL,248,1,0
+C13558,Month-to-month,38,Fiber,379,5,1
+C13559,Month-to-month,9,Fiber,478,2,1
+C13560,2 year,34,Fiber,465,1,0
+C13561,1 year,27,DSL,303,0,0
+C13562,Month-to-month,6,None,130,1,0
+C13563,Month-to-month,16,DSL,281,2,1
+C13564,1 year,50,DSL,288,0,0
+C13565,Month-to-month,37,None,123,0,0
+C13566,Month-to-month,4,DSL,274,0,1
+C13567,Month-to-month,11,DSL,337,0,0
+C13568,Month-to-month,4,DSL,292,3,1
+C13569,Month-to-month,8,DSL,294,0,1
+C13570,1 year,9,None,148,1,0
+C13571,Month-to-month,24,DSL,249,1,0
+C13572,Month-to-month,4,DSL,335,4,1
+C13573,1 year,24,Fiber,502,0,0
+C13574,1 year,72,Fiber,488,1,0
+C13575,Month-to-month,18,Fiber,504,0,1
+C13576,Month-to-month,5,None,117,2,0
+C13577,Month-to-month,2,Fiber,428,0,1
+C13578,1 year,7,DSL,365,1,0
+C13579,Month-to-month,10,DSL,269,4,1
+C13580,2 year,19,Fiber,493,0,0
+C13581,Month-to-month,1,DSL,287,1,1
+C13582,Month-to-month,7,Fiber,572,1,0
+C13583,Month-to-month,31,None,130,3,1
+C13584,1 year,43,Fiber,482,1,0
+C13585,Month-to-month,11,DSL,298,1,0
+C13586,1 year,50,Fiber,412,1,0
+C13587,2 year,20,None,123,2,0
+C13588,1 year,39,Fiber,432,1,0
+C13589,1 year,34,DSL,355,0,0
+C13590,1 year,34,Fiber,470,0,0
+C13591,2 year,36,DSL,280,0,0
+C13592,Month-to-month,2,None,89,1,1
+C13593,Month-to-month,6,None,117,1,1
+C13594,1 year,71,Fiber,460,1,0
+C13595,Month-to-month,40,Fiber,433,2,0
+C13596,1 year,26,DSL,323,1,0
+C13597,1 year,28,Fiber,460,1,0
+C13598,Month-to-month,24,None,115,1,0
+C13599,Month-to-month,3,DSL,342,1,1
+C13600,Month-to-month,18,DSL,285,2,0
+C13601,Month-to-month,11,Fiber,411,1,1
+C13602,Month-to-month,21,Fiber,380,3,1
+C13603,2 year,13,Fiber,437,0,0
+C13604,1 year,25,Fiber,542,0,1
+C13605,1 year,11,DSL,207,1,0
+C13606,Month-to-month,11,DSL,282,5,1
+C13607,Month-to-month,11,DSL,274,2,1
+C13608,Month-to-month,4,Fiber,429,2,1
+C13609,2 year,25,None,105,2,0
+C13610,2 year,40,DSL,350,1,0
+C13611,Month-to-month,2,DSL,311,1,1
+C13612,Month-to-month,18,DSL,297,3,0
+C13613,Month-to-month,12,Fiber,485,2,1
+C13614,1 year,14,DSL,263,1,0
+C13615,Month-to-month,7,DSL,272,5,1
+C13616,2 year,48,DSL,359,0,0
+C13617,Month-to-month,5,Fiber,385,0,1
+C13618,Month-to-month,21,Fiber,429,2,1
+C13619,2 year,9,None,113,2,0
+C13620,2 year,22,DSL,282,1,0
+C13621,1 year,34,Fiber,518,0,0
+C13622,1 year,38,Fiber,477,0,0
+C13623,1 year,29,Fiber,508,2,0
+C13624,Month-to-month,19,Fiber,420,3,0
+C13625,1 year,2,DSL,334,1,0
+C13626,2 year,29,DSL,269,3,0
+C13627,1 year,33,Fiber,357,0,0
+C13628,Month-to-month,21,DSL,336,0,1
+C13629,Month-to-month,6,Fiber,480,1,0
+C13630,Month-to-month,19,Fiber,457,0,0
+C13631,Month-to-month,8,Fiber,423,1,1
+C13632,2 year,23,DSL,328,2,0
+C13633,2 year,36,Fiber,467,0,0
+C13634,1 year,15,DSL,255,0,1
+C13635,2 year,5,Fiber,495,1,0
+C13636,2 year,66,DSL,303,0,0
+C13637,Month-to-month,10,Fiber,485,2,1
+C13638,Month-to-month,8,Fiber,392,4,1
+C13639,Month-to-month,4,DSL,286,2,1
+C13640,Month-to-month,18,Fiber,490,1,0
+C13641,Month-to-month,5,Fiber,474,3,1
+C13642,Month-to-month,12,DSL,317,2,0
+C13643,Month-to-month,3,DSL,349,1,1
+C13644,Month-to-month,8,DSL,283,3,1
+C13645,1 year,72,Fiber,460,0,0
+C13646,Month-to-month,8,None,115,1,1
+C13647,Month-to-month,7,Fiber,393,1,1
+C13648,1 year,24,Fiber,500,0,1
+C13649,Month-to-month,5,None,129,2,1
+C13650,2 year,52,Fiber,511,1,0
+C13651,2 year,30,DSL,332,2,0
+C13652,Month-to-month,5,Fiber,422,1,1
+C13653,1 year,26,DSL,269,1,0
+C13654,Month-to-month,14,None,141,2,0
+C13655,1 year,14,Fiber,435,2,1
+C13656,1 year,72,DSL,284,0,0
+C13657,Month-to-month,5,DSL,316,2,1
+C13658,1 year,33,Fiber,418,1,0
+C13659,Month-to-month,3,DSL,285,3,1
+C13660,Month-to-month,10,Fiber,464,1,1
+C13661,Month-to-month,6,DSL,269,1,1
+C13662,1 year,22,DSL,264,1,0
+C13663,1 year,20,DSL,304,0,0
+C13664,2 year,37,None,138,0,0
+C13665,Month-to-month,10,DSL,318,2,0
+C13666,1 year,72,None,120,1,0
+C13667,2 year,48,Fiber,436,0,0
+C13668,2 year,67,None,112,1,0
+C13669,Month-to-month,14,DSL,302,3,0
+C13670,2 year,33,Fiber,479,0,0
+C13671,2 year,24,Fiber,424,1,0
+C13672,1 year,27,Fiber,335,0,1
+C13673,Month-to-month,4,Fiber,504,2,1
+C13674,Month-to-month,35,Fiber,427,1,1
+C13675,1 year,51,Fiber,482,1,0
+C13676,Month-to-month,2,DSL,275,3,0
+C13677,Month-to-month,10,DSL,224,1,1
+C13678,1 year,72,Fiber,389,1,0
+C13679,Month-to-month,14,DSL,296,3,0
+C13680,1 year,36,None,142,0,0
+C13681,1 year,22,Fiber,412,1,1
+C13682,Month-to-month,4,DSL,247,1,1
+C13683,1 year,15,DSL,317,1,0
+C13684,Month-to-month,28,None,130,2,1
+C13685,Month-to-month,2,None,137,0,0
+C13686,1 year,30,None,130,0,0
+C13687,Month-to-month,36,Fiber,407,1,1
+C13688,2 year,35,DSL,345,0,0
+C13689,Month-to-month,29,Fiber,517,1,0
+C13690,1 year,60,None,122,1,0
+C13691,Month-to-month,1,DSL,366,1,1
+C13692,2 year,24,DSL,238,1,0
+C13693,Month-to-month,4,DSL,360,1,1
+C13694,2 year,9,DSL,289,0,0
+C13695,2 year,15,DSL,285,1,0
+C13696,2 year,17,DSL,323,2,0
+C13697,2 year,36,None,126,0,1
+C13698,Month-to-month,1,Fiber,504,2,1
+C13699,Month-to-month,5,DSL,245,0,1
+C13700,2 year,32,DSL,298,1,0
+C13701,Month-to-month,7,DSL,283,1,0
+C13702,1 year,27,DSL,312,2,0
+C13703,1 year,50,DSL,286,1,0
+C13704,2 year,31,Fiber,375,1,0
+C13705,Month-to-month,12,DSL,326,1,1
+C13706,1 year,53,None,120,2,0
+C13707,Month-to-month,12,Fiber,498,1,0
+C13708,Month-to-month,5,DSL,296,1,1
+C13709,2 year,29,Fiber,404,0,0
+C13710,Month-to-month,6,DSL,311,2,1
+C13711,Month-to-month,10,DSL,292,3,0
+C13712,Month-to-month,14,Fiber,489,3,0
+C13713,Month-to-month,6,Fiber,422,1,0
+C13714,1 year,53,Fiber,546,0,0
+C13715,Month-to-month,2,None,115,1,0
+C13716,Month-to-month,18,DSL,314,3,1
+C13717,2 year,30,None,126,1,0
+C13718,Month-to-month,19,DSL,295,0,1
+C13719,Month-to-month,15,DSL,332,0,0
+C13720,1 year,22,Fiber,520,2,0
+C13721,2 year,45,Fiber,506,1,0
+C13722,Month-to-month,9,None,142,0,0
+C13723,Month-to-month,7,Fiber,401,1,1
+C13724,2 year,11,Fiber,459,2,0
+C13725,2 year,22,DSL,303,0,0
+C13726,1 year,17,DSL,302,0,0
+C13727,Month-to-month,16,Fiber,508,2,1
+C13728,Month-to-month,22,None,123,0,0
+C13729,Month-to-month,6,None,101,1,0
+C13730,1 year,48,Fiber,544,1,0
+C13731,2 year,55,DSL,346,0,0
+C13732,1 year,45,DSL,345,0,0
+C13733,Month-to-month,6,Fiber,485,1,0
+C13734,2 year,16,None,128,1,0
+C13735,1 year,26,DSL,214,1,0
+C13736,1 year,35,None,104,1,0
+C13737,1 year,67,DSL,329,1,0
+C13738,Month-to-month,19,DSL,256,0,1
+C13739,Month-to-month,21,None,125,3,1
+C13740,Month-to-month,11,None,105,3,1
+C13741,Month-to-month,22,None,142,1,1
+C13742,Month-to-month,2,Fiber,432,2,1
+C13743,2 year,26,Fiber,445,0,0
+C13744,Month-to-month,12,DSL,376,3,0
+C13745,2 year,16,DSL,349,2,0
+C13746,2 year,23,DSL,372,1,0
+C13747,Month-to-month,8,Fiber,486,0,1
+C13748,Month-to-month,4,DSL,300,1,0
+C13749,1 year,63,None,114,2,0
+C13750,Month-to-month,9,Fiber,389,1,1
+C13751,1 year,14,DSL,305,0,0
+C13752,Month-to-month,20,DSL,287,2,0
+C13753,2 year,54,None,125,0,0
+C13754,Month-to-month,11,Fiber,413,2,1
+C13755,Month-to-month,7,DSL,241,5,1
+C13756,Month-to-month,13,None,120,0,0
+C13757,Month-to-month,17,DSL,307,2,1
+C13758,2 year,28,DSL,314,0,0
+C13759,2 year,42,Fiber,385,1,0
+C13760,Month-to-month,17,Fiber,426,2,0
+C13761,1 year,18,None,128,0,0
+C13762,Month-to-month,8,Fiber,402,3,1
+C13763,1 year,34,Fiber,490,0,0
+C13764,1 year,3,Fiber,441,0,0
+C13765,Month-to-month,47,DSL,300,0,0
+C13766,1 year,62,Fiber,480,0,0
+C13767,1 year,16,DSL,292,0,0
+C13768,Month-to-month,14,Fiber,417,4,1
+C13769,Month-to-month,36,DSL,301,2,0
+C13770,Month-to-month,11,None,118,4,1
+C13771,Month-to-month,7,DSL,224,2,1
+C13772,Month-to-month,4,DSL,312,1,1
+C13773,Month-to-month,6,DSL,364,2,0
+C13774,Month-to-month,14,Fiber,353,2,0
+C13775,Month-to-month,5,DSL,327,1,1
+C13776,2 year,72,Fiber,430,1,1
+C13777,Month-to-month,6,DSL,276,1,0
+C13778,2 year,9,Fiber,440,1,0
+C13779,Month-to-month,53,DSL,241,3,0
+C13780,Month-to-month,4,Fiber,419,1,1
+C13781,1 year,20,Fiber,435,2,1
+C13782,1 year,62,DSL,297,0,0
+C13783,2 year,18,DSL,264,3,0
+C13784,Month-to-month,2,Fiber,558,1,1
+C13785,Month-to-month,19,Fiber,483,1,0
+C13786,Month-to-month,6,DSL,320,0,0
+C13787,Month-to-month,8,None,121,1,0
+C13788,Month-to-month,1,Fiber,479,1,1
+C13789,2 year,15,Fiber,434,0,0
+C13790,2 year,65,None,128,2,0
+C13791,Month-to-month,6,Fiber,422,2,1
+C13792,2 year,66,Fiber,438,0,0
+C13793,1 year,15,DSL,284,2,1
+C13794,1 year,41,None,118,2,0
+C13795,1 year,66,Fiber,601,1,0
+C13796,Month-to-month,17,DSL,391,1,0
+C13797,Month-to-month,5,DSL,314,3,0
+C13798,1 year,49,Fiber,528,0,0
+C13799,Month-to-month,4,DSL,314,0,1
+C13800,2 year,8,DSL,271,0,0
+C13801,Month-to-month,9,Fiber,445,0,1
+C13802,1 year,15,Fiber,490,2,0
+C13803,Month-to-month,13,DSL,256,0,1
+C13804,2 year,32,None,133,0,0
+C13805,2 year,17,Fiber,465,1,0
+C13806,Month-to-month,21,DSL,349,2,1
+C13807,Month-to-month,13,DSL,208,0,0
+C13808,2 year,30,DSL,298,0,1
+C13809,Month-to-month,20,Fiber,453,0,1
+C13810,1 year,54,Fiber,474,0,1
+C13811,Month-to-month,21,DSL,321,2,0
+C13812,2 year,72,Fiber,529,1,0
+C13813,1 year,64,Fiber,424,1,1
+C13814,Month-to-month,3,DSL,320,1,1
+C13815,Month-to-month,5,Fiber,352,1,1
+C13816,Month-to-month,1,Fiber,512,1,1
+C13817,Month-to-month,4,DSL,265,3,1
+C13818,1 year,64,Fiber,483,1,0
+C13819,Month-to-month,15,Fiber,505,4,1
+C13820,2 year,24,DSL,394,0,0
+C13821,Month-to-month,9,DSL,316,3,1
+C13822,Month-to-month,53,DSL,276,2,0
+C13823,Month-to-month,13,DSL,325,1,0
+C13824,Month-to-month,11,Fiber,424,1,1
+C13825,Month-to-month,11,Fiber,490,0,0
+C13826,Month-to-month,2,Fiber,399,2,1
+C13827,Month-to-month,13,Fiber,439,2,0
+C13828,Month-to-month,17,Fiber,518,2,0
+C13829,1 year,15,None,104,1,0
+C13830,Month-to-month,19,Fiber,420,1,1
+C13831,1 year,23,Fiber,447,1,0
+C13832,1 year,29,DSL,325,0,0
+C13833,1 year,32,Fiber,386,1,0
+C13834,1 year,20,Fiber,412,0,0
+C13835,Month-to-month,2,Fiber,413,0,1
+C13836,2 year,10,Fiber,345,0,0
+C13837,Month-to-month,49,Fiber,450,1,0
+C13838,Month-to-month,18,None,120,1,0
+C13839,Month-to-month,37,DSL,334,1,0
+C13840,Month-to-month,7,Fiber,407,0,0
+C13841,Month-to-month,22,Fiber,371,2,1
+C13842,2 year,24,DSL,315,0,0
+C13843,2 year,36,DSL,316,1,0
+C13844,Month-to-month,6,Fiber,439,0,0
+C13845,Month-to-month,5,DSL,295,1,0
+C13846,1 year,56,DSL,289,2,0
+C13847,1 year,71,Fiber,414,1,1
+C13848,Month-to-month,9,None,81,4,1
+C13849,1 year,46,Fiber,370,1,0
+C13850,Month-to-month,45,DSL,268,1,0
+C13851,1 year,15,None,125,0,0
+C13852,Month-to-month,5,None,93,1,1
+C13853,2 year,72,None,116,0,0
+C13854,Month-to-month,10,Fiber,366,2,0
+C13855,2 year,35,Fiber,496,1,1
+C13856,Month-to-month,24,Fiber,367,2,0
+C13857,Month-to-month,20,Fiber,440,2,0
+C13858,Month-to-month,8,None,113,1,0
+C13859,2 year,19,None,123,2,0
+C13860,Month-to-month,8,DSL,241,3,1
+C13861,2 year,13,Fiber,476,0,0
+C13862,1 year,41,Fiber,444,4,0
+C13863,Month-to-month,5,None,126,2,0
+C13864,Month-to-month,11,DSL,332,5,1
+C13865,1 year,18,DSL,332,0,0
+C13866,Month-to-month,22,Fiber,300,1,0
+C13867,Month-to-month,11,Fiber,481,2,1
+C13868,Month-to-month,10,DSL,298,2,0
+C13869,2 year,63,DSL,346,1,0
+C13870,1 year,41,Fiber,474,1,0
+C13871,1 year,52,Fiber,435,2,0
+C13872,Month-to-month,20,Fiber,532,2,1
+C13873,Month-to-month,4,DSL,269,5,1
+C13874,Month-to-month,38,Fiber,439,4,1
+C13875,Month-to-month,36,Fiber,448,0,1
+C13876,2 year,37,DSL,256,0,0
+C13877,2 year,24,Fiber,452,0,0
+C13878,Month-to-month,20,DSL,262,1,1
+C13879,Month-to-month,7,Fiber,373,3,1
+C13880,1 year,26,None,114,0,0
+C13881,Month-to-month,5,None,122,2,0
+C13882,2 year,22,Fiber,476,1,0
+C13883,Month-to-month,4,Fiber,467,2,1
+C13884,Month-to-month,21,Fiber,484,2,0
+C13885,1 year,69,DSL,226,3,0
+C13886,Month-to-month,15,DSL,270,1,1
+C13887,Month-to-month,23,Fiber,417,0,1
+C13888,Month-to-month,23,DSL,320,4,1
+C13889,Month-to-month,6,Fiber,453,1,1
+C13890,2 year,58,DSL,336,2,0
+C13891,2 year,26,Fiber,351,4,1
+C13892,1 year,14,Fiber,416,0,0
+C13893,1 year,8,Fiber,470,1,0
+C13894,2 year,70,DSL,363,1,0
+C13895,Month-to-month,10,Fiber,460,4,1
+C13896,2 year,29,Fiber,451,1,0
+C13897,1 year,55,Fiber,471,1,0
+C13898,1 year,33,Fiber,420,1,1
+C13899,Month-to-month,3,DSL,333,2,1
+C13900,1 year,41,DSL,304,1,0
+C13901,Month-to-month,3,Fiber,497,2,1
+C13902,Month-to-month,10,Fiber,488,4,1
+C13903,Month-to-month,18,Fiber,418,3,1
+C13904,Month-to-month,7,Fiber,371,3,0
+C13905,Month-to-month,7,DSL,259,3,1
+C13906,Month-to-month,11,DSL,276,1,1
+C13907,1 year,60,None,123,0,0
+C13908,2 year,19,DSL,327,1,0
+C13909,Month-to-month,8,Fiber,410,4,1
+C13910,Month-to-month,42,None,116,2,0
+C13911,Month-to-month,6,DSL,287,2,1
+C13912,1 year,15,DSL,285,0,0
+C13913,Month-to-month,3,None,133,1,1
+C13914,Month-to-month,13,Fiber,533,1,1
+C13915,1 year,36,None,130,1,1
+C13916,Month-to-month,11,Fiber,478,2,0
+C13917,Month-to-month,2,DSL,334,1,1
+C13918,Month-to-month,6,DSL,386,1,1
+C13919,Month-to-month,18,Fiber,558,1,1
+C13920,2 year,28,DSL,230,1,1
+C13921,1 year,72,DSL,333,1,0
+C13922,1 year,15,None,132,0,0
+C13923,1 year,45,DSL,374,2,0
+C13924,1 year,71,None,115,1,0
+C13925,2 year,27,None,110,1,1
+C13926,Month-to-month,11,Fiber,496,2,1
+C13927,Month-to-month,15,DSL,297,1,0
+C13928,Month-to-month,15,DSL,307,3,1
+C13929,1 year,55,None,138,0,0
+C13930,Month-to-month,2,DSL,277,0,1
+C13931,1 year,13,Fiber,341,1,0
+C13932,Month-to-month,3,DSL,313,2,1
+C13933,Month-to-month,12,Fiber,439,1,1
+C13934,Month-to-month,30,Fiber,388,4,1
+C13935,Month-to-month,22,Fiber,550,3,1
+C13936,1 year,10,Fiber,410,0,0
+C13937,Month-to-month,12,Fiber,448,1,1
+C13938,2 year,17,DSL,263,1,0
+C13939,Month-to-month,8,DSL,311,3,1
+C13940,Month-to-month,11,None,106,0,0
+C13941,Month-to-month,8,DSL,351,1,0
+C13942,Month-to-month,11,DSL,358,3,1
+C13943,Month-to-month,19,DSL,249,3,1
+C13944,1 year,23,Fiber,477,1,0
+C13945,Month-to-month,2,DSL,336,2,1
+C13946,Month-to-month,6,DSL,299,2,0
+C13947,2 year,46,Fiber,445,1,0
+C13948,Month-to-month,21,DSL,350,1,1
+C13949,Month-to-month,4,DSL,299,2,1
+C13950,Month-to-month,8,DSL,276,2,0
+C13951,Month-to-month,14,DSL,348,4,1
+C13952,1 year,26,Fiber,559,2,0
+C13953,Month-to-month,24,Fiber,385,2,0
+C13954,1 year,42,DSL,303,0,1
+C13955,1 year,28,Fiber,453,2,1
+C13956,2 year,52,None,106,2,0
+C13957,Month-to-month,1,Fiber,410,1,1
+C13958,Month-to-month,21,Fiber,517,1,0
+C13959,2 year,28,DSL,327,2,0
+C13960,Month-to-month,12,Fiber,488,1,1
+C13961,2 year,72,DSL,358,1,1
+C13962,Month-to-month,15,DSL,292,1,0
+C13963,Month-to-month,23,Fiber,459,3,1
+C13964,Month-to-month,22,Fiber,446,1,1
+C13965,Month-to-month,18,DSL,380,1,0
+C13966,Month-to-month,19,Fiber,456,4,0
+C13967,Month-to-month,3,Fiber,410,1,0
+C13968,2 year,25,DSL,302,1,0
+C13969,2 year,10,Fiber,410,0,0
+C13970,Month-to-month,10,Fiber,355,0,0
+C13971,Month-to-month,44,Fiber,427,2,1
+C13972,Month-to-month,5,None,97,2,0
+C13973,Month-to-month,9,Fiber,394,2,1
+C13974,Month-to-month,2,Fiber,540,4,1
+C13975,1 year,18,Fiber,395,1,0
+C13976,Month-to-month,17,DSL,307,2,0
+C13977,2 year,24,None,112,1,0
+C13978,1 year,72,Fiber,422,1,0
+C13979,Month-to-month,2,DSL,297,2,0
+C13980,Month-to-month,4,Fiber,444,2,1
+C13981,Month-to-month,17,None,115,2,1
+C13982,Month-to-month,11,Fiber,347,1,0
+C13983,2 year,26,DSL,288,0,0
+C13984,Month-to-month,25,Fiber,362,1,0
+C13985,2 year,35,Fiber,409,2,0
+C13986,Month-to-month,34,DSL,291,2,1
+C13987,2 year,72,Fiber,395,2,0
+C13988,Month-to-month,3,DSL,302,2,0
+C13989,Month-to-month,72,None,110,1,0
+C13990,Month-to-month,12,None,105,3,1
+C13991,2 year,50,None,117,1,0
+C13992,2 year,25,None,111,0,0
+C13993,Month-to-month,3,Fiber,379,3,1
+C13994,1 year,33,DSL,270,0,0
+C13995,2 year,43,None,113,1,0
+C13996,1 year,37,DSL,323,0,0
+C13997,Month-to-month,11,DSL,312,1,1
+C13998,Month-to-month,12,DSL,284,2,0
+C13999,Month-to-month,21,None,112,1,0
+C14000,1 year,40,DSL,274,0,0
+C14001,1 year,14,Fiber,512,4,1
+C14002,Month-to-month,2,None,129,3,1
+C14003,2 year,14,Fiber,427,1,0
+C14004,1 year,43,None,93,1,0
+C14005,1 year,23,DSL,290,2,1
+C14006,Month-to-month,14,DSL,334,1,1
+C14007,1 year,38,None,135,2,0
+C14008,Month-to-month,5,DSL,316,0,1
+C14009,Month-to-month,18,None,120,3,0
+C14010,1 year,33,DSL,382,1,0
+C14011,2 year,72,Fiber,529,0,0
+C14012,Month-to-month,5,Fiber,362,3,1
+C14013,Month-to-month,5,Fiber,446,1,0
+C14014,1 year,9,Fiber,492,1,1
+C14015,Month-to-month,15,Fiber,401,1,1
+C14016,Month-to-month,8,None,132,1,0
+C14017,1 year,72,Fiber,501,0,0
+C14018,2 year,21,None,127,1,0
+C14019,Month-to-month,31,DSL,258,2,1
+C14020,Month-to-month,16,Fiber,497,2,1
+C14021,Month-to-month,12,DSL,347,3,0
+C14022,Month-to-month,22,None,122,0,1
+C14023,Month-to-month,4,None,126,1,1
+C14024,Month-to-month,20,Fiber,405,1,0
+C14025,2 year,30,Fiber,519,0,0
+C14026,2 year,27,Fiber,387,2,0
+C14027,Month-to-month,1,None,116,1,1
+C14028,Month-to-month,13,Fiber,474,1,1
+C14029,2 year,25,None,103,0,0
+C14030,Month-to-month,7,None,127,1,0
+C14031,1 year,5,DSL,299,0,1
+C14032,1 year,72,DSL,297,1,0
+C14033,Month-to-month,4,Fiber,440,0,0
+C14034,2 year,13,DSL,293,1,0
+C14035,Month-to-month,2,DSL,307,1,0
+C14036,Month-to-month,32,None,112,1,0
+C14037,Month-to-month,3,None,134,1,1
+C14038,Month-to-month,3,Fiber,424,2,1
+C14039,1 year,56,DSL,297,0,0
+C14040,Month-to-month,11,None,118,2,1
+C14041,Month-to-month,14,Fiber,428,1,1
+C14042,1 year,21,None,127,2,0
+C14043,2 year,22,Fiber,404,1,0
+C14044,Month-to-month,43,None,140,2,0
+C14045,1 year,13,Fiber,368,1,1
+C14046,2 year,22,None,111,2,0
+C14047,Month-to-month,3,DSL,238,1,1
+C14048,Month-to-month,19,DSL,194,2,1
+C14049,Month-to-month,12,DSL,236,2,0
+C14050,Month-to-month,13,None,114,3,1
+C14051,2 year,30,DSL,352,0,0
+C14052,2 year,72,None,106,0,0
+C14053,Month-to-month,20,Fiber,526,2,0
+C14054,Month-to-month,3,DSL,305,4,1
+C14055,1 year,51,DSL,308,1,0
+C14056,2 year,27,DSL,292,0,0
+C14057,2 year,34,Fiber,519,1,0
+C14058,1 year,30,DSL,342,0,0
+C14059,1 year,37,None,119,2,0
+C14060,Month-to-month,11,None,122,0,0
+C14061,Month-to-month,13,None,101,2,1
+C14062,Month-to-month,23,Fiber,485,2,0
+C14063,Month-to-month,18,DSL,325,0,1
+C14064,Month-to-month,9,Fiber,383,1,1
+C14065,Month-to-month,1,DSL,291,2,1
+C14066,1 year,72,Fiber,463,3,0
+C14067,Month-to-month,16,Fiber,501,2,1
+C14068,Month-to-month,5,Fiber,548,2,1
+C14069,2 year,14,DSL,367,1,1
+C14070,1 year,5,None,125,1,1
+C14071,Month-to-month,5,Fiber,419,3,1
+C14072,Month-to-month,7,Fiber,562,1,1
+C14073,2 year,37,Fiber,496,2,0
+C14074,Month-to-month,34,None,125,1,0
+C14075,1 year,22,Fiber,422,1,0
+C14076,1 year,31,DSL,290,1,1
+C14077,Month-to-month,7,Fiber,476,1,1
+C14078,1 year,37,Fiber,489,1,1
+C14079,Month-to-month,4,Fiber,431,2,1
+C14080,Month-to-month,9,DSL,315,2,1
+C14081,Month-to-month,27,Fiber,498,2,1
+C14082,2 year,30,DSL,256,1,0
+C14083,Month-to-month,10,DSL,394,2,1
+C14084,2 year,72,DSL,305,2,0
+C14085,Month-to-month,11,DSL,329,0,0
+C14086,Month-to-month,7,Fiber,342,1,1
+C14087,1 year,17,DSL,328,0,0
+C14088,Month-to-month,6,Fiber,390,0,0
+C14089,1 year,72,Fiber,487,0,0
+C14090,Month-to-month,16,Fiber,377,1,1
+C14091,1 year,28,Fiber,418,1,0
+C14092,1 year,28,Fiber,422,1,0
+C14093,Month-to-month,11,DSL,313,1,0
+C14094,Month-to-month,42,None,131,3,0
+C14095,2 year,66,DSL,308,0,0
+C14096,2 year,49,Fiber,458,1,0
+C14097,Month-to-month,5,Fiber,441,1,1
+C14098,Month-to-month,9,None,130,2,0
+C14099,1 year,27,None,111,1,0
+C14100,Month-to-month,16,DSL,261,4,1
+C14101,Month-to-month,9,Fiber,531,0,1
+C14102,2 year,36,Fiber,288,3,0
+C14103,2 year,16,DSL,267,1,0
+C14104,2 year,66,None,122,1,0
+C14105,Month-to-month,7,DSL,285,3,1
+C14106,Month-to-month,8,DSL,285,1,1
+C14107,2 year,22,DSL,301,2,0
+C14108,2 year,63,Fiber,502,1,0
+C14109,Month-to-month,2,Fiber,428,1,1
+C14110,Month-to-month,43,Fiber,450,1,1
+C14111,2 year,23,Fiber,434,0,0
+C14112,Month-to-month,6,DSL,306,0,0
+C14113,Month-to-month,10,Fiber,396,1,1
+C14114,Month-to-month,10,DSL,299,4,1
+C14115,1 year,17,Fiber,471,2,0
+C14116,Month-to-month,28,None,101,3,0
+C14117,2 year,51,None,154,1,0
+C14118,Month-to-month,3,Fiber,466,1,1
+C14119,2 year,16,Fiber,443,0,0
+C14120,Month-to-month,1,Fiber,460,4,1
+C14121,2 year,28,DSL,290,0,0
+C14122,1 year,61,Fiber,440,0,0
+C14123,Month-to-month,24,None,126,1,0
+C14124,1 year,43,Fiber,473,2,1
+C14125,Month-to-month,7,None,126,1,1
+C14126,Month-to-month,1,None,129,2,1
+C14127,1 year,42,Fiber,450,2,0
+C14128,Month-to-month,30,None,124,0,0
+C14129,1 year,62,Fiber,346,1,0
+C14130,Month-to-month,27,None,119,1,0
+C14131,Month-to-month,7,DSL,332,3,0
+C14132,Month-to-month,9,Fiber,507,1,0
+C14133,2 year,45,DSL,385,3,0
+C14134,1 year,45,Fiber,476,1,0
+C14135,2 year,17,DSL,337,1,0
+C14136,Month-to-month,16,DSL,275,3,1
+C14137,Month-to-month,11,DSL,255,1,1
+C14138,Month-to-month,19,DSL,291,2,0
+C14139,Month-to-month,4,DSL,323,2,1
+C14140,Month-to-month,9,None,135,0,0
+C14141,Month-to-month,12,Fiber,485,4,1
+C14142,Month-to-month,12,Fiber,535,0,1
+C14143,Month-to-month,29,DSL,301,2,0
+C14144,Month-to-month,20,DSL,327,1,0
+C14145,Month-to-month,10,DSL,331,6,1
+C14146,Month-to-month,5,Fiber,447,4,1
+C14147,2 year,39,Fiber,427,2,0
+C14148,Month-to-month,30,Fiber,528,1,0
+C14149,Month-to-month,1,Fiber,492,1,1
+C14150,Month-to-month,12,DSL,274,4,0
+C14151,Month-to-month,38,DSL,386,1,0
+C14152,Month-to-month,6,Fiber,437,1,0
+C14153,Month-to-month,2,DSL,339,1,0
+C14154,Month-to-month,17,Fiber,379,2,1
+C14155,Month-to-month,8,DSL,239,1,0
+C14156,Month-to-month,28,Fiber,462,0,1
+C14157,1 year,66,Fiber,469,1,0
+C14158,2 year,72,Fiber,452,0,0
+C14159,Month-to-month,18,DSL,323,3,0
+C14160,Month-to-month,1,Fiber,437,1,1
+C14161,1 year,58,Fiber,515,0,0
+C14162,1 year,20,None,107,1,0
+C14163,Month-to-month,6,Fiber,414,2,0
+C14164,Month-to-month,13,None,124,3,0
+C14165,1 year,23,Fiber,509,1,0
+C14166,1 year,50,Fiber,431,1,0
+C14167,2 year,10,DSL,280,2,0
+C14168,Month-to-month,15,Fiber,410,1,0
+C14169,1 year,69,Fiber,466,1,0
+C14170,Month-to-month,2,DSL,293,0,0
+C14171,Month-to-month,10,DSL,321,2,0
+C14172,Month-to-month,8,Fiber,376,2,1
+C14173,Month-to-month,14,Fiber,373,1,0
+C14174,1 year,28,DSL,311,1,1
+C14175,1 year,40,DSL,301,1,0
+C14176,2 year,31,Fiber,488,0,0
+C14177,Month-to-month,8,Fiber,358,4,1
+C14178,2 year,24,Fiber,432,0,0
+C14179,Month-to-month,22,None,92,2,1
+C14180,Month-to-month,6,DSL,318,2,0
+C14181,1 year,45,None,118,0,0
+C14182,Month-to-month,6,DSL,357,2,1
+C14183,1 year,31,None,124,0,0
+C14184,Month-to-month,1,DSL,312,2,1
+C14185,1 year,33,DSL,342,1,1
+C14186,1 year,7,DSL,354,0,0
+C14187,Month-to-month,12,DSL,333,1,0
+C14188,2 year,35,None,145,0,0
+C14189,2 year,18,DSL,273,1,0
+C14190,2 year,37,DSL,323,1,0
+C14191,2 year,46,DSL,263,1,0
+C14192,1 year,72,DSL,279,0,0
+C14193,Month-to-month,9,DSL,334,0,0
+C14194,1 year,24,Fiber,525,0,0
+C14195,Month-to-month,4,None,121,1,0
+C14196,1 year,37,DSL,297,1,0
+C14197,Month-to-month,19,None,105,0,0
+C14198,1 year,72,None,132,1,0
+C14199,Month-to-month,20,Fiber,440,0,0
+C14200,Month-to-month,2,None,105,4,0
+C14201,1 year,33,DSL,238,2,0
+C14202,Month-to-month,11,DSL,327,1,1
+C14203,1 year,19,Fiber,398,0,1
+C14204,Month-to-month,3,Fiber,373,2,1
+C14205,1 year,16,None,111,0,0
+C14206,Month-to-month,14,DSL,331,1,1
+C14207,Month-to-month,6,DSL,272,3,1
+C14208,2 year,7,None,129,2,0
+C14209,1 year,11,DSL,277,1,0
+C14210,Month-to-month,7,Fiber,350,3,1
+C14211,2 year,33,Fiber,455,0,0
+C14212,Month-to-month,9,Fiber,456,2,1
+C14213,2 year,55,DSL,274,1,0
+C14214,Month-to-month,10,Fiber,417,3,1
+C14215,Month-to-month,16,DSL,266,0,0
+C14216,Month-to-month,16,None,104,3,0
+C14217,Month-to-month,12,DSL,281,2,0
+C14218,Month-to-month,4,Fiber,466,0,0
+C14219,Month-to-month,4,DSL,304,1,1
+C14220,Month-to-month,10,Fiber,432,1,0
+C14221,Month-to-month,21,DSL,312,1,1
+C14222,2 year,19,DSL,297,3,0
+C14223,Month-to-month,8,None,135,1,0
+C14224,Month-to-month,16,DSL,329,0,0
+C14225,2 year,14,None,116,0,0
+C14226,1 year,62,DSL,263,3,0
+C14227,Month-to-month,10,None,105,0,0
+C14228,1 year,72,DSL,295,0,0
+C14229,2 year,53,Fiber,424,0,0
+C14230,Month-to-month,17,DSL,290,4,0
+C14231,Month-to-month,8,Fiber,432,2,1
+C14232,Month-to-month,6,Fiber,524,0,0
+C14233,Month-to-month,8,DSL,230,1,0
+C14234,2 year,72,DSL,238,0,0
+C14235,1 year,17,DSL,271,3,1
+C14236,2 year,14,DSL,316,1,0
+C14237,2 year,15,DSL,382,1,0
+C14238,1 year,16,DSL,293,0,0
+C14239,Month-to-month,8,None,139,2,1
+C14240,Month-to-month,22,Fiber,455,2,1
+C14241,Month-to-month,12,Fiber,510,2,1
+C14242,Month-to-month,13,Fiber,466,1,1
+C14243,2 year,20,DSL,261,2,0
+C14244,Month-to-month,3,None,109,2,0
+C14245,Month-to-month,24,Fiber,463,1,1
+C14246,2 year,11,Fiber,452,0,0
+C14247,Month-to-month,11,Fiber,451,1,1
+C14248,2 year,24,Fiber,409,1,0
+C14249,Month-to-month,10,Fiber,419,1,1
+C14250,2 year,20,Fiber,488,0,0
+C14251,2 year,32,Fiber,336,1,0
+C14252,1 year,63,DSL,311,0,0
+C14253,1 year,72,None,119,2,0
+C14254,Month-to-month,3,DSL,312,2,1
+C14255,1 year,57,None,104,1,0
+C14256,Month-to-month,5,None,107,1,0
+C14257,1 year,34,DSL,275,1,1
+C14258,Month-to-month,4,DSL,292,0,1
+C14259,Month-to-month,32,Fiber,447,0,0
+C14260,Month-to-month,7,None,98,1,1
+C14261,2 year,28,Fiber,550,0,1
+C14262,2 year,35,None,126,0,0
+C14263,1 year,35,DSL,347,1,0
+C14264,Month-to-month,26,DSL,309,3,0
+C14265,Month-to-month,11,Fiber,415,4,0
+C14266,Month-to-month,34,DSL,352,2,0
+C14267,Month-to-month,5,DSL,335,1,1
+C14268,1 year,72,None,113,1,0
+C14269,1 year,72,Fiber,451,1,0
+C14270,Month-to-month,7,DSL,335,0,1
+C14271,Month-to-month,8,DSL,337,2,0
+C14272,2 year,52,Fiber,382,0,0
+C14273,2 year,34,None,147,1,0
+C14274,1 year,45,DSL,327,0,0
+C14275,2 year,30,DSL,320,3,0
+C14276,Month-to-month,14,Fiber,417,2,0
+C14277,2 year,16,DSL,293,0,1
+C14278,Month-to-month,34,Fiber,432,1,0
+C14279,1 year,28,None,127,1,0
+C14280,1 year,27,DSL,247,0,0
+C14281,Month-to-month,19,Fiber,556,2,1
+C14282,2 year,58,DSL,302,2,0
+C14283,1 year,72,DSL,244,0,0
+C14284,Month-to-month,11,Fiber,490,2,1
+C14285,Month-to-month,13,DSL,341,1,0
+C14286,1 year,26,DSL,331,0,0
+C14287,1 year,46,Fiber,504,0,0
+C14288,1 year,26,Fiber,477,0,0
+C14289,1 year,32,Fiber,543,1,0
+C14290,1 year,38,DSL,360,0,0
+C14291,Month-to-month,3,None,100,0,0
+C14292,2 year,46,Fiber,435,0,0
+C14293,Month-to-month,7,DSL,272,2,1
+C14294,Month-to-month,3,Fiber,483,0,1
+C14295,2 year,72,DSL,276,0,0
+C14296,Month-to-month,6,DSL,293,1,0
+C14297,Month-to-month,41,DSL,288,1,0
+C14298,Month-to-month,6,None,141,1,0
+C14299,Month-to-month,5,None,131,2,1
+C14300,Month-to-month,6,Fiber,407,2,1
+C14301,1 year,44,Fiber,396,1,0
+C14302,Month-to-month,39,Fiber,447,4,1
+C14303,Month-to-month,28,DSL,340,4,0
+C14304,Month-to-month,14,Fiber,391,0,1
+C14305,Month-to-month,9,None,124,2,1
+C14306,Month-to-month,15,Fiber,321,3,1
+C14307,1 year,28,Fiber,462,0,0
+C14308,Month-to-month,33,Fiber,426,2,1
+C14309,Month-to-month,2,DSL,276,3,1
+C14310,Month-to-month,16,DSL,244,4,1
+C14311,Month-to-month,12,Fiber,366,4,1
+C14312,1 year,27,DSL,383,1,0
+C14313,2 year,43,Fiber,476,1,1
+C14314,2 year,53,DSL,227,0,0
+C14315,1 year,61,Fiber,515,0,0
+C14316,1 year,71,Fiber,457,0,0
+C14317,1 year,17,DSL,281,0,0
+C14318,1 year,72,DSL,367,0,0
+C14319,Month-to-month,6,Fiber,453,2,1
+C14320,1 year,31,DSL,255,2,0
+C14321,1 year,37,Fiber,474,2,1
+C14322,1 year,15,DSL,270,0,0
+C14323,Month-to-month,2,DSL,280,3,1
+C14324,Month-to-month,6,DSL,320,2,1
+C14325,2 year,41,Fiber,383,3,0
+C14326,Month-to-month,15,Fiber,449,2,1
+C14327,1 year,10,Fiber,448,1,0
+C14328,Month-to-month,21,Fiber,449,2,1
+C14329,Month-to-month,54,DSL,311,2,0
+C14330,2 year,68,Fiber,504,0,0
+C14331,Month-to-month,12,None,117,1,1
+C14332,2 year,40,Fiber,472,2,0
+C14333,Month-to-month,24,DSL,265,2,1
+C14334,Month-to-month,10,DSL,274,2,0
+C14335,1 year,10,DSL,334,1,0
+C14336,Month-to-month,20,Fiber,561,2,1
+C14337,Month-to-month,7,DSL,288,2,1
+C14338,2 year,24,DSL,312,1,0
+C14339,Month-to-month,27,Fiber,505,1,1
+C14340,Month-to-month,3,DSL,280,3,1
+C14341,Month-to-month,2,Fiber,496,0,1
+C14342,2 year,14,Fiber,444,0,0
+C14343,Month-to-month,12,Fiber,450,1,0
+C14344,2 year,51,Fiber,499,0,0
+C14345,Month-to-month,6,Fiber,421,1,1
+C14346,2 year,25,DSL,276,1,0
+C14347,2 year,34,Fiber,459,0,0
+C14348,2 year,21,Fiber,453,3,0
+C14349,1 year,72,Fiber,346,0,0
+C14350,Month-to-month,9,DSL,237,0,0
+C14351,2 year,13,DSL,318,0,0
+C14352,2 year,13,DSL,270,1,0
+C14353,1 year,17,DSL,368,1,0
+C14354,Month-to-month,2,Fiber,486,2,1
+C14355,Month-to-month,24,DSL,302,3,0
+C14356,Month-to-month,4,Fiber,456,3,1
+C14357,1 year,15,DSL,305,0,0
+C14358,Month-to-month,14,None,115,3,0
+C14359,1 year,49,DSL,321,0,0
+C14360,2 year,29,Fiber,338,2,0
+C14361,2 year,45,Fiber,481,0,1
+C14362,Month-to-month,19,DSL,313,0,0
+C14363,Month-to-month,2,Fiber,337,1,1
+C14364,Month-to-month,11,None,129,2,0
+C14365,Month-to-month,36,Fiber,426,1,0
+C14366,1 year,25,DSL,376,0,0
+C14367,2 year,22,DSL,298,2,0
+C14368,2 year,18,Fiber,495,2,0
+C14369,Month-to-month,4,None,113,4,0
+C14370,Month-to-month,37,Fiber,495,2,1
+C14371,Month-to-month,9,Fiber,425,0,1
+C14372,Month-to-month,3,DSL,322,3,0
+C14373,Month-to-month,7,None,113,0,0
+C14374,2 year,12,DSL,273,2,0
+C14375,Month-to-month,1,DSL,314,4,1
+C14376,Month-to-month,17,Fiber,425,2,1
+C14377,2 year,13,DSL,272,1,0
+C14378,Month-to-month,8,DSL,246,3,1
+C14379,1 year,25,Fiber,385,1,1
+C14380,Month-to-month,50,DSL,277,2,1
+C14381,Month-to-month,2,DSL,310,1,1
+C14382,1 year,38,DSL,347,1,0
+C14383,Month-to-month,4,DSL,350,1,0
+C14384,Month-to-month,9,Fiber,402,1,0
+C14385,Month-to-month,5,DSL,313,1,0
+C14386,Month-to-month,9,DSL,377,1,0
+C14387,1 year,58,DSL,277,0,0
+C14388,2 year,17,DSL,237,0,0
+C14389,Month-to-month,14,DSL,347,2,1
+C14390,Month-to-month,1,DSL,260,1,0
+C14391,Month-to-month,15,Fiber,373,2,0
+C14392,Month-to-month,13,Fiber,420,0,1
+C14393,Month-to-month,2,Fiber,409,0,0
+C14394,Month-to-month,11,DSL,332,1,1
+C14395,1 year,27,Fiber,505,3,0
+C14396,2 year,72,DSL,317,1,0
+C14397,1 year,25,DSL,259,0,0
+C14398,Month-to-month,20,DSL,237,0,0
+C14399,Month-to-month,20,Fiber,490,3,1
+C14400,1 year,29,DSL,317,3,1
+C14401,2 year,42,None,106,0,0
+C14402,Month-to-month,19,Fiber,436,1,0
+C14403,Month-to-month,1,Fiber,500,2,1
+C14404,Month-to-month,9,Fiber,461,3,0
+C14405,Month-to-month,2,None,88,1,1
+C14406,1 year,47,Fiber,423,0,0
+C14407,1 year,65,None,133,1,0
+C14408,1 year,42,Fiber,471,0,0
+C14409,Month-to-month,14,Fiber,436,5,1
+C14410,1 year,47,Fiber,400,2,1
+C14411,2 year,41,DSL,310,1,0
+C14412,2 year,39,DSL,279,4,0
+C14413,1 year,58,DSL,359,1,0
+C14414,Month-to-month,32,DSL,267,1,0
+C14415,Month-to-month,10,Fiber,518,0,1
+C14416,2 year,42,Fiber,359,0,0
+C14417,Month-to-month,25,None,139,2,0
+C14418,1 year,63,DSL,229,1,0
+C14419,Month-to-month,12,Fiber,532,1,1
+C14420,Month-to-month,4,Fiber,461,2,1
+C14421,Month-to-month,14,DSL,339,0,0
+C14422,2 year,43,Fiber,486,1,0
+C14423,Month-to-month,12,Fiber,496,2,1
+C14424,1 year,33,None,106,0,0
+C14425,Month-to-month,2,None,134,1,0
+C14426,2 year,35,DSL,342,2,0
+C14427,Month-to-month,8,DSL,305,4,1
+C14428,Month-to-month,13,DSL,352,1,1
+C14429,2 year,11,DSL,267,0,0
+C14430,2 year,40,Fiber,447,1,0
+C14431,Month-to-month,15,Fiber,495,3,1
+C14432,2 year,72,Fiber,511,1,0
+C14433,2 year,60,Fiber,474,0,0
+C14434,Month-to-month,12,Fiber,538,2,1
+C14435,1 year,40,None,131,0,0
+C14436,2 year,68,DSL,292,0,0
+C14437,2 year,20,None,89,0,0
+C14438,Month-to-month,7,Fiber,412,0,1
+C14439,Month-to-month,5,DSL,241,3,1
+C14440,Month-to-month,8,Fiber,472,3,1
+C14441,Month-to-month,20,DSL,373,2,1
+C14442,1 year,72,Fiber,516,1,0
+C14443,Month-to-month,8,None,145,0,1
+C14444,2 year,17,DSL,344,2,0
+C14445,2 year,31,None,112,2,0
+C14446,1 year,72,Fiber,315,0,0
+C14447,2 year,4,DSL,258,0,0
+C14448,1 year,29,DSL,283,0,0
+C14449,Month-to-month,1,DSL,323,2,0
+C14450,Month-to-month,2,DSL,315,0,1
+C14451,1 year,48,Fiber,416,2,0
+C14452,Month-to-month,6,Fiber,477,4,1
+C14453,2 year,41,None,134,0,0
+C14454,1 year,24,DSL,196,0,0
+C14455,Month-to-month,5,Fiber,398,0,1
+C14456,2 year,66,Fiber,431,0,0
+C14457,1 year,47,DSL,317,2,1
+C14458,2 year,10,Fiber,474,0,1
+C14459,1 year,56,None,103,2,0
+C14460,2 year,14,Fiber,425,0,0
+C14461,Month-to-month,26,Fiber,426,1,1
+C14462,2 year,72,Fiber,399,2,0
+C14463,1 year,40,DSL,302,0,0
+C14464,Month-to-month,31,DSL,334,1,1
+C14465,Month-to-month,14,Fiber,520,1,1
+C14466,1 year,38,Fiber,382,1,0
+C14467,Month-to-month,6,Fiber,405,5,1
+C14468,1 year,63,DSL,261,0,0
+C14469,2 year,34,DSL,295,1,0
+C14470,2 year,28,None,125,3,0
+C14471,2 year,19,Fiber,517,2,0
+C14472,Month-to-month,18,None,86,0,0
+C14473,2 year,26,Fiber,473,2,0
+C14474,2 year,40,None,115,0,0
+C14475,1 year,17,Fiber,389,1,0
+C14476,Month-to-month,5,None,131,4,1
+C14477,Month-to-month,11,Fiber,459,2,0
+C14478,1 year,13,Fiber,504,0,1
+C14479,1 year,6,DSL,273,1,0
+C14480,Month-to-month,6,DSL,349,0,0
+C14481,Month-to-month,23,Fiber,501,4,1
+C14482,2 year,67,None,125,3,0
+C14483,Month-to-month,37,Fiber,465,0,0
+C14484,Month-to-month,3,Fiber,363,1,1
+C14485,Month-to-month,31,Fiber,437,5,1
+C14486,Month-to-month,11,None,111,1,0
+C14487,Month-to-month,7,DSL,319,0,0
+C14488,2 year,54,DSL,258,0,0
+C14489,1 year,19,Fiber,455,0,0
+C14490,Month-to-month,19,Fiber,519,4,0
+C14491,2 year,59,DSL,307,1,0
+C14492,Month-to-month,25,DSL,367,4,1
+C14493,2 year,9,Fiber,510,2,1
+C14494,Month-to-month,14,DSL,321,1,0
+C14495,Month-to-month,13,DSL,244,3,1
+C14496,Month-to-month,3,None,104,3,0
+C14497,Month-to-month,11,Fiber,549,4,1
+C14498,Month-to-month,30,DSL,262,0,0
+C14499,Month-to-month,2,DSL,234,1,1
+C14500,Month-to-month,23,None,96,2,0
+C14501,Month-to-month,17,Fiber,502,3,0
+C14502,1 year,34,DSL,231,1,0
+C14503,Month-to-month,11,Fiber,442,1,1
+C14504,Month-to-month,19,DSL,267,2,1
+C14505,Month-to-month,11,Fiber,413,1,1
+C14506,2 year,43,None,147,0,0
+C14507,Month-to-month,10,Fiber,412,3,1
+C14508,Month-to-month,34,Fiber,423,0,0
+C14509,2 year,22,None,140,2,0
+C14510,Month-to-month,14,DSL,330,3,1
+C14511,Month-to-month,33,DSL,285,3,1
+C14512,Month-to-month,10,Fiber,382,0,1
+C14513,Month-to-month,3,DSL,273,1,0
+C14514,Month-to-month,3,DSL,308,3,0
+C14515,1 year,16,Fiber,430,0,0
+C14516,1 year,72,Fiber,575,0,0
+C14517,Month-to-month,15,Fiber,483,3,1
+C14518,Month-to-month,11,Fiber,563,2,1
+C14519,Month-to-month,1,Fiber,438,2,1
+C14520,Month-to-month,7,Fiber,383,2,1
+C14521,1 year,15,DSL,274,0,0
+C14522,Month-to-month,13,DSL,291,2,1
+C14523,Month-to-month,17,Fiber,415,2,0
+C14524,Month-to-month,6,Fiber,469,0,0
+C14525,Month-to-month,34,DSL,280,3,1
+C14526,Month-to-month,32,Fiber,380,1,0
+C14527,Month-to-month,25,Fiber,530,1,1
+C14528,Month-to-month,6,None,122,3,0
+C14529,Month-to-month,6,Fiber,433,2,1
+C14530,Month-to-month,16,Fiber,481,2,0
+C14531,1 year,29,DSL,233,0,0
+C14532,Month-to-month,11,Fiber,541,0,1
+C14533,1 year,72,DSL,310,0,0
+C14534,Month-to-month,11,Fiber,476,2,1
+C14535,Month-to-month,25,DSL,225,0,0
+C14536,1 year,19,DSL,246,0,0
+C14537,1 year,42,Fiber,388,1,0
+C14538,Month-to-month,2,DSL,282,0,0
+C14539,1 year,22,Fiber,486,0,0
+C14540,1 year,28,DSL,276,0,0
+C14541,2 year,33,Fiber,385,0,0
+C14542,2 year,33,Fiber,428,0,0
+C14543,2 year,34,DSL,285,1,0
+C14544,2 year,56,Fiber,379,2,0
+C14545,Month-to-month,11,Fiber,391,1,1
+C14546,1 year,42,Fiber,431,0,0
+C14547,Month-to-month,5,DSL,264,3,1
+C14548,Month-to-month,4,DSL,256,4,1
+C14549,Month-to-month,16,DSL,341,2,1
+C14550,Month-to-month,2,Fiber,446,1,1
+C14551,1 year,11,Fiber,360,0,0
+C14552,1 year,18,Fiber,561,1,0
+C14553,Month-to-month,4,Fiber,501,1,1
+C14554,1 year,64,None,134,0,0
+C14555,2 year,20,DSL,266,1,0
+C14556,1 year,11,DSL,277,1,1
+C14557,Month-to-month,7,DSL,279,2,1
+C14558,1 year,6,DSL,303,0,0
+C14559,Month-to-month,15,Fiber,406,3,1
+C14560,Month-to-month,11,DSL,345,1,0
+C14561,Month-to-month,19,Fiber,411,2,0
+C14562,2 year,28,Fiber,437,0,0
+C14563,1 year,41,DSL,317,0,0
+C14564,2 year,72,None,99,0,0
+C14565,Month-to-month,22,Fiber,405,4,1
+C14566,Month-to-month,15,DSL,295,1,0
+C14567,2 year,18,None,112,1,0
+C14568,Month-to-month,3,Fiber,406,1,1
+C14569,Month-to-month,10,None,110,3,1
+C14570,Month-to-month,3,DSL,228,0,0
+C14571,2 year,8,None,124,2,1
+C14572,Month-to-month,13,None,103,3,0
+C14573,Month-to-month,19,None,164,5,1
+C14574,2 year,16,None,119,0,0
+C14575,Month-to-month,7,DSL,332,0,0
+C14576,2 year,12,Fiber,419,0,1
+C14577,2 year,10,Fiber,337,1,0
+C14578,1 year,21,None,107,1,0
+C14579,Month-to-month,3,Fiber,507,1,1
+C14580,2 year,13,None,96,0,0
+C14581,1 year,20,Fiber,423,0,0
+C14582,Month-to-month,45,Fiber,488,1,1
+C14583,2 year,14,Fiber,477,1,1
+C14584,Month-to-month,13,DSL,388,0,1
+C14585,2 year,10,None,118,2,0
+C14586,2 year,44,Fiber,396,3,0
+C14587,2 year,36,None,122,1,0
+C14588,Month-to-month,10,Fiber,475,2,1
+C14589,Month-to-month,4,DSL,208,0,1
+C14590,1 year,17,Fiber,495,1,0
+C14591,1 year,52,Fiber,362,1,0
+C14592,1 year,35,Fiber,496,2,0
+C14593,2 year,69,Fiber,402,0,1
+C14594,Month-to-month,37,DSL,311,2,1
+C14595,Month-to-month,9,DSL,292,2,0
+C14596,Month-to-month,24,None,134,2,1
+C14597,1 year,32,DSL,339,1,0
+C14598,1 year,37,Fiber,609,1,1
+C14599,Month-to-month,7,Fiber,359,4,1
+C14600,Month-to-month,14,None,129,2,1
+C14601,Month-to-month,19,DSL,248,1,0
+C14602,2 year,15,None,129,1,0
+C14603,2 year,12,DSL,334,0,0
+C14604,Month-to-month,19,Fiber,406,3,1
+C14605,Month-to-month,32,DSL,333,0,0
+C14606,2 year,9,Fiber,365,3,0
+C14607,Month-to-month,22,None,122,1,0
+C14608,2 year,21,Fiber,433,0,0
+C14609,2 year,10,None,109,0,0
+C14610,2 year,7,None,124,1,0
+C14611,Month-to-month,11,None,113,0,0
+C14612,1 year,37,Fiber,448,0,0
+C14613,1 year,25,Fiber,516,1,1
+C14614,1 year,17,Fiber,433,1,0
+C14615,Month-to-month,32,Fiber,447,0,0
+C14616,Month-to-month,43,None,104,1,0
+C14617,1 year,34,Fiber,507,0,0
+C14618,2 year,32,Fiber,344,0,0
+C14619,1 year,15,Fiber,403,0,0
+C14620,Month-to-month,6,Fiber,389,2,1
+C14621,2 year,32,DSL,274,0,0
+C14622,Month-to-month,8,Fiber,368,1,1
+C14623,Month-to-month,4,DSL,345,3,1
+C14624,Month-to-month,6,Fiber,568,1,1
+C14625,1 year,26,Fiber,367,3,0
+C14626,Month-to-month,10,DSL,196,4,1
+C14627,2 year,50,None,123,1,0
+C14628,2 year,72,None,118,1,0
+C14629,Month-to-month,7,Fiber,493,3,1
+C14630,Month-to-month,14,None,123,1,0
+C14631,1 year,44,Fiber,494,0,0
+C14632,Month-to-month,6,DSL,295,3,1
+C14633,1 year,45,DSL,232,3,0
+C14634,1 year,29,DSL,238,1,0
+C14635,Month-to-month,14,None,119,4,1
+C14636,1 year,72,DSL,271,0,0
+C14637,Month-to-month,16,Fiber,384,1,1
+C14638,Month-to-month,13,Fiber,408,1,1
+C14639,Month-to-month,17,None,106,1,0
+C14640,2 year,53,Fiber,511,0,0
+C14641,1 year,29,None,135,1,0
+C14642,Month-to-month,6,Fiber,480,5,1
+C14643,1 year,13,Fiber,435,0,1
+C14644,Month-to-month,17,None,115,0,1
+C14645,Month-to-month,4,None,149,1,1
+C14646,Month-to-month,6,Fiber,511,4,1
+C14647,Month-to-month,11,None,114,3,1
+C14648,Month-to-month,3,None,111,1,1
+C14649,Month-to-month,11,DSL,392,1,0
+C14650,Month-to-month,2,Fiber,484,5,1
+C14651,2 year,38,Fiber,436,0,0
+C14652,1 year,19,None,95,0,0
+C14653,2 year,61,Fiber,568,0,0
+C14654,Month-to-month,1,DSL,314,0,0
+C14655,Month-to-month,7,DSL,380,2,1
+C14656,2 year,36,None,129,0,0
+C14657,2 year,21,DSL,330,0,0
+C14658,Month-to-month,12,None,114,1,1
+C14659,Month-to-month,6,DSL,329,2,1
+C14660,1 year,12,Fiber,443,1,1
+C14661,Month-to-month,7,Fiber,504,2,1
+C14662,1 year,31,Fiber,479,0,0
+C14663,Month-to-month,6,DSL,268,2,1
+C14664,Month-to-month,9,DSL,341,3,1
+C14665,Month-to-month,6,Fiber,397,1,1
+C14666,Month-to-month,13,DSL,240,1,1
+C14667,1 year,72,Fiber,458,4,0
+C14668,2 year,36,DSL,341,0,0
+C14669,Month-to-month,7,DSL,279,2,0
+C14670,Month-to-month,19,DSL,245,2,1
+C14671,Month-to-month,9,DSL,295,1,0
+C14672,2 year,33,DSL,290,1,0
+C14673,Month-to-month,1,None,120,1,0
+C14674,2 year,72,Fiber,335,1,0
+C14675,Month-to-month,7,Fiber,437,2,1
+C14676,Month-to-month,3,Fiber,491,1,1
+C14677,2 year,63,Fiber,428,3,0
+C14678,2 year,54,None,89,0,0
+C14679,1 year,34,DSL,255,1,0
+C14680,Month-to-month,4,DSL,262,2,1
+C14681,Month-to-month,6,DSL,319,2,1
+C14682,1 year,21,DSL,248,0,0
+C14683,Month-to-month,18,Fiber,504,2,0
+C14684,Month-to-month,38,Fiber,478,1,1
+C14685,Month-to-month,4,Fiber,449,1,1
+C14686,Month-to-month,39,None,123,1,0
+C14687,Month-to-month,2,DSL,325,1,0
+C14688,2 year,45,None,114,0,0
+C14689,Month-to-month,12,Fiber,427,1,0
+C14690,1 year,19,DSL,235,1,0
+C14691,Month-to-month,3,Fiber,366,3,1
+C14692,Month-to-month,2,Fiber,422,2,1
+C14693,1 year,32,None,112,4,1
+C14694,2 year,21,Fiber,394,0,0
+C14695,Month-to-month,2,Fiber,439,1,0
+C14696,Month-to-month,12,DSL,291,1,1
+C14697,Month-to-month,8,DSL,321,4,1
+C14698,Month-to-month,10,Fiber,494,2,1
+C14699,Month-to-month,27,DSL,344,1,0
+C14700,Month-to-month,10,DSL,335,2,0
+C14701,1 year,33,Fiber,485,0,0
+C14702,1 year,27,DSL,305,1,0
+C14703,1 year,31,DSL,349,0,1
+C14704,1 year,49,DSL,270,2,0
+C14705,2 year,17,DSL,351,1,0
+C14706,1 year,67,Fiber,412,0,0
+C14707,Month-to-month,5,Fiber,454,1,1
+C14708,2 year,29,DSL,334,0,0
+C14709,1 year,32,DSL,227,1,1
+C14710,Month-to-month,18,None,110,5,0
+C14711,Month-to-month,16,DSL,327,1,0
+C14712,1 year,24,DSL,366,2,0
+C14713,Month-to-month,10,DSL,258,0,1
+C14714,2 year,52,DSL,312,0,0
+C14715,1 year,32,Fiber,479,1,0
+C14716,2 year,68,Fiber,496,2,0
+C14717,Month-to-month,25,DSL,310,2,0
+C14718,Month-to-month,7,Fiber,494,2,0
+C14719,Month-to-month,15,Fiber,371,1,0
+C14720,Month-to-month,11,DSL,319,0,1
+C14721,Month-to-month,66,Fiber,488,4,1
+C14722,1 year,52,None,128,2,0
+C14723,1 year,44,DSL,323,0,0
+C14724,2 year,63,Fiber,492,1,0
+C14725,Month-to-month,4,DSL,305,1,0
+C14726,Month-to-month,2,None,146,4,1
+C14727,Month-to-month,64,None,136,3,0
+C14728,Month-to-month,19,Fiber,449,1,1
+C14729,Month-to-month,32,Fiber,495,2,0
+C14730,1 year,63,None,129,0,0
+C14731,Month-to-month,4,Fiber,483,2,0
+C14732,1 year,15,Fiber,430,0,0
+C14733,Month-to-month,7,Fiber,508,3,1
+C14734,Month-to-month,25,Fiber,336,1,0
+C14735,Month-to-month,21,Fiber,476,2,1
+C14736,2 year,33,None,107,1,0
+C14737,1 year,28,DSL,347,0,0
+C14738,Month-to-month,6,DSL,237,4,1
+C14739,1 year,66,None,130,0,0
+C14740,Month-to-month,7,Fiber,456,3,1
+C14741,Month-to-month,8,DSL,297,1,1
+C14742,Month-to-month,13,Fiber,395,1,1
+C14743,1 year,21,Fiber,397,0,0
+C14744,1 year,15,None,141,0,0
+C14745,2 year,68,DSL,310,0,0
+C14746,Month-to-month,17,DSL,348,3,1
+C14747,2 year,24,Fiber,401,0,0
+C14748,1 year,9,Fiber,429,0,0
+C14749,1 year,69,DSL,283,1,0
+C14750,1 year,22,DSL,313,2,0
+C14751,1 year,67,None,114,0,0
+C14752,Month-to-month,1,DSL,304,1,1
+C14753,1 year,41,None,98,2,1
+C14754,Month-to-month,7,None,130,2,0
+C14755,Month-to-month,3,DSL,359,3,1
+C14756,2 year,27,Fiber,421,1,0
+C14757,1 year,14,None,133,0,1
+C14758,Month-to-month,9,None,119,2,1
+C14759,2 year,72,Fiber,465,1,0
+C14760,1 year,23,Fiber,482,0,0
+C14761,Month-to-month,13,None,126,3,0
+C14762,1 year,43,Fiber,335,0,0
+C14763,Month-to-month,48,Fiber,461,1,0
+C14764,Month-to-month,22,DSL,282,2,1
+C14765,Month-to-month,15,Fiber,439,3,0
+C14766,2 year,11,None,103,2,0
+C14767,Month-to-month,4,Fiber,557,0,1
+C14768,1 year,32,Fiber,506,0,0
+C14769,Month-to-month,30,DSL,293,4,0
+C14770,1 year,28,DSL,287,0,0
+C14771,1 year,27,Fiber,437,1,0
+C14772,1 year,9,DSL,332,0,0
+C14773,Month-to-month,13,None,111,4,0
+C14774,2 year,21,Fiber,300,0,0
+C14775,Month-to-month,1,DSL,335,1,1
+C14776,Month-to-month,23,Fiber,471,3,1
+C14777,Month-to-month,4,Fiber,431,2,0
+C14778,2 year,58,Fiber,502,1,0
+C14779,Month-to-month,18,Fiber,431,1,1
+C14780,1 year,23,Fiber,402,2,1
+C14781,Month-to-month,4,Fiber,426,1,1
+C14782,1 year,30,Fiber,440,2,0
+C14783,Month-to-month,24,Fiber,493,2,1
+C14784,2 year,38,Fiber,396,1,0
+C14785,Month-to-month,18,Fiber,396,2,1
+C14786,Month-to-month,4,Fiber,394,3,0
+C14787,Month-to-month,14,None,107,3,1
+C14788,2 year,35,Fiber,407,1,0
+C14789,2 year,48,None,113,1,0
+C14790,Month-to-month,1,Fiber,419,2,1
+C14791,Month-to-month,11,DSL,316,3,1
+C14792,2 year,23,None,127,1,0
+C14793,Month-to-month,28,Fiber,475,2,0
+C14794,Month-to-month,14,Fiber,376,0,0
+C14795,1 year,25,Fiber,453,1,0
+C14796,2 year,50,Fiber,564,1,0
+C14797,1 year,59,Fiber,403,2,0
+C14798,1 year,21,Fiber,458,1,0
+C14799,2 year,42,None,138,3,0
+C14800,Month-to-month,5,DSL,225,3,1
+C14801,Month-to-month,2,Fiber,472,3,0
+C14802,1 year,27,None,155,1,0
+C14803,Month-to-month,36,Fiber,416,3,1
+C14804,1 year,14,None,123,1,0
+C14805,Month-to-month,7,Fiber,455,3,1
+C14806,1 year,41,Fiber,534,0,0
+C14807,2 year,15,DSL,307,0,0
+C14808,Month-to-month,19,Fiber,390,2,1
+C14809,1 year,72,Fiber,472,0,0
+C14810,Month-to-month,7,None,146,1,1
+C14811,Month-to-month,6,Fiber,401,0,1
+C14812,Month-to-month,5,None,119,1,0
+C14813,Month-to-month,22,DSL,306,0,1
+C14814,Month-to-month,12,DSL,259,2,0
+C14815,2 year,31,Fiber,476,0,0
+C14816,Month-to-month,13,Fiber,495,3,1
+C14817,1 year,4,None,118,1,0
+C14818,Month-to-month,17,None,99,1,0
+C14819,2 year,50,None,126,1,1
+C14820,Month-to-month,15,None,99,3,1
+C14821,Month-to-month,12,Fiber,525,1,0
+C14822,Month-to-month,5,DSL,226,2,1
+C14823,1 year,57,DSL,352,3,0
+C14824,Month-to-month,21,None,110,4,1
+C14825,Month-to-month,4,Fiber,407,3,1
+C14826,1 year,37,Fiber,445,0,0
+C14827,1 year,33,DSL,265,0,1
+C14828,1 year,24,DSL,358,0,0
+C14829,Month-to-month,10,DSL,316,1,0
+C14830,Month-to-month,51,None,124,3,0
+C14831,2 year,38,DSL,327,0,0
+C14832,Month-to-month,6,None,130,1,0
+C14833,Month-to-month,21,None,99,0,1
+C14834,Month-to-month,7,None,144,2,1
+C14835,Month-to-month,26,DSL,249,1,1
+C14836,Month-to-month,34,Fiber,411,3,1
+C14837,Month-to-month,4,Fiber,395,0,0
+C14838,1 year,18,None,111,1,0
+C14839,Month-to-month,21,DSL,319,1,0
+C14840,Month-to-month,2,DSL,318,1,1
+C14841,1 year,49,DSL,270,1,0
+C14842,2 year,51,Fiber,461,2,0
+C14843,Month-to-month,30,Fiber,478,2,1
+C14844,Month-to-month,24,Fiber,362,3,0
+C14845,Month-to-month,12,DSL,286,0,0
+C14846,Month-to-month,25,Fiber,479,1,1
+C14847,Month-to-month,25,DSL,315,1,1
+C14848,Month-to-month,15,Fiber,320,2,1
+C14849,2 year,34,DSL,331,1,0
+C14850,Month-to-month,3,DSL,268,5,1
+C14851,Month-to-month,11,Fiber,475,1,1
+C14852,1 year,12,Fiber,454,0,0
+C14853,Month-to-month,15,DSL,241,1,1
+C14854,1 year,29,DSL,301,0,0
+C14855,2 year,10,DSL,342,2,0
+C14856,Month-to-month,7,Fiber,462,1,0
+C14857,Month-to-month,11,Fiber,450,2,1
+C14858,Month-to-month,13,Fiber,513,1,1
+C14859,1 year,50,DSL,290,1,0
+C14860,Month-to-month,5,None,137,5,1
+C14861,1 year,11,Fiber,388,2,0
+C14862,1 year,11,Fiber,470,1,0
+C14863,1 year,39,Fiber,401,1,0
+C14864,Month-to-month,59,DSL,294,1,0
+C14865,Month-to-month,6,DSL,362,4,1
+C14866,2 year,72,Fiber,412,0,0
+C14867,Month-to-month,10,DSL,272,1,0
+C14868,Month-to-month,17,DSL,288,1,0
+C14869,Month-to-month,9,Fiber,359,1,1
+C14870,1 year,22,Fiber,456,0,0
+C14871,Month-to-month,37,DSL,340,1,0
+C14872,Month-to-month,3,DSL,268,1,0
+C14873,Month-to-month,20,Fiber,442,3,1
+C14874,Month-to-month,10,DSL,297,0,0
+C14875,1 year,33,DSL,315,2,0
+C14876,Month-to-month,5,Fiber,410,1,1
+C14877,Month-to-month,29,DSL,272,2,0
+C14878,Month-to-month,17,DSL,260,3,1
+C14879,Month-to-month,16,Fiber,424,0,0
+C14880,2 year,33,None,117,2,0
+C14881,2 year,47,None,122,0,0
+C14882,1 year,32,DSL,332,0,0
+C14883,1 year,41,Fiber,509,0,0
+C14884,Month-to-month,17,DSL,264,0,0
+C14885,2 year,28,DSL,291,1,0
+C14886,2 year,33,Fiber,434,2,0
+C14887,2 year,19,DSL,314,0,0
+C14888,2 year,39,Fiber,423,0,0
+C14889,1 year,15,DSL,253,0,0
+C14890,1 year,39,Fiber,522,3,0
+C14891,Month-to-month,16,DSL,287,2,1
+C14892,1 year,35,DSL,282,0,0
+C14893,2 year,36,None,120,0,0
+C14894,2 year,16,Fiber,450,0,0
+C14895,Month-to-month,21,Fiber,451,0,0
+C14896,2 year,13,DSL,237,1,0
+C14897,1 year,48,DSL,274,0,0
+C14898,Month-to-month,15,DSL,326,1,1
+C14899,1 year,8,DSL,277,1,0
+C14900,Month-to-month,8,Fiber,382,3,0
+C14901,Month-to-month,5,Fiber,392,0,1
+C14902,Month-to-month,44,Fiber,418,1,1
+C14903,1 year,17,DSL,305,2,0
+C14904,2 year,23,None,108,3,0
+C14905,2 year,23,DSL,306,1,0
+C14906,Month-to-month,19,Fiber,532,1,1
+C14907,Month-to-month,18,Fiber,369,2,1
+C14908,Month-to-month,20,Fiber,474,2,0
+C14909,2 year,9,None,96,1,0
+C14910,2 year,33,Fiber,498,0,0
+C14911,2 year,11,Fiber,468,2,1
+C14912,1 year,72,DSL,276,1,0
+C14913,Month-to-month,26,Fiber,524,3,1
+C14914,Month-to-month,1,Fiber,432,0,1
+C14915,1 year,34,Fiber,411,0,0
+C14916,Month-to-month,35,Fiber,430,2,1
+C14917,1 year,29,None,132,0,0
+C14918,Month-to-month,2,Fiber,303,1,0
+C14919,Month-to-month,16,Fiber,386,2,1
+C14920,Month-to-month,2,Fiber,473,2,1
+C14921,Month-to-month,10,Fiber,420,1,1
+C14922,2 year,6,DSL,323,0,0
+C14923,Month-to-month,21,DSL,293,1,0
+C14924,Month-to-month,6,Fiber,494,1,0
+C14925,Month-to-month,3,None,125,3,1
+C14926,Month-to-month,11,DSL,377,0,0
+C14927,Month-to-month,15,None,135,2,0
+C14928,1 year,67,None,114,0,0
+C14929,Month-to-month,22,DSL,290,0,1
+C14930,Month-to-month,7,Fiber,458,1,1
+C14931,Month-to-month,12,None,115,3,1
+C14932,Month-to-month,4,DSL,264,3,1
+C14933,Month-to-month,17,Fiber,449,1,1
+C14934,Month-to-month,19,DSL,345,2,0
+C14935,2 year,13,Fiber,457,0,0
+C14936,Month-to-month,14,Fiber,503,2,1
+C14937,Month-to-month,21,Fiber,519,1,0
+C14938,1 year,19,None,139,0,0
+C14939,2 year,28,DSL,313,0,0
+C14940,1 year,41,DSL,331,0,0
+C14941,1 year,44,None,105,0,0
+C14942,Month-to-month,16,DSL,287,1,0
+C14943,Month-to-month,12,DSL,298,1,0
+C14944,Month-to-month,8,DSL,271,1,0
+C14945,Month-to-month,9,Fiber,560,1,0
+C14946,2 year,20,DSL,255,1,0
+C14947,2 year,28,None,102,0,0
+C14948,Month-to-month,2,Fiber,484,0,1
+C14949,2 year,24,None,105,1,0
+C14950,Month-to-month,1,Fiber,526,3,1
+C14951,2 year,68,Fiber,390,0,0
+C14952,1 year,23,None,152,1,0
+C14953,2 year,14,DSL,336,1,0
+C14954,1 year,14,Fiber,426,2,0
+C14955,Month-to-month,6,Fiber,395,0,1
+C14956,Month-to-month,10,DSL,368,1,0
+C14957,1 year,20,Fiber,457,1,0
+C14958,Month-to-month,15,Fiber,400,0,1
+C14959,2 year,57,Fiber,426,2,0
+C14960,1 year,29,DSL,310,0,0
+C14961,Month-to-month,9,None,119,0,0
+C14962,Month-to-month,25,None,117,1,0
+C14963,Month-to-month,23,None,89,1,1
+C14964,2 year,58,Fiber,535,1,0
+C14965,2 year,50,Fiber,459,3,0
+C14966,Month-to-month,1,DSL,282,4,1
+C14967,2 year,39,Fiber,441,1,0
+C14968,Month-to-month,14,DSL,257,0,0
+C14969,2 year,36,Fiber,486,2,1
+C14970,Month-to-month,7,Fiber,505,2,1
+C14971,Month-to-month,5,DSL,279,0,0
+C14972,Month-to-month,28,DSL,336,0,0
+C14973,Month-to-month,3,DSL,317,2,1
+C14974,Month-to-month,27,DSL,279,2,1
+C14975,Month-to-month,19,DSL,322,2,1
+C14976,Month-to-month,3,None,129,1,0
+C14977,Month-to-month,17,DSL,288,2,1
+C14978,1 year,45,Fiber,526,1,0
+C14979,1 year,39,Fiber,435,2,0
+C14980,Month-to-month,36,None,104,1,1
+C14981,Month-to-month,27,DSL,358,2,1
+C14982,Month-to-month,6,DSL,291,2,1
+C14983,1 year,41,DSL,244,1,0
+C14984,Month-to-month,5,None,141,3,0
+C14985,1 year,50,DSL,298,1,0
+C14986,Month-to-month,4,None,133,0,0
+C14987,Month-to-month,13,Fiber,415,2,1
+C14988,1 year,31,DSL,368,0,0
+C14989,2 year,12,Fiber,445,1,0
+C14990,Month-to-month,2,Fiber,478,2,1
+C14991,2 year,25,Fiber,329,0,0
+C14992,1 year,31,DSL,263,0,0
+C14993,Month-to-month,63,DSL,287,0,0
+C14994,2 year,72,Fiber,517,0,0
+C14995,Month-to-month,3,DSL,247,3,0
+C14996,2 year,47,Fiber,498,0,0
+C14997,Month-to-month,27,DSL,262,0,0
+C14998,1 year,32,DSL,290,0,0
+C14999,Month-to-month,6,DSL,320,2,0
